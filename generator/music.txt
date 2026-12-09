@@ -1,0 +1,41 @@
+Charlie Brown's Bar & Grill|Piano Bar Night|ALL|6 PM|980 Grant St|Live piano every night from 6 PM. Confirmed on the bar's own website.|https://charliebrownsbarandgrill.com/|
+Herb's|Monday Night Jazz|Mon|9 PM|2057 Larimer St|Jazz, 9 PM to 1 AM. Usually no cover.|https://foxlessons.com/jams/denver/|
+Herb's|B3 Jazz Jam|Tue|9:30 PM|2057 Larimer St|Organ jazz jam, 9:30 PM to 1:30 AM. Usually no cover.|https://foxlessons.com/jams/denver/|
+Herb's|Hump Day Funk Jam|Wed|9:30 PM|2057 Larimer St|Open funk jam, 9:30 PM to 1:30 AM. Usually no cover.|https://foxlessons.com/jams/denver/|
+The Meadowlark|Monday Jazz|Mon|9 PM|2701 Larimer St|Weekly jazz night.|https://foxlessons.com/jams/denver/|
+The Meadowlark|Off The Cuff Jam|Wed|9 PM|2701 Larimer St|Jazz, funk, soul, hip-hop and R&B jam.|https://foxlessons.com/jams/denver/|
+Monolith Brewing|Funk'd Up Tuesdays|Tue|6:30 PM|1290 S Broadway|Funk jam, 6:30 to 10 PM.|https://foxlessons.com/jams/denver/|
+Monolith Brewing|Wednesday Bluegrass Jam|Wed|7 PM|1290 S Broadway|Bluegrass jam, 7 to 9 PM.|https://foxlessons.com/jams/denver/|
+Broadway Roxy|Wine Wednesday Open Jazz Jam|Wed|7 PM|554 S Broadway|Open jazz jam, 7 to 10 PM.|https://foxlessons.com/jams/denver/|
+Vine Street Pub & Brewery|Bluegrass Tuesdays|Tue|7 PM|1700 Vine St|Bluegrass, 7 to 9:30 PM.|https://foxlessons.com/jams/denver/|
+Vine Street Pub & Brewery|Open Mic|Sun|6 PM|1700 Vine St|Open mic, any genre, 6 to 8 PM. First Sunday of the month.|https://foxlessons.com/jams/denver/|1
+Goosetown Tavern|Open Mic Night|Tue|7 PM|3242 E Colfax Ave|Open mic, any genre.|https://foxlessons.com/jams/denver/|
+Goosetown Tavern|Jazz, Funk & Friends Open Jam|Sun|6 PM|3242 E Colfax Ave|Blues, funk and jazz jam, 6 to 9:30 PM.|https://foxlessons.com/jams/denver/|
+Berkeley Inn|Open Mic with Tony Rosario|Tue|7 PM|3834 Tennyson St|Open mic, 7 to 10 PM.|https://foxlessons.com/jams/denver/|
+Velvet Banjo|Open Mic Night|Tue|8 PM|741 E Colfax Ave|Open mic, 8 to 11 PM.|https://foxlessons.com/jams/denver/|
+River|Inner Circle Open Mic|Tue|9 PM|3500 Delgany St|Open mic: music, hip-hop, R&B, poetry.|https://foxlessons.com/jams/denver/|
+Crazy Mountain Taproom|Acoustic Open Jam|Wed|5 PM|1505 N Ogden St|Acoustic jam, 5 to 8 PM.|https://foxlessons.com/jams/denver/|
+Crazy Mountain Taproom|Music Open Mic|Thu|7 PM|1505 N Ogden St|Music-only open mic, 7 to 10 PM.|https://foxlessons.com/jams/denver/|
+Knotted Root Brewery|Open Mic Night|Wed|6 PM|5126 E Colfax Ave|Open mic, 6 to 9 PM.|https://foxlessons.com/jams/denver/|
+Table Public House|Bluegrass Jam|Wed|6:30 PM|2190 S Platte River Dr|Bluegrass jam, 6:30 to 8:45 PM.|https://foxlessons.com/jams/denver/|
+Lincoln's Roadhouse|Open Mic|Wed|7 PM|1201 S Pearl St|Blues and rock open mic, 7 to 10 PM.|https://foxlessons.com/jams/denver/|
+Lincoln's Roadhouse|Live Blues & Rock|Fri,Sat||1201 S Pearl St|Live blues, rock and rockabilly bands. No cover. Start time not published.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Lion's Lair|Wednesday Open Mic|Wed|8 PM|2022 E Colfax Ave|Rock, metal, indie open mic, 8 PM to midnight.|https://foxlessons.com/jams/denver/|
+TrashHawk Tavern|Bluegrass Jam|Thu|6:30 PM|1539 S Broadway|Bluegrass jam, 1st, 3rd and 5th Thursdays.|https://foxlessons.com/jams/denver/|1,3,5
+The Legacy Saloon|Open Mic|Thu|4:30 PM|4800 Packing House Rd|Open mic, 3rd Thursday of the month.|https://foxlessons.com/jams/denver/|3
+City O' City|Open Mic|Thu|6:30 PM|206 E 13th Ave|Open mic, 3rd Thursday of the month.|https://foxlessons.com/jams/denver/|3
+Seven Grand|Thursday Jazz Jam|Thu|8:30 PM|1855 Blake St Suite 160|Weekly jazz jam.|https://foxlessons.com/jams/denver/|
+Seedstock Brewery|Sunday Bluegrass Jam|Sun|5 PM|3610 W Colfax Ave|Bluegrass jam, 5 to 7 PM.|https://foxlessons.com/jams/denver/|
+Fiction Beer Company|Denver Celtic Night|Sat|6:30 PM|7101 E Colfax Ave|Irish session, 3rd Saturday of the month.|https://foxlessons.com/jams/denver/|3
+The Squire Lounge|Young Squire Open Mic|Sun|9:45 PM|1800 E Colfax Ave|Open mic, 9:45 PM to midnight.|https://foxlessons.com/jams/denver/|
+Wash Park Grille|Local Jam Musicians|Thu,Fri,Sat|8 PM|1096 S Gaylord St|Local jam musicians. No cover; $10 tip suggested.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Appaloosa Grill|Live Music Nightly|ALL||535 16th St Mall|Live music every night (rock, jazz, hip-hop). Usually no cover. Start time not published.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Your Mom's House|Live Music Nightly|ALL|7 PM|608 E 13th Ave|Local bands, DJs and open jams, 7 PM to 2 AM.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Two Moons Music Hall|Tuesday Jazz|Tue||2944 Larimer St|Jazz. Usually no cover on weekdays. Start time not published.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Two Moons Music Hall|Singer-Songwriter Night|Wed||2944 Larimer St|Singer-songwriters. Usually no cover. Start time not published.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Two Moons Music Hall|Latin & Honky-Tonk Night|Thu||2944 Larimer St|Latin and honky-tonk. Start time not published.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+River Bar|Monday Open Mic|Mon|9 PM|3759 Chestnut Pl|Open mic, 9 PM to 2 AM.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+River Bar|Hip-Hop Thursday|Thu|9 PM|3759 Chestnut Pl|Hip-hop night.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Bar 404|Wednesday Smooth Jazz|Wed|7 PM|404 Broadway|Smooth jazz night.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
+Dazzle|Live Jazz|Mon,Wed,Thu,Fri,Sat,Sun|6:30 PM|1080 14th St|Live jazz most nights; many shows ticketed.|https://hitthetown.app/denver/live-music-nights/|
+Nocturne|Live Jazz|Wed,Thu,Fri,Sat,Sun|6 PM||Live jazz sets from 6 PM.|https://hitthetown.app/denver/live-music-nights/|

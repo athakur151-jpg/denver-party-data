@@ -1,0 +1,3462 @@
+{
+ "_comment": "Bar nights in the City and County of Denver compiled 2026-12-08 from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
+ "barNights": [
+  {
+   "id": "trivia-anthony-s-pizza-pasta-thursday",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Anthony's Pizza & Pasta",
+   "address": "700 Colorado Blvd C",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly pub quiz, teams welcome.",
+   "price": "Free",
+   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-atomic-cowboy-south-broadway-monday",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Atomic Cowboy – South Broadway",
+   "address": "141 S Broadway",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly pub quiz, teams welcome.",
+   "price": "Free",
+   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-full-frame-beer-monday",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Full Frame Beer",
+   "address": "1139 20th St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly pub quiz, teams welcome.",
+   "price": "Free",
+   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-irish-rover-wednesday",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "The Irish Rover",
+   "address": "54 S Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly pub quiz, teams welcome.",
+   "price": "Free",
+   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-vybe-0",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "#VYBE",
+   "address": "1027 N Broadway",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Open karaoke night. Start time not published; check with the bar.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-goosetown-tavern-bbq-4",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Goosetown Tavern BBQ",
+   "address": "3242 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-hamburger-mary-s-denver-5",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Hamburger Mary's Denver",
+   "address": "1336 E 17th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-landero-s-bar-6",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Landero's Bar",
+   "address": "1885 S Federal Blvd",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY",
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-landero-s-bar-7",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Landero's Bar",
+   "address": "1885 S Federal Blvd",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-lion-s-lair-8",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Lion's Lair",
+   "address": "2022 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "22:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-meadowlark-bar-9",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Meadowlark Bar",
+   "address": "2701 Larimer St",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Open karaoke night. Start time not published; check with the bar.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-mozart-s-denver-12",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Mozart's Denver",
+   "address": "1417 Krameria St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-punch-bowl-social-15",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Punch Bowl Social",
+   "address": "65 Broadway",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "karaoke-rumours-karaoke-cafe-17",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Rumours Karaoke Cafe",
+   "address": "450 E 17th Ave #110",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "karaoke-rumours-karaoke-cafe-18",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Rumours Karaoke Cafe",
+   "address": "450 E 17th Ave #110",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-skylark-lounge-alley-cat-karaoke-19",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Skylark Lounge (Alley Cat Karaoke)",
+   "address": "140 S Broadway",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-sobo-151-bar-grill-20",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Sobo 151 Bar & Grill",
+   "address": "151 S Broadway",
+   "city": "Denver",
+   "startTime": "21:30",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "karaoke-spangalang-brewery-21",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Spangalang Brewery",
+   "address": "2736 Welton St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-star-bar-23",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Star Bar",
+   "address": "2137 Larimer St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY",
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-the-bar-car-26",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "The Bar Car",
+   "address": "819 Colorado Blvd",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-the-bar-car-27",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "The Bar Car",
+   "address": "819 Colorado Blvd",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "karaoke-x-bar-karaoke-tequila-tuesdays-31",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "X BAR (Karaoke & Tequila Tuesdays)",
+   "address": "629 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-charlie-s-denver-legendary-oke-32",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Charlie's Denver (Legendary-Oke)",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "21:30",
+   "description": "Open karaoke night.",
+   "price": null,
+   "url": "https://findkaraoke.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-hamburger-mary-s-denver-0",
+   "title": "Mary's Drag Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Hamburger Mary's Denver",
+   "address": "1336 E 17th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Drag queen hosted bingo. Reservations: 303-993-5812.",
+   "price": null,
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-1",
+   "title": "Balls & Babes Drag Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Bingo hosted by drag performers, prizes and drink specials.",
+   "price": null,
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-2",
+   "title": "Taco 2's Day",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "$2 tacos and drink specials.",
+   "price": null,
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-3",
+   "title": "2-Step & Line Dancing",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Country two-step and line dancing under the disco boots.",
+   "price": "Free",
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-champagne-tiger-4",
+   "title": "Drag Bingo on the Patio",
+   "category": "THEME_NIGHT",
+   "venue": "Champagne Tiger",
+   "address": null,
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Drag bingo; cancelled if it rains.",
+   "price": "$5 card packs",
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-tracks-5",
+   "title": "18+ Tracks Thursdays",
+   "category": "THEME_NIGHT",
+   "venue": "Tracks",
+   "address": null,
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Weekly 18+ dance night.",
+   "price": null,
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-buddies-denver-6",
+   "title": "Big Gay Trivia",
+   "category": "TRIVIA",
+   "venue": "Buddies Denver",
+   "address": null,
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly trivia night.",
+   "price": null,
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-hamburger-mary-s-denver-7",
+   "title": "Trivia with Brittany Blaze",
+   "category": "TRIVIA",
+   "venue": "Hamburger Mary's Denver",
+   "address": "1336 E 17th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Drag-hosted trivia.",
+   "price": null,
+   "url": "https://outxout.com/events/denver-co",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-fortissimo-denver-8",
+   "title": "Dueling Pianos",
+   "category": "LIVE_MUSIC",
+   "venue": "Fortissimo Denver",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Request-driven dueling piano show.",
+   "price": null,
+   "url": "https://hitthetown.app/denver/live-music-nights/",
+   "verified": true,
+   "days": [
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-seven-grand-9",
+   "title": "Bourbon & Bluegrass",
+   "category": "LIVE_MUSIC",
+   "venue": "Seven Grand",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:30",
+   "description": "Bluegrass night at the whiskey bar.",
+   "price": null,
+   "url": "https://hitthetown.app/denver/live-music-nights/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-passport-check-in-ugly-sweater-2026-12-12",
+   "title": "Ugly Sweater Bar Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "The Passport (check-in)",
+   "address": "1437 Market St",
+   "city": "Denver",
+   "startTime": "12:00",
+   "description": "Holiday bar crawl through downtown bars. Check-in 12 to 4 PM.",
+   "price": "From $11.99",
+   "url": "https://app.discotech.me/events/38322921-denver-ugly-sweater-bar-crawl-2026-at-bar-crawls",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "theme-night-the-passport-check-in-santacon-2026-12-12",
+   "title": "SantaCon Bar Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "The Passport (check-in)",
+   "address": "1437 Market St",
+   "city": "Denver",
+   "startTime": "12:00",
+   "description": "Santa-costume bar crawl, 12 to 8 PM. Check-in 12 to 4 PM.",
+   "price": null,
+   "url": "https://www.eventbrite.com/e/1988196143185/",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "theme-night-federales-rino-2026-12-31",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Federales RiNo",
+   "address": "2901 Larimer St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "NYE party until last call.",
+   "price": "From $75",
+   "url": "https://www.eventbrite.com/e/2004328491473/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-ay-papi-pop0",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Ay Papi",
+   "address": "248 Detroit St",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Tropical holiday pop-up. Hours: 3 PM to midnight Mon-Thu, to 1 AM Fri-Sat, 1 PM to midnight Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-adrift-tiki-bar-pop1",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Adrift Tiki Bar",
+   "address": "218 S Broadway",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Snowy tiki holiday pop-up. Hours: 5-10 PM Tue-Thu, 4-11 PM Fri-Sat. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-rare-bird-at-halcyon-pop2",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Rare Bird at Halcyon",
+   "address": "245 Columbine St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Alpine ski chalet pop-up in Cherry Creek North. Hours: 4-10 PM Mon-Thu, 3-10 PM Fri-Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-ace-eat-serve-pop3",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Ace Eat Serve",
+   "address": "501 E 17th Ave",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Snowy mountain patio holiday pop-up. Hours: 4-10 PM Tue-Thu, 4-11 PM Fri, 9 AM-11 PM Sat, 9 AM-3 PM Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-peaks-lounge-hyatt-regency-27th-floor-pop4",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Peaks Lounge (Hyatt Regency, 27th floor)",
+   "address": "650 15th St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Alpine lodge holiday pop-up. Hours: Same hours as Ace Eat Serve. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-54thirty-pop5",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "54thirty",
+   "address": "1475 California St",
+   "city": "Denver",
+   "startTime": "14:00",
+   "description": "Rooftop winter wonderland. Hours: 2-10:30 PM Mon-Thu, noon-11 PM Fri-Sat, noon-8 PM Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-semiprecious-gift-horse-pop-up-pop6",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Semiprecious (Gift Horse pop-up)",
+   "address": "2839 W 44th Ave",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "European mountain chalet pop-up in Sunnyside. Hours: 4 PM-midnight Mon-Thu, to 1 AM Fri-Sat, 2-10 PM Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-burndown-pop7",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "BurnDown",
+   "address": "476 S Broadway",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Lights, garland and snowmen. Hours: From 4 PM Wed-Sat. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-kimpton-monaco-denver-pop8",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Kimpton Monaco Denver",
+   "address": "1717 Champa St",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "A Christmas Carol themed bar. Hours: 5-9 PM Tue-Sat. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-steuben-s-pop9",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Steuben's",
+   "address": "523 E 17th Ave",
+   "city": "Denver",
+   "startTime": "11:00",
+   "description": "Vintage 'Home for the Holidays' Christmas bar. Hours: 11 AM-10 PM most days, later Fri-Sat. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-miracle-at-denver-union-station-pop10",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Miracle at Denver Union Station",
+   "address": "1701 Wynkoop St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "The Miracle Christmas cocktail pop-up. Hours: 4 PM-midnight Mon-Sat, noon-8 PM Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-tony-tenderonis-pop11",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Tony Tenderonis",
+   "address": "1937 Market St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Lights, candy canes and a snow machine. Hours: 4 PM-midnight weekdays, to 2 AM weekends. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-poka-lola-social-club-pop12",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Poka Lola Social Club",
+   "address": "1850 Wazee St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Christmas wonderland bar. Hours: 4-10 PM Sun-Wed, later Thu-Sat. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-death-co-pop13",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Death & Co.",
+   "address": "1280 25th St",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Vintage-inspired holiday bar. Hours: 3-11 PM Sun-Thu, to 12:30 AM Fri-Sat. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-american-lore-pop14",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "American Lore",
+   "address": "3965 Tennyson St",
+   "city": "Denver",
+   "startTime": "12:00",
+   "description": "Western holiday theme. Hours: Noon-10 PM Tue-Thu, 10 AM-midnight Fri-Sat, 10 AM-10 PM Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-los-chingones-rino-pop15",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Los Chingones RiNo",
+   "address": "2463 Larimer St",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Mistletoe and margaritas. Hours: 5-10 PM Mon-Thu, 4-10 PM Fri-Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-se-or-bear-pop16",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "Señor Bear",
+   "address": "3301 Tejon St",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Polar Express train theme. Hours: 3-9 PM Mon-Thu, 3-10 PM Fri-Sat, 10 AM-9 PM Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-hashtag-downtown-pop17",
+   "title": "Holiday Pop-Up Bar",
+   "category": "THEME_NIGHT",
+   "venue": "HashTag Downtown",
+   "address": "1125 17th St",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Grinch-themed rooftop. Hours: 5-10 PM Mon-Thu, 4-10 PM Fri-Sun. Runs through the holiday season (end date not published; assumed Dec 31).",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-club-vinyl-jingle",
+   "title": "Jingle Bar Christmas Dance Party",
+   "category": "THEME_NIGHT",
+   "venue": "Club Vinyl",
+   "address": "1082 Broadway",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Christmas-classics dance party; sessions at 5, 7 and 9 PM most Fridays and Saturdays.",
+   "price": "$17",
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "startsOn": "2026-11-20",
+   "endsOn": "2026-12-31",
+   "days": [
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-populus-populus-2026-12-10",
+   "title": "Holiday Vinyl Listening Session",
+   "category": "THEME_NIGHT",
+   "venue": "Populus",
+   "address": "240 14th St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "date": "2026-12-10"
+  },
+  {
+   "id": "theme-night-populus-populus-2026-12-12",
+   "title": "Holiday Vinyl Listening Session",
+   "category": "THEME_NIGHT",
+   "venue": "Populus",
+   "address": "240 14th St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "theme-night-populus-populus-2026-12-17",
+   "title": "Holiday Vinyl Listening Session",
+   "category": "THEME_NIGHT",
+   "venue": "Populus",
+   "address": "240 14th St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "date": "2026-12-17"
+  },
+  {
+   "id": "theme-night-populus-populus-2026-12-18",
+   "title": "Holiday Vinyl Listening Session",
+   "category": "THEME_NIGHT",
+   "venue": "Populus",
+   "address": "240 14th St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "date": "2026-12-18"
+  },
+  {
+   "id": "theme-night-populus-populus-2026-12-19",
+   "title": "Holiday Vinyl Listening Session",
+   "category": "THEME_NIGHT",
+   "venue": "Populus",
+   "address": "240 14th St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
+   "price": null,
+   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
+   "verified": true,
+   "date": "2026-12-19"
+  },
+  {
+   "id": "live-music-dazzle-do0",
+   "title": "Throwback Friday: Aretha Franklin",
+   "category": "LIVE_MUSIC",
+   "venue": "Dazzle",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "live-music-federal-theatre-do1",
+   "title": "Red Hot Chili Peppers, No Doubt & Aquabats Tributes",
+   "category": "LIVE_MUSIC",
+   "venue": "Federal Theatre",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "live-music-ophelia-s-electric-soapbox-do2",
+   "title": "Reprise: Recreating Iconic Phish Shows",
+   "category": "LIVE_MUSIC",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-11"
+  },
+  {
+   "id": "live-music-ophelia-s-electric-soapbox-do3",
+   "title": "Reprise: Recreating Iconic Phish Shows",
+   "category": "LIVE_MUSIC",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "live-music-oriental-theater-do4",
+   "title": "Depeche Mode, Psychedelic Furs & New Order Tributes",
+   "category": "LIVE_MUSIC",
+   "venue": "Oriental Theater",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "theme-night-bluebird-theater-do5",
+   "title": "Taylor Fest",
+   "category": "THEME_NIGHT",
+   "venue": "Bluebird Theater",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "theme-night-meow-wolf-convergence-station-do6",
+   "title": "HoliSLAY: The Queer Cabaret",
+   "category": "THEME_NIGHT",
+   "venue": "Meow Wolf Convergence Station",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-18"
+  },
+  {
+   "id": "theme-night-meow-wolf-convergence-station-do7",
+   "title": "HoliSLAY: The Queer Cabaret",
+   "category": "THEME_NIGHT",
+   "venue": "Meow Wolf Convergence Station",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-19"
+  },
+  {
+   "id": "theme-night-ophelia-s-electric-soapbox-do8",
+   "title": "Club Slayyy: Hyperpop Night",
+   "category": "THEME_NIGHT",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "theme-night-bluebird-theater-do9",
+   "title": "Golden Era Rave: NYE Ball Drop (2010s EDM)",
+   "category": "THEME_NIGHT",
+   "venue": "Bluebird Theater",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-meow-wolf-convergence-station-mwnye",
+   "title": "Carousel: Enter 2027 Through A Weird Door",
+   "category": "THEME_NIGHT",
+   "venue": "Meow Wolf Convergence Station",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-lion-s-lair-mon",
+   "title": "Open Mic Comedy Night",
+   "category": "THEME_NIGHT",
+   "venue": "Lion's Lair",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Weekly comedy open mic. Start time not published.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-denver-comedy-underground-mon",
+   "title": "Denver Comedy Open Mic",
+   "category": "THEME_NIGHT",
+   "venue": "Denver Comedy Underground",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Weekly comedy open mic. Start time not published.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-bar-404-mon",
+   "title": "Team Trivia",
+   "category": "TRIVIA",
+   "venue": "Bar 404",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Weekly team trivia. Start time not published.",
+   "price": null,
+   "url": "https://do303.com/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-irish-rover-ir-mon",
+   "title": "Jeopardy Bar League Trivia",
+   "category": "TRIVIA",
+   "venue": "The Irish Rover",
+   "address": "54 S Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Jeopardy-style trivia, 7-9 PM. Confirmed on the bar's own events page.",
+   "price": "Free",
+   "url": "https://www.theirishroverpub.com/upcoming-events",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-irish-rover-krampus",
+   "title": "South Broadway Krampus Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "The Irish Rover",
+   "address": "54 S Broadway",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Krampus-themed South Broadway bar crawl; DJ at 9 PM and $10 pizzas all day. Tickets via the bar's Instagram.",
+   "price": null,
+   "url": "https://www.theirishroverpub.com/upcoming-events",
+   "verified": true,
+   "date": "2026-12-12"
+  },
+  {
+   "id": "trivia-the-fainting-goat-pub-fgoat",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "The Fainting Goat Pub",
+   "address": "846 Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly Geeks Who Drink pub quiz, 7-9 PM. Confirmed on the bar's own events page and the Geeks Who Drink venue page.",
+   "price": "Free",
+   "url": "https://thefaintinggoatdenver.com/denver-the-fainting-goat-events",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-4-noses-brewing-company-dahlia-tnm0",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "4 Noses Brewing Company (Dahlia)",
+   "address": "4040 Dahlia St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-atomic-cowboy-e-colfax-tnm1",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Atomic Cowboy (E Colfax)",
+   "address": "3237 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-barfly-tnm2",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Barfly",
+   "address": "4255 W Colfax Ave Suite A",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "trivia-barfly-tnm3",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Barfly",
+   "address": "4255 W Colfax Ave Suite A",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-bedlam-tnm4",
+   "title": "This is a Clue Trivia",
+   "category": "TRIVIA",
+   "venue": "Bedlam",
+   "address": "1516 Wazee St #A",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-bierstadt-lagerhaus-tnm5",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Bierstadt Lagerhaus",
+   "address": "2875 Blake St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-billy-s-inn-tnm6",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Billy's Inn",
+   "address": "4403 Lowell Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-black-shirt-brewing-co-tnm7",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Black Shirt Brewing Co",
+   "address": "3719 Walnut St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-black-sky-brewery-tnm8",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Black Sky Brewery",
+   "address": "490 Santa Fe Dr",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-blackbird-public-house-tnm9",
+   "title": "Hopped Up Trivia CO Trivia",
+   "category": "TRIVIA",
+   "venue": "Blackbird Public House",
+   "address": "305 S Downing St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-brewdog-denver-tnm10",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "BrewDog Denver",
+   "address": "3950 Wynkoop St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-briar-common-brewery-eatery-tnm11",
+   "title": "Not Rocket Science Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Briar Common Brewery + Eatery",
+   "address": "2298 Clay St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-brooklyn-s-finest-pizza-tnm12",
+   "title": "Trivia Dan Trivia",
+   "category": "TRIVIA",
+   "venue": "Brooklyn's Finest Pizza",
+   "address": "176 S Broadway",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-bruz-off-fax-tnm13",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Bruz Off Fax",
+   "address": "1495 York St #101",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-burndown-tnm14",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "BurnDown",
+   "address": "476 S Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-cerebral-brewing-congress-park-tnm15",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Cerebral Brewing - Congress Park",
+   "address": "1477 Monroe St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-cerebral-brewing-west-highland-tnm16",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Cerebral Brewing - West Highland",
+   "address": "3257 Lowell Blvd",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-cerveceria-colorado-tnm17",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Cerveceria Colorado",
+   "address": "1695 Platte St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-cherry-cricket-downtown-tnm18",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Cherry Cricket - Downtown",
+   "address": "2220 Blake St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-colorado-sake-co-tnm19",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Colorado Sake Co.",
+   "address": "3559 Larimer St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-comrade-brewing-company-tnm20",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Comrade Brewing Company",
+   "address": "7667 E Iliff Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-comrade-brewing-company-tnm21",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Comrade Brewing Company",
+   "address": "7667 E Iliff Ave Suite F",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-copper-kettle-brewing-company-tnm22",
+   "title": "Pub Trivia USA Trivia",
+   "category": "TRIVIA",
+   "venue": "Copper Kettle Brewing Company",
+   "address": "1338 S Valentia St #100",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-danico-brewing-company-tnm23",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Danico Brewing Company",
+   "address": "18490 E 66th Ave",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-dave-buster-s-denver-tnm24",
+   "title": "Pub Trivia USA Trivia",
+   "category": "TRIVIA",
+   "venue": "Dave & Buster's Denver",
+   "address": "2000 S Colorado Blvd",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-denver-beer-co-lowry-tnm25",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Denver Beer Co. – Lowry",
+   "address": "7070 E Lowry Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-denver-milk-market-tnm26",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Denver Milk Market",
+   "address": "1800 Wazee St Suite 100",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-embassy-tavern-tnm27",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Embassy Tavern",
+   "address": "3463 Larimer St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-federal-bar-and-grill-tnm28",
+   "title": "JAMMIN' Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Federal Bar and Grill",
+   "address": "2544 Federal Blvd",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY",
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-fiction-beer-company-tnm29",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Fiction Beer Company",
+   "address": "7101 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-goldspot-brewing-company-tnm30",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Goldspot Brewing Company",
+   "address": "4970 Lowell Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-green-valley-ranch-beer-garden-tnm31",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Green Valley Ranch Beer Garden",
+   "address": "4995 Argonne St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-greg-s-kitchen-taphouse-tnm32",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Greg's Kitchen & Taphouse",
+   "address": "4433 W 29th Ave #102",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-hazel-art-bar-tnm33",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Hazel Art Bar",
+   "address": "1581 S Pearl St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-hello-darling-commons-park-tnm34",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Hello Darling (Commons Park)",
+   "address": "1610 Little Raven St #110",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-herb-s-hideout-tnm35",
+   "title": "Trivia Dan Trivia",
+   "category": "TRIVIA",
+   "venue": "Herb's Hideout",
+   "address": "2057 Larimer St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-historians-ale-house-tnm36",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Historians Ale House",
+   "address": "24 Broadway #102",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-hops-pie-tnm37",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Hops & Pie",
+   "address": "3920 Tennyson St",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Weekly bar trivia. Start time not published; check with the bar.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-improper-city-tnm38",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Improper City",
+   "address": "3201 Walnut St #107",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-inga-s-alpine-tavern-tnm39",
+   "title": "This is a Clue Trivia",
+   "category": "TRIVIA",
+   "venue": "Inga's Alpine Tavern",
+   "address": "5151 Leetsdale Dr",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-junction-food-drink-tnm40",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Junction Food & Drink",
+   "address": "2000 S Colorado Blvd Building IV",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-kentucky-inn-tnm41",
+   "title": "Team Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Kentucky Inn",
+   "address": "890 S Pearl St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-little-machine-beer-tnm42",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Little Machine Beer",
+   "address": "2924 W 20th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-lowry-beer-garden-tnm43",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Lowry Beer Garden",
+   "address": "7577 E Academy Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-lucky-strike-denver-tnm44",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Lucky Strike Denver",
+   "address": "500 16th St Mall #340",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-mcdevitt-taco-supply-tnm45",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "McDevitt Taco Supply",
+   "address": "3560 Brighton Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-novel-strand-brewing-company-tnm46",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Novel Strand Brewing Company",
+   "address": "305 W 1st Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-odell-brewing-five-points-tnm47",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Odell Brewing Five Points",
+   "address": "2945 Larimer St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-odell-brewing-sloan-s-lake-tnm48",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Odell Brewing Sloan's Lake",
+   "address": "1625 Perry St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-origins-sports-bar-grill-tnm49",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Origins Sports Bar & Grill",
+   "address": "266 S Downing St Unit B",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-our-mutual-friend-brewing-tnm50",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Our Mutual Friend Brewing",
+   "address": "2810 Larimer St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-out-of-the-barrel-taproom-tnm51",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Out of the Barrel Taproom",
+   "address": "205 E 7th Ave",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-painted-rino-kitchen-bar-tnm52",
+   "title": "Not Rocket Science Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Painted RiNo Kitchen + Bar",
+   "address": "3601 Brighton Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-park-co-tnm53",
+   "title": "Not Rocket Science Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Park & Co",
+   "address": "439 E 17th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-pete-s-pub-tnm54",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Pete's Pub",
+   "address": "833 Colorado Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-pints-pub-tnm55",
+   "title": "Trivia Dan Trivia",
+   "category": "TRIVIA",
+   "venue": "Pints Pub",
+   "address": "221 W 13th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-platt-park-brewing-co-tnm56",
+   "title": "Team Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Platt Park Brewing Co.",
+   "address": "1875 S Pearl St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-prost-brewing-company-tnm57",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Prost Brewing Company",
+   "address": "2540 19th St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-pub-on-penn-tnm58",
+   "title": "Hopped Up Trivia CO Trivia",
+   "category": "TRIVIA",
+   "venue": "Pub on Penn",
+   "address": "1278 Pennsylvania St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-punch-bowl-social-tnm59",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Punch Bowl Social",
+   "address": "65 Broadway",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "trivia-recess-beer-garden-tnm60",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Recess Beer Garden",
+   "address": "2715 17th St #103",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-reivers-bar-grill-tnm61",
+   "title": "Challenge Entertainment Trivia",
+   "category": "TRIVIA",
+   "venue": "Reivers Bar & Grill",
+   "address": "1085 S Gaylord St",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-renegade-brewing-tnm62",
+   "title": "Denver Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "Renegade Brewing",
+   "address": "925 W 9th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-rino-beer-garden-tnm63",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "RiNo Beer Garden",
+   "address": "3800 Walnut St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-river-north-brewery-rino-taproom-tnm64",
+   "title": "This is a Clue Trivia",
+   "category": "TRIVIA",
+   "venue": "River North Brewery - RiNo Taproom",
+   "address": "3400 Blake St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-sobo-151-bar-grill-tnm65",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Sobo 151 Bar & Grill",
+   "address": "151 S Broadway",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-spangalang-brewery-tnm66",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Spangalang Brewery",
+   "address": "2736 Welton St #102",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-spanky-s-roadhouse-tnm67",
+   "title": "Challenge Entertainment Trivia",
+   "category": "TRIVIA",
+   "venue": "Spanky's Roadhouse",
+   "address": "1800 E Evans Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-station-26-brewing-co-tnm68",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Station 26 Brewing Co.",
+   "address": "7045 E 38th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-stem-ciders-rino-tnm69",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Stem Ciders RiNo",
+   "address": "3040 Blake St #101",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-stoney-s-bar-and-grill-tnm70",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Stoney's Bar and Grill",
+   "address": "1111 Lincoln St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-stoney-s-sloans-lake-tnm71",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Stoney's Sloans Lake",
+   "address": "1565 N Raleigh St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-stoney-s-uptown-joint-tnm72",
+   "title": "This is a Clue Trivia",
+   "category": "TRIVIA",
+   "venue": "Stoney's Uptown Joint",
+   "address": "1035 E 17th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-table-public-house-tnm73",
+   "title": "Hopped Up Trivia CO Trivia",
+   "category": "TRIVIA",
+   "venue": "Table Public House",
+   "address": "2190 S Platte River Dr",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-99ers-sports-bar-tnm74",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "The 99ers Sports Bar",
+   "address": "909 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-british-bulldog-tnm75",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "The British Bulldog",
+   "address": "3560 Chestnut Pl",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-horseshoe-lounge-tnm76",
+   "title": "Colorado Trivia League Trivia",
+   "category": "TRIVIA",
+   "venue": "The Horseshoe Lounge",
+   "address": "414 E 20th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-monkey-barrel-tnm77",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "The Monkey Barrel",
+   "address": "4401 Tejon St",
+   "city": "Denver",
+   "startTime": "18:40",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-pearl-tnm78",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "The Pearl",
+   "address": "2195 California St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-radiator-tnm79",
+   "title": "This is a Clue Trivia",
+   "category": "TRIVIA",
+   "venue": "The Radiator",
+   "address": "2139 W 44th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-three-dogs-tavern-tnm80",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Three Dogs Tavern",
+   "address": "3390 W 32nd Ave",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-trashhawk-tavern-tnm81",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "TrashHawk Tavern",
+   "address": "1539 S Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-waldsch-nke-ciders-coffee-tnm82",
+   "title": "This is a Clue Trivia",
+   "category": "TRIVIA",
+   "venue": "Waldschänke Ciders & Coffee",
+   "address": "4100 Jason St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-wild-corgi-pub-tnm83",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Wild Corgi Pub",
+   "address": "1223 E 13th Ave",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-will-call-tnm84",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Will Call",
+   "address": "3043 Brighton Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-wyman-s-tnm85",
+   "title": "Not Rocket Science Trivia Trivia",
+   "category": "TRIVIA",
+   "venue": "Wyman's",
+   "address": "2033 E 13th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-yacht-club-tnm86",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Yacht Club",
+   "address": "3701 N Williams St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-zuni-street-brewing-company-tnm87",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Zuni Street Brewing Company",
+   "address": "2355 W 29th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-charlie-brown-s-bar-grill-mus0",
+   "title": "Piano Bar Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Charlie Brown's Bar & Grill",
+   "address": "980 Grant St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Live piano every night from 6 PM. Confirmed on the bar's own website.",
+   "price": null,
+   "url": "https://charliebrownsbarandgrill.com/",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-herb-s-mus1",
+   "title": "Monday Night Jazz",
+   "category": "LIVE_MUSIC",
+   "venue": "Herb's",
+   "address": "2057 Larimer St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Jazz, 9 PM to 1 AM. Usually no cover.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "live-music-herb-s-mus2",
+   "title": "B3 Jazz Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Herb's",
+   "address": "2057 Larimer St",
+   "city": "Denver",
+   "startTime": "21:30",
+   "description": "Organ jazz jam, 9:30 PM to 1:30 AM. Usually no cover.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-herb-s-mus3",
+   "title": "Hump Day Funk Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Herb's",
+   "address": "2057 Larimer St",
+   "city": "Denver",
+   "startTime": "21:30",
+   "description": "Open funk jam, 9:30 PM to 1:30 AM. Usually no cover.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-meadowlark-mus4",
+   "title": "Monday Jazz",
+   "category": "LIVE_MUSIC",
+   "venue": "The Meadowlark",
+   "address": "2701 Larimer St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Weekly jazz night.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-meadowlark-mus5",
+   "title": "Off The Cuff Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "The Meadowlark",
+   "address": "2701 Larimer St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Jazz, funk, soul, hip-hop and R&B jam.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-monolith-brewing-mus6",
+   "title": "Funk'd Up Tuesdays",
+   "category": "LIVE_MUSIC",
+   "venue": "Monolith Brewing",
+   "address": "1290 S Broadway",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Funk jam, 6:30 to 10 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-monolith-brewing-mus7",
+   "title": "Wednesday Bluegrass Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Monolith Brewing",
+   "address": "1290 S Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Bluegrass jam, 7 to 9 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-broadway-roxy-mus8",
+   "title": "Wine Wednesday Open Jazz Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Broadway Roxy",
+   "address": "554 S Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Open jazz jam, 7 to 10 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-vine-street-pub-brewery-mus9",
+   "title": "Bluegrass Tuesdays",
+   "category": "LIVE_MUSIC",
+   "venue": "Vine Street Pub & Brewery",
+   "address": "1700 Vine St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Bluegrass, 7 to 9:30 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-vine-street-pub-brewery-mus10",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "Vine Street Pub & Brewery",
+   "address": "1700 Vine St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Open mic, any genre, 6 to 8 PM. First Sunday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    1
+   ],
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-goosetown-tavern-mus11",
+   "title": "Open Mic Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Goosetown Tavern",
+   "address": "3242 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Open mic, any genre.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-goosetown-tavern-mus12",
+   "title": "Jazz, Funk & Friends Open Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Goosetown Tavern",
+   "address": "3242 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Blues, funk and jazz jam, 6 to 9:30 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-berkeley-inn-mus13",
+   "title": "Open Mic with Tony Rosario",
+   "category": "LIVE_MUSIC",
+   "venue": "Berkeley Inn",
+   "address": "3834 Tennyson St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Open mic, 7 to 10 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-velvet-banjo-mus14",
+   "title": "Open Mic Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Velvet Banjo",
+   "address": "741 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Open mic, 8 to 11 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-river-mus15",
+   "title": "Inner Circle Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "River",
+   "address": "3500 Delgany St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open mic: music, hip-hop, R&B, poetry.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-crazy-mountain-taproom-mus16",
+   "title": "Acoustic Open Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Crazy Mountain Taproom",
+   "address": "1505 N Ogden St",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Acoustic jam, 5 to 8 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-crazy-mountain-taproom-mus17",
+   "title": "Music Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "Crazy Mountain Taproom",
+   "address": "1505 N Ogden St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Music-only open mic, 7 to 10 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-knotted-root-brewery-mus18",
+   "title": "Open Mic Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Knotted Root Brewery",
+   "address": "5126 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Open mic, 6 to 9 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-table-public-house-mus19",
+   "title": "Bluegrass Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Table Public House",
+   "address": "2190 S Platte River Dr",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Bluegrass jam, 6:30 to 8:45 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-lincoln-s-roadhouse-mus20",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "Lincoln's Roadhouse",
+   "address": "1201 S Pearl St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Blues and rock open mic, 7 to 10 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-lincoln-s-roadhouse-mus21",
+   "title": "Live Blues & Rock",
+   "category": "LIVE_MUSIC",
+   "venue": "Lincoln's Roadhouse",
+   "address": "1201 S Pearl St",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Live blues, rock and rockabilly bands. No cover. Start time not published.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-lion-s-lair-mus22",
+   "title": "Wednesday Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "Lion's Lair",
+   "address": "2022 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Rock, metal, indie open mic, 8 PM to midnight.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-trashhawk-tavern-mus23",
+   "title": "Bluegrass Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "TrashHawk Tavern",
+   "address": "1539 S Broadway",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Bluegrass jam, 1st, 3rd and 5th Thursdays.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    1,
+    3,
+    5
+   ],
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-legacy-saloon-mus24",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "The Legacy Saloon",
+   "address": "4800 Packing House Rd",
+   "city": "Denver",
+   "startTime": "16:30",
+   "description": "Open mic, 3rd Thursday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    3
+   ],
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-city-o-city-mus25",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "City O' City",
+   "address": "206 E 13th Ave",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Open mic, 3rd Thursday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    3
+   ],
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-seven-grand-mus26",
+   "title": "Thursday Jazz Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Seven Grand",
+   "address": "1855 Blake St Suite 160",
+   "city": "Denver",
+   "startTime": "20:30",
+   "description": "Weekly jazz jam.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-seedstock-brewery-mus27",
+   "title": "Sunday Bluegrass Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Seedstock Brewery",
+   "address": "3610 W Colfax Ave",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Bluegrass jam, 5 to 7 PM.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-fiction-beer-company-mus28",
+   "title": "Denver Celtic Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Fiction Beer Company",
+   "address": "7101 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Irish session, 3rd Saturday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    3
+   ],
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-squire-lounge-mus29",
+   "title": "Young Squire Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "The Squire Lounge",
+   "address": "1800 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "21:45",
+   "description": "Open mic, 9:45 PM to midnight.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-wash-park-grille-mus30",
+   "title": "Local Jam Musicians",
+   "category": "LIVE_MUSIC",
+   "venue": "Wash Park Grille",
+   "address": "1096 S Gaylord St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Local jam musicians. No cover; $10 tip suggested.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-appaloosa-grill-mus31",
+   "title": "Live Music Nightly",
+   "category": "LIVE_MUSIC",
+   "venue": "Appaloosa Grill",
+   "address": "535 16th St Mall",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Live music every night (rock, jazz, hip-hop). Usually no cover. Start time not published.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-your-mom-s-house-mus32",
+   "title": "Live Music Nightly",
+   "category": "LIVE_MUSIC",
+   "venue": "Your Mom's House",
+   "address": "608 E 13th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Local bands, DJs and open jams, 7 PM to 2 AM.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-two-moons-music-hall-mus33",
+   "title": "Tuesday Jazz",
+   "category": "LIVE_MUSIC",
+   "venue": "Two Moons Music Hall",
+   "address": "2944 Larimer St",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Jazz. Usually no cover on weekdays. Start time not published.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-two-moons-music-hall-mus34",
+   "title": "Singer-Songwriter Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Two Moons Music Hall",
+   "address": "2944 Larimer St",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Singer-songwriters. Usually no cover. Start time not published.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-two-moons-music-hall-mus35",
+   "title": "Latin & Honky-Tonk Night",
+   "category": "LIVE_MUSIC",
+   "venue": "Two Moons Music Hall",
+   "address": "2944 Larimer St",
+   "city": "Denver",
+   "startTime": null,
+   "description": "Latin and honky-tonk. Start time not published.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-river-bar-mus36",
+   "title": "Monday Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "River Bar",
+   "address": "3759 Chestnut Pl",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Open mic, 9 PM to 2 AM.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "live-music-river-bar-mus37",
+   "title": "Hip-Hop Thursday",
+   "category": "LIVE_MUSIC",
+   "venue": "River Bar",
+   "address": "3759 Chestnut Pl",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Hip-hop night.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "live-music-bar-404-mus38",
+   "title": "Wednesday Smooth Jazz",
+   "category": "LIVE_MUSIC",
+   "venue": "Bar 404",
+   "address": "404 Broadway",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Smooth jazz night.",
+   "price": null,
+   "url": "https://westword.com/music/best-denver-bars-restaurants-live-music-12851667",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-dazzle-mus39",
+   "title": "Live Jazz",
+   "category": "LIVE_MUSIC",
+   "venue": "Dazzle",
+   "address": "1080 14th St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Live jazz most nights; many shows ticketed.",
+   "price": null,
+   "url": "https://hitthetown.app/denver/live-music-nights/",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-nocturne-mus40",
+   "title": "Live Jazz",
+   "category": "LIVE_MUSIC",
+   "venue": "Nocturne",
+   "address": null,
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Live jazz sets from 6 PM.",
+   "price": null,
+   "url": "https://hitthetown.app/denver/live-music-nights/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  }
+ ]
+}
