@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Denver Party App</title>
+  <meta name="description" content="Concerts, festivals, bar theme nights, karaoke, trivia and live music in Denver.">
+  <meta name="theme-color" content="#04121c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Denver Party">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splash" aria-hidden="true"><img src="icons/icon-512.png" alt=""></div>
+
+  <main id="list-view">
+    <header class="bar">
+      <h1>Denver Party App</h1>
+      <button id="refresh" class="icon-btn" aria-label="Refresh">&#x21bb;</button>
+    </header>
+    <section class="filters">
+      <div class="label">When</div>
+      <div class="chips" id="range-chips"></div>
+      <div class="label">What</div>
+      <div class="chips" id="cat-chips"></div>
+    </section>
+    <div id="notices"></div>
+    <div id="install-tip" class="notice" hidden>
+      To put this on your home screen: tap the Share button <span class="share-glyph">&#x2191;&#xFE0E;</span> at the bottom of Safari, then <b>Add to Home Screen</b>.
+      <button class="link-btn" id="dismiss-tip">Got it</button>
+    </div>
+    <div id="count" class="count"></div>
+    <ul id="events" class="events"></ul>
+  </main>
+
+  <section id="detail-view" hidden>
+    <header class="bar">
+      <button id="back" class="icon-btn" aria-label="Back">&#x2190;</button>
+      <h1>Event details</h1>
+    </header>
+    <div id="detail" class="detail"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
