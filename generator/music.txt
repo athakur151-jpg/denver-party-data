@@ -39,3 +39,11 @@ River Bar|Hip-Hop Thursday|Thu|9 PM|3759 Chestnut Pl|Hip-hop night.|https://west
 Bar 404|Wednesday Smooth Jazz|Wed|7 PM|404 Broadway|Smooth jazz night.|https://westword.com/music/best-denver-bars-restaurants-live-music-12851667|
 Dazzle|Live Jazz|Mon,Wed,Thu,Fri,Sat,Sun|6:30 PM|1080 14th St|Live jazz most nights; many shows ticketed.|https://hitthetown.app/denver/live-music-nights/|
 Nocturne|Live Jazz|Wed,Thu,Fri,Sat,Sun|6 PM||Live jazz sets from 6 PM.|https://hitthetown.app/denver/live-music-nights/|
+Swallow Hill Music (Quinlan Cafe)|Monday Night Jam|Mon|8 PM|71 E Yale Ave|Weekly community jam.|https://foxlessons.com/jams/denver/|
+Swallow Hill Music (Quinlan Cafe)|Tuesday Night Jam|Tue|8 PM|71 E Yale Ave|Weekly community jam.|https://foxlessons.com/jams/denver/|
+Swallow Hill Music (Quinlan Cafe)|Swallow Hill Open Mic|Thu|7 PM|71 E Yale Ave|Open mic, 7 to 9 PM. 2nd Thursday of the month.|https://foxlessons.com/jams/denver/|2
+Broadway Roxy|Singer Songwriter Open Mic|Tue|6:30 PM|554 S Broadway|Singer-songwriter open mic on the 1st and last Tuesday of the month.|https://foxlessons.com/jams/denver/|1
+SAME Cafe|So All May Express Open Mic|Wed|6:30 PM|2023 E Colfax Ave|Open mic, 6:30 to 9 PM. 3rd Wednesday of the month.|https://foxlessons.com/jams/denver/|3
+Denver Art Society|Denver Art Society Open Mic|Fri|7 PM|738 Santa Fe Dr|Open mic, 7 to 10 PM. 2nd Friday of the month.|https://foxlessons.com/jams/denver/|2
+The Audacious Space|Monster Open Mic|Fri|7 PM|1373 N Grant St|Open mic, 7 to 9 PM. 1st Friday of the month.|https://foxlessons.com/jams/denver/|1
+The Green House Connection Center|Rainbow Rhythm Open Mic & Jam|Sat|7 PM|4700 Claude Ct|Open mic and jam, 7 to 11 PM. 2nd Saturday of the month.|https://foxlessons.com/jams/denver/|2

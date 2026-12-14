@@ -77,7 +77,7 @@ Park Center Lounge|ALL||12011 N Pecos St|Westminster
 Punch Bowl Social|Fri|9 PM|65 Broadway|Denver
 Rare Karaoke Cafe|Tue,Wed,Thu,Fri,Sat,Sun|6 PM|9535 Park Meadows Dr|Lone Tree
 Rumours Karaoke Cafe|Mon,Tue,Wed,Thu,Fri|6 PM|450 E 17th Ave #110|Denver
-Rumours Karaoke Cafe|Sat,Sun|4 PM|450 E 17th Ave #110|Denver
+Rumours Karaoke Cafe|Sat,Sun|6 PM|450 E 17th Ave #110|Denver
 Skylark Lounge (Alley Cat Karaoke)|Wed|9 PM|140 S Broadway|Denver
 Sobo 151 Bar & Grill|Thu,Sat|9:30 PM|151 S Broadway|Denver
 Spangalang Brewery|Sun|4 PM|2736 Welton St|Denver
@@ -180,10 +180,53 @@ for i,l in enumerate(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file
     v,ti,d,tm,a,desc,u,w=l.split("|")
     days=ALL if d=="ALL" else [D[x] for x in d.split(",")]
     add(ti,"LIVE_MUSIC",v,a,"Denver",days,tm or None,desc,None,u,idx=f"mus{i}",weeks=[int(x) for x in w.split(",")] if w else None)
+# Weekly refresh 2026-12-14: new weekly theme nights (outxout), dated specials (do303, bar sites, NYE roundup)
+add("Undie Mondays","THEME_NIGHT","Charlie's Denver","900 E Colfax Ave","Denver",["MONDAY"],"8 PM","Weekly underwear party night.",None,OUT,idx="undie")
+add("Balls In Hand Pool Tournament","THEME_NIGHT","Charlie's Denver","900 E Colfax Ave","Denver",["WEDNESDAY"],"6 PM","Weekly pool tournament.","$5 buy-in",OUT,idx="pool")
+add("Irish New Year's Party","THEME_NIGHT","The Irish Rover","54 S Broadway","Denver",time="3 PM",desc="NYE party 3 PM to 2 AM with an Irish-time midnight toast at 5 PM. Family friendly until 8 PM, then 21+.",price="No cover",url=IR,date="2026-12-31",idx="ir-nye")
+D3="https://do303.com/events/"
+for ti,c,v,d,path in [("Holiday Party & Bird Trivia","TRIVIA","The Rayback Collective","2026-12-14","2026/12/14/holiday-party-bird-trivia-tickets"),
+("Sarah Hester Ross: A C*nty Christmas","THEME_NIGHT","The Clocktower Cabaret","2026-12-14","2026/12/14/sarah-hester-ross-c-nty-christmas-tickets"),
+("Alt Rock Queens of the 90's: Cranberries, Alanis & Garbage Tributes","LIVE_MUSIC","Federal Theatre","2026-12-18","2026/12/18/alt-rock-queens-of-the-90-s-tributes-to-the-cranberries-alanis-morissette-and-garbage-tickets"),
+("MTV Unplugged Tribute Show feat. TEN","LIVE_MUSIC","Lost Lake Lounge","2026-12-19","2026/12/19/mtv-unplugged-tribute-show-feat-ten-w-soul-in-the-water-lounge-fly-hatrick-tickets"),
+("Race into 2027: NYE Party","THEME_NIGHT","F1 Arcade","2026-12-31","2026/12/31/race-into-2027-nye-party-tickets"),
+("Open House feat. Housewife","THEME_NIGHT","Larimer Lounge","2027-01-01","2027/1/1/open-house-feat-housewife-w-james-grebb-outlier-tickets"),
+("Decadence Recovery Party: Peekaboo","THEME_NIGHT","The Church Nightclub","2027-01-02","2027/1/2/decadence-recovery-party-peekaboo-tickets"),
+("The Taylor Party: Taylor Swift Night","THEME_NIGHT","Ophelia's Electric Soapbox","2027-01-15","2027/1/15/the-taylor-party-taylor-swift-night-tickets"),
+("Ten Years Gone: A Led Zeppelin Tribute","LIVE_MUSIC","Ophelia's Electric Soapbox","2027-01-16","2027/1/16/ten-years-gone-a-led-zeppelin-tribute-tickets")]:
+    add(ti,c,v,None,"Denver",desc="Start time not published; check the venue.",url=D3+path,date=d,idx="d3-"+d)
+NYE="https://newyearspartydenver.com/denver-new-years-eve-parties-2026/"
+for v,a,tm,pr,extra in [("#VYBE","1027 N Broadway","6 PM","From $12.51",""),
+("Nocturne Jazz & Supper Club","1330 27th St","6 PM","$85 to $342","Early seating 6 PM, late seating 9 PM."),
+("FIRE at the ART Hotel","1201 Broadway","7 PM","$12.51",""),
+("Broderick","1080 S Gaylord St","7 PM","$76.54","Masquerade party."),
+("ViewHouse Ballpark","2015 Market St","8 PM","$85.39","Includes five drink tickets."),
+("Cooper Lounge (Union Station)","1701 Wynkoop St","8 PM","$244",""),
+("Tapster LoHi","3200 Tejon St","8 PM","$71.21",""),
+("Improper City","3201 Walnut St","8 PM","$55.20",""),
+("Avanti Food & Beverage","3200 N Pecos St","8:30 PM","$135.23",""),
+("NOVEL RiNo","1350 40th St","9 PM","From $55.20",""),
+("Punch Bowl Social","65 Broadway","9 PM","$33.27",""),
+("Bar Red","437 W Colfax Ave","9 PM","$28.52",""),
+("NATIV","1612 Wazee St","9 PM","$28.52",""),
+("Ophelia's Electric Soapbox","1215 20th St","8 PM","$35.10","Doors 8 PM."),
+("Tracks",None,"8 PM","From $15",""),
+("Club Vinyl",None,"9 PM","From $24.95","Time Machine and Tamasha Nights parties."),
+("The Marquis",None,"9:30 PM","From $28","Doors 9:30 PM, show 10 PM."),
+("The Church Nightclub",None,"10 PM","$34.95","Doors 10 PM."),
+("Summit",None,"9 PM","From $35",""),
+("HQ",None,"9 PM","$27.25",""),
+("Que Bueno Suerte",None,"9 PM","$33.85 to $39.19",""),
+("Bar Standard",None,"9 PM","From $22.22","")]:
+    add("New Year's Eve Party","THEME_NIGHT",v,a,"Denver",time=tm,desc=("New Year's Eve party. "+extra).strip()+" Prices include fees where listed.",price=pr,url=NYE,date="2026-12-31",idx="nye-"+slug(v))
+# Drop dated specials and pop-up windows that have already passed (Denver date)
+import datetime as _dt
+_today=(_dt.datetime.now(_dt.timezone.utc)-_dt.timedelta(hours=7)).date().isoformat()
+out[:]=[o for o in out if not (o.get("date") and o["date"]<_today) and not (o.get("endsOn") and o["endsOn"]<_today)]
 # Denver proper only (City and County of Denver)
 out[:]=[o for o in out if o["city"]=="Denver"]
 for o in out:
     if not o["address"]: o["address"]=None
 ids=[o["id"] for o in out]; assert len(ids)==len(set(ids)), [i for i in ids if ids.count(i)>1]
-json.dump({"_comment":"Bar nights in the City and County of Denver compiled 2026-12-08 from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.","barNights":out},open(sys.argv[1],"w"),indent=1,ensure_ascii=False)
+json.dump({"_comment":"Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-14, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.","barNights":out},open(sys.argv[1],"w"),indent=1,ensure_ascii=False)
 print(len(out))
