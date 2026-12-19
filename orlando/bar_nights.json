@@ -1,0 +1,897 @@
+{
+ "_comment": "Bar nights in and around downtown Orlando, FL (about 2 miles out, plus Baldwin Park) compiled 2026-12-19 from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
+ "barNights": [
+  {
+   "id": "trivia-the-hideaway-epic-trivia-mon",
+   "title": "Epic Trivia",
+   "category": "TRIVIA",
+   "venue": "The Hideaway",
+   "address": "523 Virginia Dr",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Weekly team trivia in Ivanhoe Village.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-savoy-orlando-george-s-big-gay-game-show-tue",
+   "title": "George's Big Gay Game Show",
+   "category": "TRIVIA",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "18:00",
+   "description": "Game-show trivia hosted by George Wallace.",
+   "price": "Free",
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-barley-vine-biergarten-trivia-night-tue",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Barley & Vine Biergarten",
+   "address": "2406 E Washington St",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Weekly trivia in the Milk District beer garden.",
+   "price": "Free",
+   "url": "https://www.orlandodatenightguide.com/places-to-play-bar-trivia-in-orlando-11999/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-gator-s-dockside-baldwin-park-think-tank-trivia-wed",
+   "title": "Think Tank Trivia",
+   "category": "TRIVIA",
+   "venue": "Gator's Dockside Baldwin Park",
+   "address": "4982 New Broad St",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Weekly team trivia in Baldwin Park. Start time not published.",
+   "price": "Free",
+   "url": "https://www.orlandodatenightguide.com/places-to-play-bar-trivia-in-orlando-11999/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-ivanhoe-park-brewing-co-trivia-night-thu",
+   "title": "Trivia Night",
+   "category": "TRIVIA",
+   "venue": "Ivanhoe Park Brewing Co.",
+   "address": "1300 Alden Rd",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Taproom trivia, 7-9 PM.",
+   "price": "Free",
+   "url": "https://ivanhoeparkbrewing.com/events/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-savoy-orlando-thursday-trivia-with-michael-wanzie-thu",
+   "title": "Thursday Trivia with Michael Wanzie",
+   "category": "TRIVIA",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "18:30",
+   "description": "Free weekly trivia, 6:30-8 PM.",
+   "price": "Free",
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-big-daddy-s-karaoke-night-mon-tue-wed-thu-fri-sat-sun",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Big Daddy's",
+   "address": "3001 Corrine Dr",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Nightly karaoke at the Audubon Park dive bar.",
+   "price": "Free",
+   "url": "https://findkaraoke.net/orlando",
+   "verified": true,
+   "days": [
+    "MONDAY",
+    "TUESDAY",
+    "WEDNESDAY",
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-savoy-orlando-karaoke-tuesdays-tue",
+   "title": "Karaoke Tuesdays",
+   "category": "KARAOKE",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Hosted by Paige Lashae, 8-11 PM.",
+   "price": "Free",
+   "url": "https://outxout.com/event/ivanh-karao-58df4e0a",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-d-junction-island-bar-restaurant-karaoke-wed",
+   "title": "Karaoke",
+   "category": "KARAOKE",
+   "venue": "D'Junction Island Bar & Restaurant",
+   "address": "2141 W Colonial Dr",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Karaoke sign-up 7 PM (doors 5 PM).",
+   "price": "Free",
+   "url": "https://findkaraoke.net/orlando",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-anthem-orlando-karaoke-night-with-ken-t-wed",
+   "title": "Karaoke Night with Ken T.",
+   "category": "KARAOKE",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Karaoke on the 2nd and 4th Wednesdays. 21+.",
+   "price": "Free",
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "weeksOfMonth": [
+    2,
+    4
+   ],
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "karaoke-chronic-guru-lounge-live-band-karaoke-with-the-smacks-thu",
+   "title": "Live Band Karaoke with The Smacks",
+   "category": "KARAOKE",
+   "venue": "Chronic Guru Lounge",
+   "address": "16 W Pine St",
+   "city": "Orlando",
+   "startTime": "21:00",
+   "description": "Sing with a live band, 9 PM to midnight.",
+   "price": "Free",
+   "url": "https://findkaraoke.net/orlando",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-savoy-orlando-thursday-karaoke-thu",
+   "title": "Thursday Karaoke",
+   "category": "KARAOKE",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Hosted by Kevin Vargas, 8-11 PM.",
+   "price": "Free",
+   "url": "https://outxout.com/event/ivanh-karao-58df4e0a",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-savoy-orlando-sunday-karaoke-sun",
+   "title": "Sunday Karaoke",
+   "category": "KARAOKE",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "14:00",
+   "description": "Afternoon karaoke, 2-7 PM.",
+   "price": "Free",
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "karaoke-will-s-pub-dykeoke-dyke-nite-orlando-2026-12-28",
+   "title": "Dykeoke - Dyke Nite Orlando",
+   "category": "KARAOKE",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "19:30",
+   "description": "Karaoke party night.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-28"
+  },
+  {
+   "id": "live-music-the-falcon-bar-gallery-open-mic-tue",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "The Falcon Bar & Gallery",
+   "address": "819 E Washington St",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Thornton Park open mic: music, poetry, comedy. Sign-up 7 PM.",
+   "price": "Free",
+   "url": "https://eventbrite.com/e/open-mic-thefalconbar-tickets-212030718587",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-will-s-pub-ukulaliens-holiday-uke-jam-2026-12-20",
+   "title": "Ukulaliens Holiday Uke Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "14:00",
+   "description": "Holiday ukulele jam.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-20"
+  },
+  {
+   "id": "live-music-will-s-pub-rory-dklimb-unwanted-superheroes-the-4js-2026-12-20",
+   "title": "Rory, DKLIMB, Unwanted Superheroes, The 4Js",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Local bands.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-20"
+  },
+  {
+   "id": "live-music-will-s-pub-the-exploding-plastic-bartenderz-2026-12-21",
+   "title": "The Exploding Plastic Bartenderz",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Velvet Underground & Nico tribute.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-21"
+  },
+  {
+   "id": "live-music-will-s-pub-katana-long-for-rest-torn-from-silence-more-2026-12-22",
+   "title": "katana, long for rest, torn from silence & more",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Heavy local bill.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-22"
+  },
+  {
+   "id": "live-music-will-s-pub-20-years-of-angst-tribute-ft-deserted-will-2026-12-23",
+   "title": "20 Years of Angst Tribute ft. Deserted Will",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Emo/pop-punk tribute night.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-23"
+  },
+  {
+   "id": "live-music-will-s-pub-holiday-hours-2026-12-24",
+   "title": "Holiday Hours!",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Christmas Eve show.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-24"
+  },
+  {
+   "id": "live-music-will-s-pub-eden-s-blessing-no-rum-gatorbaby-2026-12-26",
+   "title": "Eden's Blessing, No Rum, GatorBaby",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Local bands.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "live-music-will-s-pub-deer-dance-as-system-of-a-down-tyrant-s-circle-as-celtic-frost-2026-12-27",
+   "title": "Deer Dance (as System of a Down) & Tyrant's Circle (as Celtic Frost)",
+   "category": "LIVE_MUSIC",
+   "venue": "Will's Pub",
+   "address": "1042 N Mills Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Tribute night.",
+   "price": null,
+   "url": "https://app.discotech.me/orlando/wills-pub",
+   "verified": true,
+   "date": "2026-12-27"
+  },
+  {
+   "id": "theme-night-chronic-guru-lounge-dirty-bingo-mon",
+   "title": "Dirty Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Chronic Guru Lounge",
+   "address": "16 W Pine St",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Adults-only bingo by Epic Trivia.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-ivanhoe-park-brewing-co-texas-hold-em-mondays-mon",
+   "title": "Texas Hold 'Em Mondays",
+   "category": "THEME_NIGHT",
+   "venue": "Ivanhoe Park Brewing Co.",
+   "address": "1300 Alden Rd",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Free poker night at the brewery.",
+   "price": "Free",
+   "url": "https://ivanhoeparkbrewing.com/events/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-encore-mondays-mon",
+   "title": "Encore Mondays",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Drag king showcase.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-tree-house-show-drag-competitions-mon",
+   "title": "Tree House Show & Drag Competitions",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "22:00",
+   "description": "Weekly drag competition.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-spotlight-tuesday-tue",
+   "title": "Spotlight Tuesday",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Rotating lineup of performers, including drag.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-rewind-wednesdays-wed",
+   "title": "Rewind Wednesdays",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "15:00",
+   "description": "80s, 90s, 2000s and showtunes, 3 PM to midnight.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-bingo-untucked-wed",
+   "title": "Bingo Untucked",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "18:00",
+   "description": "Drag bingo hosted by Chantel Reshae, 6-8 PM.",
+   "price": null,
+   "url": "https://outxout.com/event/savoy-bingo-9b4334be",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-wednesday-drag-show-wed",
+   "title": "Wednesday Drag Show",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "22:00",
+   "description": "Late drag show, 10 PM-2 AM.",
+   "price": null,
+   "url": "https://outxout.com/blog/best-gay-bars-orlando",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-hideaway-music-bingo-wed",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "The Hideaway",
+   "address": "523 Virginia Dr",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Epic Trivia music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-walter-s-tavern-music-bingo-wed",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Walter's Tavern",
+   "address": "2105 N Orange Blossom Trl",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Epic Trivia music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-allure-lounge-bar-dirty-bingo-wed",
+   "title": "Dirty Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "The Allure Lounge & Bar",
+   "address": "13 W Pine St",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Adults-only bingo by Epic Trivia.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-baila-bachata-latin-night-thu",
+   "title": "¡Baila Bachata! Latin Night",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:30",
+   "description": "Bachata lesson at 8:30, then Latin Night with DJ Jery at 10 PM.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-vibra-thursdays-thu",
+   "title": "Vibra Thursdays",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "21:00",
+   "description": "Thursday DJ party.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-sapphic-fridays-fri",
+   "title": "Sapphic Fridays",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "22:00",
+   "description": "Dance party with DJ Nani Soul.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-s-bados-de-xtravaganza-sat",
+   "title": "Sábados de Xtravaganza",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Saturday Latin night.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-saturday-night-drag-show-sat",
+   "title": "Saturday Night Drag Show",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "21:30",
+   "description": "Drag show and dance party until 2 AM.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-harmony-saturday-sat",
+   "title": "Harmony Saturday",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "22:00",
+   "description": "Saturday DJ night.",
+   "price": "Free",
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-sunday-drag-brunch-sun",
+   "title": "Sunday Drag Brunch",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "11:00",
+   "description": "Drag brunch, 11 AM-2 PM.",
+   "price": null,
+   "url": "https://outxout.com/event/savoy-bingo-9b4334be",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-anthem-orlando-renaissance-sunday-funday-sun",
+   "title": "Renaissance Sunday Funday",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "14:00",
+   "description": "Sunday day party.",
+   "price": "Free",
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-t-dance-disco-sundays-sun",
+   "title": "T-Dance Disco Sundays",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "16:00",
+   "description": "Disco tea dance, 4-6 PM.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-savoy-orlando-retro-sundays-90s-00s-night-sun",
+   "title": "Retro Sundays: 90s & 00s Night",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "22:00",
+   "description": "90s and 2000s DJ night.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando-fl/events",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-office-orlando-bar-orlando-santacon-2026-2026-12-19",
+   "title": "Orlando SantaCon 2026",
+   "category": "THEME_NIGHT",
+   "venue": "The Office Orlando Bar",
+   "address": "17 S Orange Ave",
+   "city": "Orlando",
+   "startTime": "16:00",
+   "description": "Santa-suited downtown bar crawl starting at The Office.",
+   "price": "Free",
+   "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+   "verified": true,
+   "date": "2026-12-19"
+  },
+  {
+   "id": "theme-night-southern-nights-orlando-legends-of-drag-christmas-edition-2026-12-20",
+   "title": "Legends of Drag: Christmas Edition",
+   "category": "THEME_NIGHT",
+   "venue": "Southern Nights Orlando",
+   "address": "375 S Bumby Ave",
+   "city": "Orlando",
+   "startTime": "14:00",
+   "description": "Holiday drag show.",
+   "price": null,
+   "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
+   "verified": true,
+   "date": "2026-12-20"
+  },
+  {
+   "id": "theme-night-anthem-orlando-dragged-from-the-grave-haunted-holidays-drag-showcase-2026-12-21",
+   "title": "Dragged From The Grave: Haunted Holidays Drag Showcase",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "Holiday drag showcase.",
+   "price": null,
+   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
+   "verified": true,
+   "date": "2026-12-21"
+  },
+  {
+   "id": "theme-night-anthem-orlando-blackout-nye-2026-12-31",
+   "title": "BLACKOUT NYE",
+   "category": "THEME_NIGHT",
+   "venue": "Anthem Orlando",
+   "address": "100 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "21:00",
+   "description": "All-black-themed NYE party with DJ Liza Rodriguez, 9 PM-4 AM. 21+.",
+   "price": "$10-$30",
+   "url": "https://anthemorlando.com/downtown-orlando-new-years-eve-2026-2027/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-savoy-orlando-new-year-s-eve-at-savoy-2026-12-31",
+   "title": "New Year's Eve at Savoy",
+   "category": "THEME_NIGHT",
+   "venue": "Savoy Orlando",
+   "address": "1913 N Orange Ave",
+   "city": "Orlando",
+   "startTime": "20:00",
+   "description": "NYE party, 8 PM-3 AM. Only 50 general tickets; patio VIP and tables available.",
+   "price": "$15+",
+   "url": "https://anthemorlando.com/downtown-orlando-new-years-eve-2026-2027/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "festival-thornton-park-district-thornton-park-nye-block-party-orange-ball-drop-2026-12-31",
+   "title": "Thornton Park NYE Block Party & Orange Ball Drop",
+   "category": "FESTIVAL",
+   "venue": "Thornton Park District",
+   "address": "E Washington St & Summerlin Ave",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Ticketed 21+ street party on E Washington St with Orlando's Orange Ball Drop at midnight. Start time not published yet (street closes at 2 PM).",
+   "price": null,
+   "url": "https://anthemorlando.com/downtown-orlando-new-years-eve-2026-2027/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-hotel-beauden-the-golden-masquerade-a-new-year-s-eve-ball-2026-12-31",
+   "title": "The Golden Masquerade: A New Year's Eve Ball",
+   "category": "THEME_NIGHT",
+   "venue": "Hotel Beauden",
+   "address": "325 S Orange Ave",
+   "city": "Orlando",
+   "startTime": "21:00",
+   "description": "Roaring Twenties ball with open bar and midnight toast, 9 PM-1 AM.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-ac-sky-bar-new-year-s-eve-party-at-ac-sky-bar-2026-12-31",
+   "title": "New Year's Eve Party at AC Sky Bar",
+   "category": "THEME_NIGHT",
+   "venue": "AC Sky Bar",
+   "address": "333 S Garland Ave",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Speakeasy-themed rooftop party with jazz, a DJ and a video ball drop. 21+.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-downtown-arts-district-midnight-on-magnolia-2026-12-31",
+   "title": "Midnight on Magnolia",
+   "category": "THEME_NIGHT",
+   "venue": "Downtown Arts District",
+   "address": "39 S Magnolia Ave",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Artsy NYE party with DJs, live art and a champagne toast.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-tori-tori-new-year-s-eve-2027-at-tori-tori-2026-12-31",
+   "title": "New Year's Eve 2027 at Tori Tori",
+   "category": "THEME_NIGHT",
+   "venue": "Tori Tori",
+   "address": "720 N Mills Ave",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "All-inclusive open bar, DJ, photo booth and midnight sparkler toast in Mills 50.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-grape-and-the-grain-kday-new-year-s-eve-celebration-2026-12-31",
+   "title": "KDAY! New Year's Eve Celebration",
+   "category": "THEME_NIGHT",
+   "venue": "Grape and the Grain",
+   "address": "1110 Virginia Dr",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Global dance music, champagne toast and food trucks in Ivanhoe Village.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-orlando-museum-of-art-new-years-eve-party-at-the-museum-2026-12-31",
+   "title": "New Years Eve Party at the Museum",
+   "category": "THEME_NIGHT",
+   "venue": "Orlando Museum of Art",
+   "address": "2416 N Mills Ave",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Live music, DJ and performers with a midnight toast.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-orlando-elks-lodge-una-noche-de-oro-nye-celebration-2026-12-31",
+   "title": "Una Noche de Oro: NYE Celebration",
+   "category": "THEME_NIGHT",
+   "venue": "Orlando Elks Lodge",
+   "address": "12 N Primrose Dr",
+   "city": "Orlando",
+   "startTime": "19:00",
+   "description": "Live Latin music and dancing, 7 PM-1 AM.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-great-southern-box-company-new-year-s-eve-celebration-at-toast-2026-12-31",
+   "title": "New Year's Eve Celebration at TOAST",
+   "category": "THEME_NIGHT",
+   "venue": "Great Southern Box Company",
+   "address": "2105 N Orange Blossom Trl",
+   "city": "Orlando",
+   "startTime": null,
+   "description": "Upscale NYE party with music and a midnight countdown.",
+   "price": null,
+   "url": "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando",
+   "verified": true,
+   "date": "2026-12-31"
+  }
+ ]
+}
