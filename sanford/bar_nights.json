@@ -1,0 +1,582 @@
+{
+ "_comment": "Bar nights in the City of Sanford, FL compiled 2026-12-19 from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
+ "barNights": [
+  {
+   "id": "trivia-deviant-wolfe-brewing-feisty-trivia-wed",
+   "title": "Feisty Trivia",
+   "category": "TRIVIA",
+   "venue": "Deviant Wolfe Brewing",
+   "address": "121 W 1st St",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "General-knowledge trivia, gift cards for top teams.",
+   "price": "Free",
+   "url": "https://www.deviantwolfebrewing.com/events/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-wop-s-hops-brewing-co-epic-trivia-wed",
+   "title": "Epic Trivia",
+   "category": "TRIVIA",
+   "venue": "Wop's Hops Brewing Co.",
+   "address": "419 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Weekly team trivia.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/venue/wops-hops/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-dees-brothers-brewery-new-that-trivia-wed",
+   "title": "New That! Trivia",
+   "category": "TRIVIA",
+   "venue": "Dees Brothers Brewery",
+   "address": "210 Magnolia Ave",
+   "city": "Sanford",
+   "startTime": "18:30",
+   "description": "Weekly taproom trivia.",
+   "price": "Free",
+   "url": "https://www.deesbrosbrew.com/taproom-events/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-rhonda-s-a-neighborhood-bar-rockin-trivia-tue",
+   "title": "Rockin' Trivia",
+   "category": "TRIVIA",
+   "venue": "Rhonda's A Neighborhood Bar",
+   "address": "2617 S Orlando Dr",
+   "city": "Sanford",
+   "startTime": "20:00",
+   "description": "Free to play, prizes for the top 3 teams.",
+   "price": "Free",
+   "url": "https://www.rockinrhonda.com/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-station-bar-grub-epic-trivia-tue",
+   "title": "Epic Trivia",
+   "category": "TRIVIA",
+   "venue": "The Station Bar & Grub",
+   "address": "109 S Palmetto Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Weekly team trivia.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-mellow-mushroom-sanford-epic-trivia-wed",
+   "title": "Epic Trivia",
+   "category": "TRIVIA",
+   "venue": "Mellow Mushroom Sanford",
+   "address": "1831 Rinehart Rd",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Weekly team trivia.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-buster-s-bistro-epic-trivia-thu",
+   "title": "Epic Trivia",
+   "category": "TRIVIA",
+   "venue": "Buster's Bistro",
+   "address": "300 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Weekly team trivia.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-rhonda-s-a-neighborhood-bar-karaoke-with-rhonda-fri-sat",
+   "title": "Karaoke with Rhonda",
+   "category": "KARAOKE",
+   "venue": "Rhonda's A Neighborhood Bar",
+   "address": "2617 S Orlando Dr",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "Karaoke hosted by Rhonda. Saturday is less certain, so call 407-330-3882 to confirm.",
+   "price": "Free",
+   "url": "https://www.rockinrhonda.com/",
+   "verified": true,
+   "days": [
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "karaoke-buster-s-bistro-karaoke-fri-sat",
+   "title": "Karaoke",
+   "category": "KARAOKE",
+   "venue": "Buster's Bistro",
+   "address": "300 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "22:00",
+   "description": "Weekend karaoke downtown.",
+   "price": "Free",
+   "url": "https://findkaraoke.net/sanford",
+   "verified": true,
+   "days": [
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "karaoke-throwbacks-sanford-karaoke-night-thu",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "Throwbacks Sanford",
+   "address": "418 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": null,
+   "description": "Thursday karaoke. Start time not published.",
+   "price": null,
+   "url": "https://findkaraoke.net/sanford",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "karaoke-west-end-trading-co-karaoke-night-in-the-venue-2026-12-26",
+   "title": "Karaoke Night in the Venue",
+   "category": "KARAOKE",
+   "venue": "West End Trading Co.",
+   "address": "202 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "Karaoke on the main stage.",
+   "price": "Free",
+   "url": "https://oazis.app/en/event/karaoke-night-in-the-venue-with-dj-ryan-sanford-2026-12-05",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "live-music-the-alley-blues-jam-sun",
+   "title": "Blues Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "The Alley",
+   "address": "114 S Park Ave",
+   "city": "Sanford",
+   "startTime": null,
+   "description": "Sanford's long-running blues jam. Players and listeners welcome.",
+   "price": "Free",
+   "url": "https://allmusicmagazine.com/venues/the-alley",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-alley-all-genres-jam-open-mic-tue",
+   "title": "All-Genres Jam & Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "The Alley",
+   "address": "114 S Park Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Open jam with a rotating host.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-alley-all-genres-jam-open-mic-wed",
+   "title": "All-Genres Jam & Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "The Alley",
+   "address": "114 S Park Ave",
+   "city": "Sanford",
+   "startTime": "20:00",
+   "description": "Open jam with a rotating host, runs late.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-alley-live-bands-on-the-alley-stage-thu-fri-sat",
+   "title": "Live Bands on the Alley Stage",
+   "category": "LIVE_MUSIC",
+   "venue": "The Alley",
+   "address": "114 S Park Ave",
+   "city": "Sanford",
+   "startTime": null,
+   "description": "Local bands most nights.",
+   "price": null,
+   "url": "https://allmusicmagazine.com/venues/the-alley",
+   "verified": true,
+   "days": [
+    "THURSDAY",
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-alley-groovin-on-a-saturday-afternoon-sat",
+   "title": "Groovin' on a Saturday Afternoon",
+   "category": "LIVE_MUSIC",
+   "venue": "The Alley",
+   "address": "114 S Park Ave",
+   "city": "Sanford",
+   "startTime": "14:00",
+   "description": "Afternoon open stage, full backline, 15-minute slots.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-west-end-trading-co-open-mic-mon",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "West End Trading Co.",
+   "address": "202 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "All art forms, full PA, 20-minute slots. Sign-up 8:30 PM. 18+.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "live-music-celery-city-craft-open-mic-with-rhenn-again-wed",
+   "title": "Open Mic with Rhenn Again",
+   "category": "LIVE_MUSIC",
+   "venue": "Celery City Craft",
+   "address": "114 S Palmetto Ave",
+   "city": "Sanford",
+   "startTime": "17:30",
+   "description": "Beer-garden open mic.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "live-music-deviant-wolfe-brewing-saturday-live-music-sat",
+   "title": "Saturday Live Music",
+   "category": "LIVE_MUSIC",
+   "venue": "Deviant Wolfe Brewing",
+   "address": "121 W 1st St",
+   "city": "Sanford",
+   "startTime": null,
+   "description": "Live music at the taproom.",
+   "price": "Free",
+   "url": "https://tastychomps.com/2025/04/10-craft-breweries-to-try-in-sanford-florida.html",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "live-music-tuffy-s-music-box-heart-of-glass-tribute-to-blondie-2026-12-26",
+   "title": "Heart of Glass: Tribute to Blondie",
+   "category": "LIVE_MUSIC",
+   "venue": "Tuffy's Music Box",
+   "address": "200 S Myrtle Ave",
+   "city": "Sanford",
+   "startTime": "20:00",
+   "description": "Blondie tribute band.",
+   "price": null,
+   "url": "https://tuffysmusicbox.com/events/",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "theme-night-west-end-trading-co-top-40-hits-with-dj-fabian-sat",
+   "title": "Top 40 Hits with DJ Fabian",
+   "category": "THEME_NIGHT",
+   "venue": "West End Trading Co.",
+   "address": "202 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "DJ night in the front bar.",
+   "price": "Free",
+   "url": "https://www.livenation.com/venue/rZ7HnEZ17a07V/west-end-trading-company-events",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-wet-spot-music-bingo-mon",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "The Wet Spot",
+   "address": "112 S Park Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Epic Trivia music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-wet-spot-music-bingo-thu",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "The Wet Spot",
+   "address": "112 S Park Ave",
+   "city": "Sanford",
+   "startTime": "19:30",
+   "description": "Epic Trivia music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-wet-spot-music-bingo-sun",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "The Wet Spot",
+   "address": "112 S Park Ave",
+   "city": "Sanford",
+   "startTime": "15:00",
+   "description": "Afternoon music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-tuffy-s-music-box-music-bingo-sun",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Tuffy's Music Box",
+   "address": "200 S Myrtle Ave",
+   "city": "Sanford",
+   "startTime": "15:00",
+   "description": "Afternoon music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-mellow-mushroom-sanford-music-bingo-thu",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Mellow Mushroom Sanford",
+   "address": "1831 Rinehart Rd",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Epic Trivia music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-el-zocalo-mexican-restaurant-music-bingo-tue",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "El Zocalo Mexican Restaurant",
+   "address": "406 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Epic Trivia music bingo.",
+   "price": "Free",
+   "url": "https://epictriviafl.com/find-a-show/",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-dees-brothers-brewery-beer-bingo-with-the-brothers-tue",
+   "title": "Beer Bingo with the Brothers",
+   "category": "THEME_NIGHT",
+   "venue": "Dees Brothers Brewery",
+   "address": "210 Magnolia Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Beer bingo (the 4th Tuesday is charity bingo instead).",
+   "price": "Free",
+   "url": "https://www.deesbrosbrew.com/taproom-events/",
+   "verified": true,
+   "weeksOfMonth": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-dees-brothers-brewery-ritz-theater-charity-bingo-tue",
+   "title": "Ritz Theater Charity Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "Dees Brothers Brewery",
+   "address": "210 Magnolia Ave",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Charity bingo benefiting the Ritz Theater.",
+   "price": null,
+   "url": "https://www.deesbrosbrew.com/taproom-events/",
+   "verified": true,
+   "weeksOfMonth": [
+    4
+   ],
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-rhonda-s-a-neighborhood-bar-beer-pong-fri",
+   "title": "Beer Pong",
+   "category": "THEME_NIGHT",
+   "venue": "Rhonda's A Neighborhood Bar",
+   "address": "2617 S Orlando Dr",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "Beer pong tournament, $5 buy-in. Karaoke the same night.",
+   "price": "$5",
+   "url": "https://www.rockinrhonda.com/",
+   "verified": true,
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "theme-night-rhonda-s-a-neighborhood-bar-steel-dart-tournament-wed",
+   "title": "Steel Dart Tournament",
+   "category": "THEME_NIGHT",
+   "venue": "Rhonda's A Neighborhood Bar",
+   "address": "2617 S Orlando Dr",
+   "city": "Sanford",
+   "startTime": "19:00",
+   "description": "Check-in 7 PM, first dart 7:30. $10 buy-in, 20 players max.",
+   "price": "$10",
+   "url": "https://www.rockinrhonda.com/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-deviant-wolfe-brewing-tabletop-thursday-thu",
+   "title": "Tabletop Thursday",
+   "category": "THEME_NIGHT",
+   "venue": "Deviant Wolfe Brewing",
+   "address": "121 W 1st St",
+   "city": "Sanford",
+   "startTime": null,
+   "description": "Board game night. Bring a game or grab one off the shelf.",
+   "price": "Free",
+   "url": "https://www.deviantwolfebrewing.com/events/",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-downtown-sanford-breweries-4th-annual-santa-crawl-2026-12-20",
+   "title": "4th Annual Santa Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "Downtown Sanford breweries",
+   "address": "121 W 1st St",
+   "city": "Sanford",
+   "startTime": "16:00",
+   "description": "Santa-themed crawl of downtown breweries, hosted by the Sanford Brewers Alliance (4-8 PM).",
+   "price": null,
+   "url": "https://www.deviantwolfebrewing.com/events/",
+   "verified": true,
+   "date": "2026-12-20"
+  },
+  {
+   "id": "theme-night-deviant-wolfe-brewing-noon-year-s-eve-party-2026-12-31",
+   "title": "Noon Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Deviant Wolfe Brewing",
+   "address": "121 W 1st St",
+   "city": "Sanford",
+   "startTime": "12:00",
+   "description": "Daytime New Year's Eve party, noon to 7 PM.",
+   "price": null,
+   "url": "https://www.deviantwolfebrewing.com/events/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-tuffy-s-music-box-it-s-a-2000-s-nye-party-2026-12-31",
+   "title": "It's a 2000's NYE Party",
+   "category": "THEME_NIGHT",
+   "venue": "Tuffy's Music Box",
+   "address": "200 S Myrtle Ave",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "2000s-themed New Year's Eve party.",
+   "price": null,
+   "url": "https://tuffysmusicbox.com/events/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-west-end-trading-co-punknites-new-year-s-eve-rager-2026-12-31",
+   "title": "Punknites New Year's Eve Rager",
+   "category": "THEME_NIGHT",
+   "venue": "West End Trading Co.",
+   "address": "202 S Sanford Ave",
+   "city": "Sanford",
+   "startTime": "21:00",
+   "description": "Punk New Year's Eve party.",
+   "price": "Free",
+   "url": "https://www.livenation.com/venue/rZ7HnEZ17a07V/west-end-trading-company-events",
+   "verified": true,
+   "date": "2026-12-31"
+  }
+ ]
+}
