@@ -76,8 +76,8 @@ Noonan's Sports Bar & Grill|Tue||13521 E Iliff Ave|Aurora
 Park Center Lounge|ALL||12011 N Pecos St|Westminster
 Punch Bowl Social|Fri|9 PM|65 Broadway|Denver
 Rare Karaoke Cafe|Tue,Wed,Thu,Fri,Sat,Sun|6 PM|9535 Park Meadows Dr|Lone Tree
-Rumours Karaoke Cafe|Mon,Tue,Wed,Thu,Fri|6 PM|450 E 17th Ave #110|Denver
-Rumours Karaoke Cafe|Sat,Sun|6 PM|450 E 17th Ave #110|Denver
+Rumours Karaoke Cafe|Mon,Tue,Wed,Thu,Fri,Sun|6 PM|450 E 17th Ave #110|Denver
+Rumours Karaoke Cafe|Sat|4 PM|450 E 17th Ave #110|Denver
 Skylark Lounge (Alley Cat Karaoke)|Wed|9 PM|140 S Broadway|Denver
 Sobo 151 Bar & Grill|Thu,Sat|9:30 PM|151 S Broadway|Denver
 Spangalang Brewery|Sun|4 PM|2736 Welton St|Denver
@@ -99,10 +99,10 @@ for i,l in enumerate(kar.splitlines()):
 theme=[("Mary's Drag Bingo","THEME_NIGHT","Hamburger Mary's Denver","1336 E 17th Ave","Denver",["WEDNESDAY"],"7 PM","Drag queen hosted bingo. Reservations: 303-993-5812.",None,OUT),
 ("Balls & Babes Drag Bingo","THEME_NIGHT","Charlie's Denver","900 E Colfax Ave","Denver",["WEDNESDAY"],"8 PM","Bingo hosted by drag performers, prizes and drink specials.",None,OUT),
 ("Taco 2's Day","THEME_NIGHT","Charlie's Denver","900 E Colfax Ave","Denver",["TUESDAY"],"8 PM","$2 tacos and drink specials.",None,OUT),
-("2-Step & Line Dancing","THEME_NIGHT","Charlie's Denver","900 E Colfax Ave","Denver",["THURSDAY"],"5 PM","Country two-step and line dancing under the disco boots.","Free",OUT),
+("2-Step & Line Dancing","THEME_NIGHT","Charlie's Denver","900 E Colfax Ave","Denver",["MONDAY","THURSDAY","SATURDAY"],"5 PM","Country two-step and line dancing under the disco boots.","Free",OUT),
 ("Drag Bingo on the Patio","THEME_NIGHT","Champagne Tiger","","Denver",["THURSDAY"],"7 PM","Drag bingo; cancelled if it rains.","$5 card packs",OUT),
 ("18+ Tracks Thursdays","THEME_NIGHT","Tracks","","Denver",["THURSDAY"],"9 PM","Weekly 18+ dance night.",None,OUT),
-("Big Gay Trivia","TRIVIA","Buddies Denver","","Denver",["WEDNESDAY"],"7 PM","Weekly trivia night.",None,OUT),
+("Big Gay Trivia","TRIVIA","Buddies Denver","504 E Colfax Ave","Denver",["WEDNESDAY"],"7 PM","Weekly trivia night.",None,OUT),
 ("Trivia with Brittany Blaze","TRIVIA","Hamburger Mary's Denver","1336 E 17th Ave","Denver",["TUESDAY"],"7 PM","Drag-hosted trivia.",None,OUT),
 ("Dueling Pianos","LIVE_MUSIC","Fortissimo Denver","","Denver",["THURSDAY","FRIDAY","SATURDAY"],"8 PM","Request-driven dueling piano show.",None,HT),
 ("Bourbon & Bluegrass","LIVE_MUSIC","Seven Grand","","Denver",["WEDNESDAY"],"8:30 PM","Bluegrass night at the whiskey bar.",None,HT),
@@ -219,6 +219,25 @@ for v,a,tm,pr,extra in [("#VYBE","1027 N Broadway","6 PM","From $12.51",""),
 ("Que Bueno Suerte",None,"9 PM","$33.85 to $39.19",""),
 ("Bar Standard",None,"9 PM","From $22.22","")]:
     add("New Year's Eve Party","THEME_NIGHT",v,a,"Denver",time=tm,desc=("New Year's Eve party. "+extra).strip()+" Prices include fees where listed.",price=pr,url=NYE,date="2026-12-31",idx="nye-"+slug(v))
+# Weekly refresh 2026-12-21: more weekly LGBTQ+ bar nights (outxout), holiday-week specials, NYE bar crawls (discotech), January tribute nights (do303)
+for ti,v,a,d,tm,desc,pr,u in [("Vogue Femme Class","Charlie's Denver","900 E Colfax Ave","TUESDAY","7 PM","Weekly vogue femme dance class at the bar.","Free","https://outxout.com/event/vogue-femme-class-denver-20261222"),
+("Pool Tournament Thursday","Buddies Denver","504 E Colfax Ave","THURSDAY","7 PM","Weekly pool tournament, 7 to 11 PM.",None,"https://outxout.com/event/pool-tournament-thursday-denver-20261224"),
+("Saturday Beer Bust","Charlie's Denver","900 E Colfax Ave","SATURDAY","5 PM","Weekly Saturday beer bust.",None,"https://outxout.com/event/saturday-beer-bust-denver-20261226"),
+("SINsation Saturdays","Charlie's Denver","900 E Colfax Ave","SATURDAY","10 PM","Saturday night drag show with Sapphire Staxxx Bloomee.",None,"https://outxout.com/event/sinsation-saturdays-with-sap-denver-20261226"),
+("Tracks Saturdays","Tracks",None,"SATURDAY","9 PM","Weekly Saturday dance night.",None,"https://outxout.com/event/tracks-saturdays-denver-20261226"),
+("Perreo Sundays","Charlie's Denver","900 E Colfax Ave","SUNDAY","2 PM","Weekly reggaeton and Latin dance party.",None,"https://outxout.com/event/perreo-sundays-denver-20261227")]:
+    add(ti,"THEME_NIGHT",v,a,"Denver",[d],tm,desc,pr,u,idx="w1221-"+slug(ti))
+for ti,v,a,d,tm,desc,pr,u in [("Big Drag Energy","Hamburger Mary's Denver","1336 E 17th Ave","2026-12-26","7 PM","Drag show.",None,"https://outxout.com/event/big-drag-energy-denver-20261226"),
+("Alternative Line Dance","Charlie's Denver","900 E Colfax Ave","2026-12-26","2 PM","Line dancing to non-country music.",None,"https://outxout.com/event/alternative-line-dance-denver-20261226"),
+("Cellblock M","X BAR","629 E Colfax Ave","2026-12-26","10:30 PM","Late-night theme party.",None,"https://outxout.com/event/cellblock-m-denver-20261226"),
+("Drag Queen Bingo Brunch","Denver Milk Market","1800 Wazee St Suite 100","2026-12-27","11 AM","Drag queen hosted bingo brunch.","No cover","https://dairyblock.com/events/drag-queen-bingo-brunch-3/2026-12-27/"),
+("Denver New Year's Eve Bar Crawl","The Passport (check-in)","1437 Market St","2026-12-31","6 PM","NYE bar crawl through downtown bars, check-in 6 to 9 PM, with an after-party.",None,"https://app.discotech.me/events/38307694-denver-new-years-eve-bar-crawl-2027-at-new-years-eve"),
+("Crawl 'Til The Ball Falls NYE Bar Crawl","One Shot Back (check-in)","2134 Curtis St Ste 101","2026-12-31","6 PM","NYE bar crawl; wristband check-in 6 to 11 PM.",None,"https://app.discotech.me/events/38294646-crawl-til-the-ball-falls-denver-nye-bar-crawl-2027-at-bar-crawls")]:
+    add(ti,"THEME_NIGHT",v,a,"Denver",time=tm,desc=desc,price=pr,url=u,date=d,idx="s1221-"+slug(ti))
+for ti,c,v,d,path in [("NYE feat. MC Davo","THEME_NIGHT","City Hall","2026-12-31","2026/12/31/nye-feat-mc-davo-tickets"),
+("Come Back To Earth: Mac Miller Live Band Tribute","LIVE_MUSIC","Ophelia's Electric Soapbox","2027-01-19","2027/1/19/come-back-to-earth-mac-miller-live-band-tribute-tickets"),
+("90s Rock Tribute Night: Grunge Lite","LIVE_MUSIC","Ophelia's Electric Soapbox","2027-01-23","2027/1/23/90s-rock-tribute-night-grunge-lite-w-sonic-highways-and-jagged-tickets")]:
+    add(ti,c,v,None,"Denver",desc="Start time not published; check the venue.",url=D3+path,date=d,idx="d3b-"+slug(ti))
 # Drop dated specials and pop-up windows that have already passed (Denver date)
 import datetime as _dt
 _today=(_dt.datetime.now(_dt.timezone.utc)-_dt.timedelta(hours=7)).date().isoformat()
@@ -228,5 +247,5 @@ out[:]=[o for o in out if o["city"]=="Denver"]
 for o in out:
     if not o["address"]: o["address"]=None
 ids=[o["id"] for o in out]; assert len(ids)==len(set(ids)), [i for i in ids if ids.count(i)>1]
-json.dump({"_comment":"Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-14, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.","barNights":out},open(sys.argv[1],"w"),indent=1,ensure_ascii=False)
+json.dump({"_comment":"Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-21, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.","barNights":out},open(sys.argv[1],"w"),indent=1,ensure_ascii=False)
 print(len(out))

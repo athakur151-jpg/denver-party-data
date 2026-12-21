@@ -1,5 +1,5 @@
 {
- "_comment": "Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-14, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
+ "_comment": "Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-21, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
  "barNights": [
   {
    "id": "trivia-anthony-s-pizza-pasta-thursday",
@@ -231,7 +231,8 @@
     "TUESDAY",
     "WEDNESDAY",
     "THURSDAY",
-    "FRIDAY"
+    "FRIDAY",
+    "SUNDAY"
    ]
   },
   {
@@ -241,14 +242,13 @@
    "venue": "Rumours Karaoke Cafe",
    "address": "450 E 17th Ave #110",
    "city": "Denver",
-   "startTime": "18:00",
+   "startTime": "16:00",
    "description": "Open karaoke night.",
    "price": null,
    "url": "https://findkaraoke.net/denver",
    "verified": true,
    "days": [
-    "SATURDAY",
-    "SUNDAY"
+    "SATURDAY"
    ]
   },
   {
@@ -443,7 +443,9 @@
    "url": "https://outxout.com/events/denver-co",
    "verified": true,
    "days": [
-    "THURSDAY"
+    "MONDAY",
+    "THURSDAY",
+    "SATURDAY"
    ]
   },
   {
@@ -483,7 +485,7 @@
    "title": "Big Gay Trivia",
    "category": "TRIVIA",
    "venue": "Buddies Denver",
-   "address": null,
+   "address": "504 E Colfax Ave",
    "city": "Denver",
    "startTime": "19:00",
    "description": "Weekly trivia night.",
@@ -1000,76 +1002,6 @@
    ]
   },
   {
-   "id": "theme-night-populus-populus-2026-12-17",
-   "title": "Holiday Vinyl Listening Session",
-   "category": "THEME_NIGHT",
-   "venue": "Populus",
-   "address": "240 14th St",
-   "city": "Denver",
-   "startTime": "18:00",
-   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
-   "price": null,
-   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
-   "verified": true,
-   "date": "2026-12-17"
-  },
-  {
-   "id": "theme-night-populus-populus-2026-12-18",
-   "title": "Holiday Vinyl Listening Session",
-   "category": "THEME_NIGHT",
-   "venue": "Populus",
-   "address": "240 14th St",
-   "city": "Denver",
-   "startTime": "18:00",
-   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
-   "price": null,
-   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
-   "verified": true,
-   "date": "2026-12-18"
-  },
-  {
-   "id": "theme-night-populus-populus-2026-12-19",
-   "title": "Holiday Vinyl Listening Session",
-   "category": "THEME_NIGHT",
-   "venue": "Populus",
-   "address": "240 14th St",
-   "city": "Denver",
-   "startTime": "18:00",
-   "description": "Vinyl listening with sake and tea; sessions 6-8 PM and 8-10 PM.",
-   "price": null,
-   "url": "https://denverite.com/2026/12/04/denver-holiday-pop-up-bars-2026/",
-   "verified": true,
-   "date": "2026-12-19"
-  },
-  {
-   "id": "theme-night-meow-wolf-convergence-station-do6",
-   "title": "HoliSLAY: The Queer Cabaret",
-   "category": "THEME_NIGHT",
-   "venue": "Meow Wolf Convergence Station",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/",
-   "verified": true,
-   "date": "2026-12-18"
-  },
-  {
-   "id": "theme-night-meow-wolf-convergence-station-do7",
-   "title": "HoliSLAY: The Queer Cabaret",
-   "category": "THEME_NIGHT",
-   "venue": "Meow Wolf Convergence Station",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/",
-   "verified": true,
-   "date": "2026-12-19"
-  },
-  {
    "id": "theme-night-ophelia-s-electric-soapbox-do8",
    "title": "Club Slayyy: Hyperpop Night",
    "category": "THEME_NIGHT",
@@ -1513,22 +1445,6 @@
   },
   {
    "id": "trivia-comrade-brewing-company-tnm20",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "Comrade Brewing Company",
-   "address": "7667 E Iliff Ave",
-   "city": "Denver",
-   "startTime": "19:00",
-   "description": "Weekly bar trivia.",
-   "price": "Free",
-   "url": "https://trivianearme.net/denver",
-   "verified": true,
-   "days": [
-    "WEDNESDAY"
-   ]
-  },
-  {
-   "id": "trivia-comrade-brewing-company-tnm21",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Comrade Brewing Company",
@@ -1544,7 +1460,7 @@
    ]
   },
   {
-   "id": "trivia-copper-kettle-brewing-company-tnm22",
+   "id": "trivia-copper-kettle-brewing-company-tnm21",
    "title": "Pub Trivia USA Trivia",
    "category": "TRIVIA",
    "venue": "Copper Kettle Brewing Company",
@@ -1560,7 +1476,7 @@
    ]
   },
   {
-   "id": "trivia-danico-brewing-company-tnm23",
+   "id": "trivia-danico-brewing-company-tnm22",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Danico Brewing Company",
@@ -1576,7 +1492,7 @@
    ]
   },
   {
-   "id": "trivia-dave-buster-s-denver-tnm24",
+   "id": "trivia-dave-buster-s-denver-tnm23",
    "title": "Pub Trivia USA Trivia",
    "category": "TRIVIA",
    "venue": "Dave & Buster's Denver",
@@ -1592,7 +1508,7 @@
    ]
   },
   {
-   "id": "trivia-denver-beer-co-lowry-tnm25",
+   "id": "trivia-denver-beer-co-lowry-tnm24",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Denver Beer Co. – Lowry",
@@ -1604,27 +1520,11 @@
    "url": "https://trivianearme.net/denver",
    "verified": true,
    "days": [
-    "WEDNESDAY"
-   ]
-  },
-  {
-   "id": "trivia-denver-beer-co-lowry-tnm26",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "Denver Beer Co. – Lowry",
-   "address": "7070 E Lowry Blvd",
-   "city": "Denver",
-   "startTime": "20:00",
-   "description": "Weekly bar trivia.",
-   "price": "Free",
-   "url": "https://trivianearme.net/denver",
-   "verified": true,
-   "days": [
     "THURSDAY"
    ]
   },
   {
-   "id": "trivia-denver-milk-market-tnm27",
+   "id": "trivia-denver-milk-market-tnm25",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Denver Milk Market",
@@ -1640,7 +1540,7 @@
    ]
   },
   {
-   "id": "trivia-embassy-tavern-tnm28",
+   "id": "trivia-embassy-tavern-tnm26",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Embassy Tavern",
@@ -1656,7 +1556,7 @@
    ]
   },
   {
-   "id": "trivia-federal-bar-and-grill-tnm29",
+   "id": "trivia-federal-bar-and-grill-tnm27",
    "title": "JAMMIN' Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Federal Bar and Grill",
@@ -1673,7 +1573,7 @@
    ]
   },
   {
-   "id": "trivia-fiction-beer-company-tnm30",
+   "id": "trivia-fiction-beer-company-tnm28",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Fiction Beer Company",
@@ -1689,7 +1589,7 @@
    ]
   },
   {
-   "id": "trivia-goldspot-brewing-company-tnm31",
+   "id": "trivia-goldspot-brewing-company-tnm29",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Goldspot Brewing Company",
@@ -1705,7 +1605,7 @@
    ]
   },
   {
-   "id": "trivia-green-valley-ranch-beer-garden-tnm32",
+   "id": "trivia-green-valley-ranch-beer-garden-tnm30",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Green Valley Ranch Beer Garden",
@@ -1721,7 +1621,7 @@
    ]
   },
   {
-   "id": "trivia-greg-s-kitchen-taphouse-tnm33",
+   "id": "trivia-greg-s-kitchen-taphouse-tnm31",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Greg's Kitchen & Taphouse",
@@ -1737,7 +1637,7 @@
    ]
   },
   {
-   "id": "trivia-hazel-art-bar-tnm34",
+   "id": "trivia-hazel-art-bar-tnm32",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Hazel Art Bar",
@@ -1753,7 +1653,7 @@
    ]
   },
   {
-   "id": "trivia-hello-darling-commons-park-tnm35",
+   "id": "trivia-hello-darling-commons-park-tnm33",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Hello Darling (Commons Park)",
@@ -1770,7 +1670,7 @@
    ]
   },
   {
-   "id": "trivia-herb-s-hideout-tnm36",
+   "id": "trivia-herb-s-hideout-tnm34",
    "title": "Trivia Dan Trivia",
    "category": "TRIVIA",
    "venue": "Herb's Hideout",
@@ -1786,7 +1686,7 @@
    ]
   },
   {
-   "id": "trivia-historians-ale-house-tnm37",
+   "id": "trivia-historians-ale-house-tnm35",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Historians Ale House",
@@ -1802,7 +1702,7 @@
    ]
   },
   {
-   "id": "trivia-improper-city-tnm38",
+   "id": "trivia-improper-city-tnm36",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Improper City",
@@ -1818,7 +1718,7 @@
    ]
   },
   {
-   "id": "trivia-inga-s-alpine-tavern-tnm39",
+   "id": "trivia-inga-s-alpine-tavern-tnm37",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "Inga's Alpine Tavern",
@@ -1834,8 +1734,8 @@
    ]
   },
   {
-   "id": "trivia-junction-food-drink-tnm40",
-   "title": "Trivia Night",
+   "id": "trivia-junction-food-drink-tnm38",
+   "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Junction Food & Drink",
    "address": "2000 S Colorado Blvd Building IV",
@@ -1850,7 +1750,7 @@
    ]
   },
   {
-   "id": "trivia-kentucky-inn-tnm41",
+   "id": "trivia-kentucky-inn-tnm39",
    "title": "Team Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Kentucky Inn",
@@ -1866,7 +1766,7 @@
    ]
   },
   {
-   "id": "trivia-little-machine-beer-tnm42",
+   "id": "trivia-little-machine-beer-tnm40",
    "title": "Team Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Little Machine Beer",
@@ -1882,7 +1782,7 @@
    ]
   },
   {
-   "id": "trivia-lowry-beer-garden-tnm43",
+   "id": "trivia-lowry-beer-garden-tnm41",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Lowry Beer Garden",
@@ -1898,7 +1798,7 @@
    ]
   },
   {
-   "id": "trivia-lucky-strike-denver-tnm44",
+   "id": "trivia-lucky-strike-denver-tnm42",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Lucky Strike Denver",
@@ -1914,7 +1814,7 @@
    ]
   },
   {
-   "id": "trivia-mcdevitt-taco-supply-tnm45",
+   "id": "trivia-mcdevitt-taco-supply-tnm43",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "McDevitt Taco Supply",
@@ -1930,7 +1830,7 @@
    ]
   },
   {
-   "id": "trivia-novel-strand-brewing-company-tnm46",
+   "id": "trivia-novel-strand-brewing-company-tnm44",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Novel Strand Brewing Company",
@@ -1946,7 +1846,7 @@
    ]
   },
   {
-   "id": "trivia-odell-brewing-five-points-tnm47",
+   "id": "trivia-odell-brewing-five-points-tnm45",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Odell Brewing Five Points",
@@ -1962,7 +1862,7 @@
    ]
   },
   {
-   "id": "trivia-odell-brewing-sloan-s-lake-tnm48",
+   "id": "trivia-odell-brewing-sloan-s-lake-tnm46",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Odell Brewing Sloan's Lake",
@@ -1978,7 +1878,7 @@
    ]
   },
   {
-   "id": "trivia-origins-sports-bar-grill-tnm49",
+   "id": "trivia-origins-sports-bar-grill-tnm47",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Origins Sports Bar & Grill",
@@ -1994,7 +1894,7 @@
    ]
   },
   {
-   "id": "trivia-our-mutual-friend-brewing-tnm50",
+   "id": "trivia-our-mutual-friend-brewing-tnm48",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Our Mutual Friend Brewing",
@@ -2010,7 +1910,7 @@
    ]
   },
   {
-   "id": "trivia-out-of-the-barrel-taproom-tnm51",
+   "id": "trivia-out-of-the-barrel-taproom-tnm49",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Out of the Barrel Taproom",
@@ -2026,7 +1926,7 @@
    ]
   },
   {
-   "id": "trivia-painted-rino-kitchen-bar-tnm52",
+   "id": "trivia-painted-rino-kitchen-bar-tnm50",
    "title": "Not Rocket Science Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Painted RiNo Kitchen + Bar",
@@ -2042,7 +1942,7 @@
    ]
   },
   {
-   "id": "trivia-pete-s-pub-tnm53",
+   "id": "trivia-pete-s-pub-tnm51",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Pete's Pub",
@@ -2058,7 +1958,7 @@
    ]
   },
   {
-   "id": "trivia-pints-pub-tnm54",
+   "id": "trivia-pints-pub-tnm52",
    "title": "Trivia Dan Trivia",
    "category": "TRIVIA",
    "venue": "Pints Pub",
@@ -2074,7 +1974,7 @@
    ]
   },
   {
-   "id": "trivia-platt-park-brewing-co-tnm55",
+   "id": "trivia-platt-park-brewing-co-tnm53",
    "title": "Team Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Platt Park Brewing Co.",
@@ -2090,7 +1990,7 @@
    ]
   },
   {
-   "id": "trivia-prost-brewing-company-tnm56",
+   "id": "trivia-prost-brewing-company-tnm54",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Prost Brewing Company",
@@ -2106,7 +2006,7 @@
    ]
   },
   {
-   "id": "trivia-pub-on-penn-tnm57",
+   "id": "trivia-pub-on-penn-tnm55",
    "title": "Hopped Up Trivia CO Trivia",
    "category": "TRIVIA",
    "venue": "Pub on Penn",
@@ -2122,7 +2022,7 @@
    ]
   },
   {
-   "id": "trivia-punch-bowl-social-tnm58",
+   "id": "trivia-punch-bowl-social-tnm56",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Punch Bowl Social",
@@ -2138,7 +2038,7 @@
    ]
   },
   {
-   "id": "trivia-recess-beer-garden-tnm59",
+   "id": "trivia-recess-beer-garden-tnm57",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Recess Beer Garden",
@@ -2154,7 +2054,7 @@
    ]
   },
   {
-   "id": "trivia-reivers-bar-grill-tnm60",
+   "id": "trivia-reivers-bar-grill-tnm58",
    "title": "Challenge Entertainment Trivia",
    "category": "TRIVIA",
    "venue": "Reivers Bar & Grill",
@@ -2170,7 +2070,7 @@
    ]
   },
   {
-   "id": "trivia-renegade-brewing-tnm61",
+   "id": "trivia-renegade-brewing-tnm59",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Renegade Brewing",
@@ -2186,7 +2086,7 @@
    ]
   },
   {
-   "id": "trivia-rino-beer-garden-tnm62",
+   "id": "trivia-rino-beer-garden-tnm60",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "RiNo Beer Garden",
@@ -2202,7 +2102,7 @@
    ]
   },
   {
-   "id": "trivia-river-north-brewery-rino-taproom-tnm63",
+   "id": "trivia-river-north-brewery-rino-taproom-tnm61",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "River North Brewery - RiNo Taproom",
@@ -2218,7 +2118,7 @@
    ]
   },
   {
-   "id": "trivia-sobo-151-bar-grill-tnm64",
+   "id": "trivia-sobo-151-bar-grill-tnm62",
    "title": "Team Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Sobo 151 Bar & Grill",
@@ -2234,7 +2134,7 @@
    ]
   },
   {
-   "id": "trivia-spangalang-brewery-tnm65",
+   "id": "trivia-spangalang-brewery-tnm63",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Spangalang Brewery",
@@ -2250,7 +2150,7 @@
    ]
   },
   {
-   "id": "trivia-spanky-s-roadhouse-tnm66",
+   "id": "trivia-spanky-s-roadhouse-tnm64",
    "title": "Challenge Entertainment Trivia",
    "category": "TRIVIA",
    "venue": "Spanky's Roadhouse",
@@ -2266,7 +2166,7 @@
    ]
   },
   {
-   "id": "trivia-station-26-brewing-co-tnm67",
+   "id": "trivia-station-26-brewing-co-tnm65",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Station 26 Brewing Co.",
@@ -2282,7 +2182,7 @@
    ]
   },
   {
-   "id": "trivia-stem-ciders-rino-tnm68",
+   "id": "trivia-stem-ciders-rino-tnm66",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Stem Ciders RiNo",
@@ -2298,7 +2198,7 @@
    ]
   },
   {
-   "id": "trivia-stoney-s-bar-and-grill-tnm69",
+   "id": "trivia-stoney-s-bar-and-grill-tnm67",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Stoney's Bar and Grill",
@@ -2314,7 +2214,7 @@
    ]
   },
   {
-   "id": "trivia-stoney-s-sloans-lake-tnm70",
+   "id": "trivia-stoney-s-sloans-lake-tnm68",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Stoney's Sloans Lake",
@@ -2330,7 +2230,7 @@
    ]
   },
   {
-   "id": "trivia-stoney-s-uptown-joint-tnm71",
+   "id": "trivia-stoney-s-uptown-joint-tnm69",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "Stoney's Uptown Joint",
@@ -2346,7 +2246,7 @@
    ]
   },
   {
-   "id": "trivia-table-public-house-tnm72",
+   "id": "trivia-table-public-house-tnm70",
    "title": "Hopped Up Trivia CO Trivia",
    "category": "TRIVIA",
    "venue": "Table Public House",
@@ -2362,7 +2262,7 @@
    ]
   },
   {
-   "id": "trivia-the-99ers-sports-bar-tnm73",
+   "id": "trivia-the-99ers-sports-bar-tnm71",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "The 99ers Sports Bar",
@@ -2378,7 +2278,7 @@
    ]
   },
   {
-   "id": "trivia-the-british-bulldog-tnm74",
+   "id": "trivia-the-british-bulldog-tnm72",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "The British Bulldog",
@@ -2394,7 +2294,7 @@
    ]
   },
   {
-   "id": "trivia-the-horseshoe-lounge-tnm75",
+   "id": "trivia-the-horseshoe-lounge-tnm73",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "The Horseshoe Lounge",
@@ -2410,7 +2310,7 @@
    ]
   },
   {
-   "id": "trivia-the-monkey-barrel-tnm76",
+   "id": "trivia-the-monkey-barrel-tnm74",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "The Monkey Barrel",
@@ -2426,7 +2326,7 @@
    ]
   },
   {
-   "id": "trivia-the-pearl-tnm77",
+   "id": "trivia-the-pearl-tnm75",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "The Pearl",
@@ -2442,7 +2342,7 @@
    ]
   },
   {
-   "id": "trivia-the-radiator-tnm78",
+   "id": "trivia-the-radiator-tnm76",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "The Radiator",
@@ -2458,7 +2358,7 @@
    ]
   },
   {
-   "id": "trivia-three-dogs-tavern-tnm79",
+   "id": "trivia-three-dogs-tavern-tnm77",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Three Dogs Tavern",
@@ -2474,7 +2374,7 @@
    ]
   },
   {
-   "id": "trivia-trashhawk-tavern-tnm80",
+   "id": "trivia-trashhawk-tavern-tnm78",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "TrashHawk Tavern",
@@ -2490,7 +2390,7 @@
    ]
   },
   {
-   "id": "trivia-waldsch-nke-ciders-coffee-tnm81",
+   "id": "trivia-waldsch-nke-ciders-coffee-tnm79",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "Waldschänke Ciders & Coffee",
@@ -2506,7 +2406,7 @@
    ]
   },
   {
-   "id": "trivia-wild-corgi-pub-tnm82",
+   "id": "trivia-wild-corgi-pub-tnm80",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Wild Corgi Pub",
@@ -2522,7 +2422,7 @@
    ]
   },
   {
-   "id": "trivia-will-call-tnm83",
+   "id": "trivia-will-call-tnm81",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Will Call",
@@ -2538,7 +2438,7 @@
    ]
   },
   {
-   "id": "trivia-wyman-s-tnm84",
+   "id": "trivia-wyman-s-tnm82",
    "title": "Not Rocket Science Trivia Trivia",
    "category": "TRIVIA",
    "venue": "Wyman's",
@@ -2554,7 +2454,7 @@
    ]
   },
   {
-   "id": "trivia-yacht-club-tnm85",
+   "id": "trivia-yacht-club-tnm83",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Yacht Club",
@@ -2570,7 +2470,7 @@
    ]
   },
   {
-   "id": "trivia-zuni-street-brewing-company-tnm86",
+   "id": "trivia-zuni-street-brewing-company-tnm84",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Zuni Street Brewing Company",
@@ -3435,6 +3335,101 @@
    ]
   },
   {
+   "id": "live-music-swallow-hill-music-mus49",
+   "title": "Irish Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Swallow Hill Music",
+   "address": "71 E Yale Ave",
+   "city": "Denver",
+   "startTime": "13:00",
+   "description": "Irish session. 1st Sunday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    1
+   ],
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-swallow-hill-music-mus50",
+   "title": "Jazz Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Swallow Hill Music",
+   "address": "71 E Yale Ave",
+   "city": "Denver",
+   "startTime": "14:00",
+   "description": "Jazz jam. 2nd Sunday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    2
+   ],
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-swallow-hill-music-mus51",
+   "title": "Old-Time Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Swallow Hill Music",
+   "address": "71 E Yale Ave",
+   "city": "Denver",
+   "startTime": "13:00",
+   "description": "Old-time jam. 3rd Sunday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    3
+   ],
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-swallow-hill-music-mus52",
+   "title": "Bluegrass Jam",
+   "category": "LIVE_MUSIC",
+   "venue": "Swallow Hill Music",
+   "address": "71 E Yale Ave",
+   "city": "Denver",
+   "startTime": "14:00",
+   "description": "Bluegrass jam. 4th Sunday of the month.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    4
+   ],
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "live-music-merritt-wellness-mus53",
+   "title": "Second Sundays Songwriters' Round",
+   "category": "LIVE_MUSIC",
+   "venue": "Merritt Wellness",
+   "address": "2246 Irving St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Songwriters' round, 2nd Sunday of the month. Ticketed.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    2
+   ],
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
    "id": "theme-night-charlie-s-denver-undie",
    "title": "Undie Mondays",
    "category": "THEME_NIGHT",
@@ -3479,62 +3474,6 @@
    "url": "https://www.theirishroverpub.com/upcoming-events",
    "verified": true,
    "date": "2026-12-31"
-  },
-  {
-   "id": "trivia-the-rayback-collective-d3-2026-12-14",
-   "title": "Holiday Party & Bird Trivia",
-   "category": "TRIVIA",
-   "venue": "The Rayback Collective",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/events/2026/12/14/holiday-party-bird-trivia-tickets",
-   "verified": true,
-   "date": "2026-12-14"
-  },
-  {
-   "id": "theme-night-the-clocktower-cabaret-d3-2026-12-14",
-   "title": "Sarah Hester Ross: A C*nty Christmas",
-   "category": "THEME_NIGHT",
-   "venue": "The Clocktower Cabaret",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/events/2026/12/14/sarah-hester-ross-c-nty-christmas-tickets",
-   "verified": true,
-   "date": "2026-12-14"
-  },
-  {
-   "id": "live-music-federal-theatre-d3-2026-12-18",
-   "title": "Alt Rock Queens of the 90's: Cranberries, Alanis & Garbage Tributes",
-   "category": "LIVE_MUSIC",
-   "venue": "Federal Theatre",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/events/2026/12/18/alt-rock-queens-of-the-90-s-tributes-to-the-cranberries-alanis-morissette-and-garbage-tickets",
-   "verified": true,
-   "date": "2026-12-18"
-  },
-  {
-   "id": "live-music-lost-lake-lounge-d3-2026-12-19",
-   "title": "MTV Unplugged Tribute Show feat. TEN",
-   "category": "LIVE_MUSIC",
-   "venue": "Lost Lake Lounge",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/events/2026/12/19/mtv-unplugged-tribute-show-feat-ten-w-soul-in-the-water-lounge-fly-hatrick-tickets",
-   "verified": true,
-   "date": "2026-12-19"
   },
   {
    "id": "theme-night-f1-arcade-d3-2026-12-31",
@@ -3913,6 +3852,228 @@
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-charlie-s-denver-w1221-vogue-femme-class",
+   "title": "Vogue Femme Class",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly vogue femme dance class at the bar.",
+   "price": "Free",
+   "url": "https://outxout.com/event/vogue-femme-class-denver-20261222",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-buddies-denver-w1221-pool-tournament-thursday",
+   "title": "Pool Tournament Thursday",
+   "category": "THEME_NIGHT",
+   "venue": "Buddies Denver",
+   "address": "504 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly pool tournament, 7 to 11 PM.",
+   "price": null,
+   "url": "https://outxout.com/event/pool-tournament-thursday-denver-20261224",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-w1221-saturday-beer-bust",
+   "title": "Saturday Beer Bust",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Weekly Saturday beer bust.",
+   "price": null,
+   "url": "https://outxout.com/event/saturday-beer-bust-denver-20261226",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-w1221-sinsation-saturdays",
+   "title": "SINsation Saturdays",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "22:00",
+   "description": "Saturday night drag show with Sapphire Staxxx Bloomee.",
+   "price": null,
+   "url": "https://outxout.com/event/sinsation-saturdays-with-sap-denver-20261226",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-tracks-w1221-tracks-saturdays",
+   "title": "Tracks Saturdays",
+   "category": "THEME_NIGHT",
+   "venue": "Tracks",
+   "address": null,
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Weekly Saturday dance night.",
+   "price": null,
+   "url": "https://outxout.com/event/tracks-saturdays-denver-20261226",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-w1221-perreo-sundays",
+   "title": "Perreo Sundays",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "14:00",
+   "description": "Weekly reggaeton and Latin dance party.",
+   "price": null,
+   "url": "https://outxout.com/event/perreo-sundays-denver-20261227",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-hamburger-mary-s-denver-s1221-big-drag-energy",
+   "title": "Big Drag Energy",
+   "category": "THEME_NIGHT",
+   "venue": "Hamburger Mary's Denver",
+   "address": "1336 E 17th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Drag show.",
+   "price": null,
+   "url": "https://outxout.com/event/big-drag-energy-denver-20261226",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "theme-night-charlie-s-denver-s1221-alternative-line-dance",
+   "title": "Alternative Line Dance",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "14:00",
+   "description": "Line dancing to non-country music.",
+   "price": null,
+   "url": "https://outxout.com/event/alternative-line-dance-denver-20261226",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "theme-night-x-bar-s1221-cellblock-m",
+   "title": "Cellblock M",
+   "category": "THEME_NIGHT",
+   "venue": "X BAR",
+   "address": "629 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "22:30",
+   "description": "Late-night theme party.",
+   "price": null,
+   "url": "https://outxout.com/event/cellblock-m-denver-20261226",
+   "verified": true,
+   "date": "2026-12-26"
+  },
+  {
+   "id": "theme-night-denver-milk-market-s1221-drag-queen-bingo-brunch",
+   "title": "Drag Queen Bingo Brunch",
+   "category": "THEME_NIGHT",
+   "venue": "Denver Milk Market",
+   "address": "1800 Wazee St Suite 100",
+   "city": "Denver",
+   "startTime": "11:00",
+   "description": "Drag queen hosted bingo brunch.",
+   "price": "No cover",
+   "url": "https://dairyblock.com/events/drag-queen-bingo-brunch-3/2026-12-27/",
+   "verified": true,
+   "date": "2026-12-27"
+  },
+  {
+   "id": "theme-night-the-passport-check-in-s1221-denver-new-year-s-eve-bar-crawl",
+   "title": "Denver New Year's Eve Bar Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "The Passport (check-in)",
+   "address": "1437 Market St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "NYE bar crawl through downtown bars, check-in 6 to 9 PM, with an after-party.",
+   "price": null,
+   "url": "https://app.discotech.me/events/38307694-denver-new-years-eve-bar-crawl-2027-at-new-years-eve",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-one-shot-back-check-in-s1221-crawl-til-the-ball-falls-nye-bar-crawl",
+   "title": "Crawl 'Til The Ball Falls NYE Bar Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "One Shot Back (check-in)",
+   "address": "2134 Curtis St Ste 101",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "NYE bar crawl; wristband check-in 6 to 11 PM.",
+   "price": null,
+   "url": "https://app.discotech.me/events/38294646-crawl-til-the-ball-falls-denver-nye-bar-crawl-2027-at-bar-crawls",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-city-hall-d3b-nye-feat-mc-davo",
+   "title": "NYE feat. MC Davo",
+   "category": "THEME_NIGHT",
+   "venue": "City Hall",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/events/2026/12/31/nye-feat-mc-davo-tickets",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "live-music-ophelia-s-electric-soapbox-d3b-come-back-to-earth-mac-miller-live-band-tribute",
+   "title": "Come Back To Earth: Mac Miller Live Band Tribute",
+   "category": "LIVE_MUSIC",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/events/2027/1/19/come-back-to-earth-mac-miller-live-band-tribute-tickets",
+   "verified": true,
+   "date": "2027-01-19"
+  },
+  {
+   "id": "live-music-ophelia-s-electric-soapbox-d3b-90s-rock-tribute-night-grunge-lite",
+   "title": "90s Rock Tribute Night: Grunge Lite",
+   "category": "LIVE_MUSIC",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": null,
+   "city": "Denver",
+   "startTime": null,
+   "description": "Start time not published; check the venue.",
+   "price": null,
+   "url": "https://do303.com/events/2027/1/23/90s-rock-tribute-night-grunge-lite-w-sonic-highways-and-jagged-tickets",
+   "verified": true,
+   "date": "2027-01-23"
   }
  ]
 }

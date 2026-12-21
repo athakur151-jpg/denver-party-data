@@ -18,13 +18,11 @@ Cerebral Brewing - West Highland|Tue|6:00 PM|Colorado Trivia League|3257 Lowell 
 Cerveceria Colorado|Wed|7:00 PM|Denver Trivia League|1695 Platte St
 Cherry Cricket - Downtown|Wed|7:00 PM|Geeks Who Drink|2220 Blake St
 Colorado Sake Co.|Mon|7:00 PM||3559 Larimer St
-Comrade Brewing Company|Wed|7:00 PM|Geeks Who Drink|7667 E Iliff Ave
 Comrade Brewing Company|Tue|6:30 PM|Colorado Trivia League|7667 E Iliff Ave Suite F
 Copper Kettle Brewing Company|Mon|6:00 PM|Pub Trivia USA|1338 S Valentia St #100
 Danico Brewing Company|Wed|6:30 PM|Denver Trivia League|18490 E 66th Ave
 Dave & Buster's Denver|Tue|7:30 PM|Pub Trivia USA|2000 S Colorado Blvd
-Denver Beer Co. – Lowry|Wed|7:00 PM|Geeks Who Drink|7070 E Lowry Blvd
-Denver Beer Co. – Lowry|Thu|8:00 PM|Geeks Who Drink|7070 E Lowry Blvd
+Denver Beer Co. – Lowry|Thu|7:00 PM|Geeks Who Drink|7070 E Lowry Blvd
 Denver Milk Market|Thu|7:00 PM|Geeks Who Drink|1800 Wazee St Suite 100
 Embassy Tavern|Thu|7:00 PM|Colorado Trivia League|3463 Larimer St
 Federal Bar and Grill|Tue,Wed|8:00 PM|JAMMIN' Trivia|2544 Federal Blvd
@@ -38,7 +36,7 @@ Herb's Hideout|Tue|6:30 PM|Trivia Dan|2057 Larimer St
 Historians Ale House|Mon|8:00 PM|Geeks Who Drink|24 Broadway #102
 Improper City|Mon|7:00 PM||3201 Walnut St #107
 Inga's Alpine Tavern|Wed|7:00 PM|This is a Clue|5151 Leetsdale Dr
-Junction Food & Drink|Tue|6:00 PM||2000 S Colorado Blvd Building IV
+Junction Food & Drink|Tue|6:00 PM|Geeks Who Drink|2000 S Colorado Blvd Building IV
 Kentucky Inn|Wed|7:00 PM|Team Trivia|890 S Pearl St
 Little Machine Beer|Thu|7:00 PM|Team Trivia|2924 W 20th Ave
 Lowry Beer Garden|Tue|7:00 PM|Geeks Who Drink|7577 E Academy Blvd

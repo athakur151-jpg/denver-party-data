@@ -47,3 +47,8 @@ SAME Cafe|So All May Express Open Mic|Wed|6:30 PM|2023 E Colfax Ave|Open mic, 6:
 Denver Art Society|Denver Art Society Open Mic|Fri|7 PM|738 Santa Fe Dr|Open mic, 7 to 10 PM. 2nd Friday of the month.|https://foxlessons.com/jams/denver/|2
 The Audacious Space|Monster Open Mic|Fri|7 PM|1373 N Grant St|Open mic, 7 to 9 PM. 1st Friday of the month.|https://foxlessons.com/jams/denver/|1
 The Green House Connection Center|Rainbow Rhythm Open Mic & Jam|Sat|7 PM|4700 Claude Ct|Open mic and jam, 7 to 11 PM. 2nd Saturday of the month.|https://foxlessons.com/jams/denver/|2
+Swallow Hill Music|Irish Jam|Sun|1 PM|71 E Yale Ave|Irish session. 1st Sunday of the month.|https://foxlessons.com/jams/denver/|1
+Swallow Hill Music|Jazz Jam|Sun|2 PM|71 E Yale Ave|Jazz jam. 2nd Sunday of the month.|https://foxlessons.com/jams/denver/|2
+Swallow Hill Music|Old-Time Jam|Sun|1 PM|71 E Yale Ave|Old-time jam. 3rd Sunday of the month.|https://foxlessons.com/jams/denver/|3
+Swallow Hill Music|Bluegrass Jam|Sun|2 PM|71 E Yale Ave|Bluegrass jam. 4th Sunday of the month.|https://foxlessons.com/jams/denver/|4
+Merritt Wellness|Second Sundays Songwriters' Round|Sun|6 PM|2246 Irving St|Songwriters' round, 2nd Sunday of the month. Ticketed.|https://foxlessons.com/jams/denver/|2
