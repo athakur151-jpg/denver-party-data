@@ -1,6 +1,7 @@
 """Builds orlando/bar_nights.json: recurring bar nights in and around downtown Orlando, FL.
 Area: downtown plus roughly 2 miles around it (Thornton Park, Lake Eola Heights, Parramore,
-Mills 50, Ivanhoe Village, Milk District, Hourglass, College Park, Audubon Park) and Baldwin Park.
+Mills 50, Ivanhoe Village, Milk District, Hourglass, College Park, Audubon Park), Baldwin Park,
+the City of Winter Park, and the Edgewater Drive corridor.
 Run: python3 orlando/generator/gen_orlando.py orlando/bar_nights.json
 Each entry's url is where the listing came from. Schedules change; re-check periodically."""
 import json, re, sys, datetime
@@ -17,6 +18,9 @@ TRIVIA_GUIDE = "https://www.orlandodatenightguide.com/places-to-play-bar-trivia-
 WILLS = "https://app.discotech.me/orlando/wills-pub"
 NYE = "https://www.gottagoorlando.com/post/new-year-s-eve-2027-parties-and-nightlife-in-orlando"
 HOLIDAY = "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/"
+PORCH = "https://ma.to/venue/porchwinterpark"
+WP_GUIDE = "https://www.atly.com/united-states/florida/winter-park/best-bar-fun-activities"
+OPEN = "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida"
 FALCON = "https://eventbrite.com/e/open-mic-thefalconbar-tickets-212030718587"
 
 SAVOY_ADDR = "1913 N Orange Ave"
@@ -32,10 +36,10 @@ def t(s):
 def slug(s): return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 out = []
-def add(title, cat, venue, addr, days=None, time=None, desc=None, price=None, url=None, date=None, weeks=None):
+def add(title, cat, venue, addr, days=None, time=None, desc=None, price=None, url=None, date=None, weeks=None, city="Orlando"):
     key = date or "-".join(days)
     o = dict(id=slug(f"{cat}-{venue}-{title}-{key}"), title=title, category=cat, venue=venue, address=addr,
-             city="Orlando", startTime=t(time), description=desc, price=price, url=url, verified=True)
+             city=city, startTime=t(time), description=desc, price=price, url=url, verified=True)
     if weeks: o["weeksOfMonth"] = weeks
     if date: o["date"] = date
     else: o["days"] = [D[d] for d in days]
@@ -49,6 +53,9 @@ add("Think Tank Trivia", "TRIVIA", "Gator's Dockside Baldwin Park", "4982 New Br
 add("Trivia Night", "TRIVIA", "Ivanhoe Park Brewing Co.", "1300 Alden Rd", ["Thu"], "7 PM", "Taproom trivia, 7-9 PM.", "Free", IPB)
 add("Thursday Trivia with Michael Wanzie", "TRIVIA", "Savoy Orlando", SAVOY_ADDR, ["Thu"], "6:30 PM", "Free weekly trivia, 6:30-8 PM.", "Free", SAVOY)
 
+add("Tasty Trivia", "TRIVIA", "The Porch Winter Park", "643 N Orange Ave", ["Tue"], None, "Weekly team trivia. Start time not published.", "Free", PORCH, city="Winter Park")
+add("Trivia Nation Trivia", "TRIVIA", "Fiddler's Green Irish Pub", "544 W Fairbanks Ave", ["Wed"], None, "Weekly pub trivia. Start time not published; one guide lists it on Thursdays, so call 407-645-2050 to confirm.", "Free", TRIVIA_GUIDE, city="Winter Park")
+
 # ---- Karaoke ----
 add("Karaoke Night", "KARAOKE", "Big Daddy's", "3001 Corrine Dr", ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "8 PM", "Nightly karaoke at the Audubon Park dive bar.", "Free", FK)
 add("Karaoke Tuesdays", "KARAOKE", "Savoy Orlando", SAVOY_ADDR, ["Tue"], "8 PM", "Hosted by Paige Lashae, 8-11 PM.", "Free", "https://outxout.com/event/ivanh-karao-58df4e0a")
@@ -57,10 +64,14 @@ add("Karaoke Night with Ken T.", "KARAOKE", "Anthem Orlando", ANTHEM_ADDR, ["Wed
 add("Live Band Karaoke with The Smacks", "KARAOKE", "Chronic Guru Lounge", "16 W Pine St", ["Thu"], "9 PM", "Sing with a live band, 9 PM to midnight.", "Free", FK)
 add("Thursday Karaoke", "KARAOKE", "Savoy Orlando", SAVOY_ADDR, ["Thu"], "8 PM", "Hosted by Kevin Vargas, 8-11 PM.", "Free", "https://outxout.com/event/ivanh-karao-58df4e0a")
 add("Sunday Karaoke", "KARAOKE", "Savoy Orlando", SAVOY_ADDR, ["Sun"], "2 PM", "Afternoon karaoke, 2-7 PM.", "Free", SAVOY)
+add("Karaoke", "KARAOKE", "Aloma Bowl", "2101 Aloma Ave", ["Fri"], None, "Friday karaoke at the bowling alley bar. Start time not published.", "Free", WP_GUIDE, city="Winter Park")
 add("Dykeoke - Dyke Nite Orlando", "KARAOKE", "Will's Pub", WILLS_ADDR, date="2026-12-28", time="7:30 PM", desc="Karaoke party night.", url=WILLS)
 
 # ---- Live music, jams, open mics ----
 add("Open Mic", "LIVE_MUSIC", "The Falcon Bar & Gallery", "819 E Washington St", ["Tue"], "8 PM", "Thornton Park open mic: music, poetry, comedy. Sign-up 7 PM.", "Free", FALCON)
+add("Stardust Open Mic", "LIVE_MUSIC", "Stardust Video and Coffee", "1842 Winter Park Rd", ["Tue"], "7 PM", "Monthly open mic on the 2nd Tuesday, 7-10 PM.", "Free", OPEN, weeks=[2])
+add("Austin's Open Mic", "LIVE_MUSIC", "Austin's Coffee", "2240 W Fairbanks Ave", ["Tue"], "7:30 PM", "Long-running open mic, 7:30 PM to midnight.", "Free", OPEN, city="Winter Park")
+add("Open Mic with Harley", "LIVE_MUSIC", "Fiddler's Green Irish Pub", "544 W Fairbanks Ave", ["Thu"], "8 PM", "Sign-up 7:30 PM, music 8 PM to midnight.", "Free", OPEN, city="Winter Park")
 add("Ukulaliens Holiday Uke Jam", "LIVE_MUSIC", "Will's Pub", WILLS_ADDR, date="2026-12-20", time="2 PM", desc="Holiday ukulele jam.", url=WILLS)
 add("Rory, DKLIMB, Unwanted Superheroes, The 4Js", "LIVE_MUSIC", "Will's Pub", WILLS_ADDR, date="2026-12-20", time="7 PM", desc="Local bands.", url=WILLS)
 add("The Exploding Plastic Bartenderz", "LIVE_MUSIC", "Will's Pub", WILLS_ADDR, date="2026-12-21", time="8 PM", desc="Velvet Underground & Nico tribute.", url=WILLS)
@@ -71,6 +82,7 @@ add("Eden's Blessing, No Rum, GatorBaby", "LIVE_MUSIC", "Will's Pub", WILLS_ADDR
 add("Deer Dance (as System of a Down) & Tyrant's Circle (as Celtic Frost)", "LIVE_MUSIC", "Will's Pub", WILLS_ADDR, date="2026-12-27", time="8 PM", desc="Tribute night.", url=WILLS)
 
 # ---- Bar theme nights, bingo, drag, DJ nights ----
+add("Music Bingo", "THEME_NIGHT", "The Porch Winter Park", "643 N Orange Ave", ["Wed"], None, "Weekly music bingo. Start time not published.", "Free", PORCH, city="Winter Park")
 add("Dirty Bingo", "THEME_NIGHT", "Chronic Guru Lounge", "16 W Pine St", ["Mon"], "7 PM", "Adults-only bingo by Epic Trivia.", "Free", EPIC)
 add("Texas Hold 'Em Mondays", "THEME_NIGHT", "Ivanhoe Park Brewing Co.", "1300 Alden Rd", ["Mon"], "7 PM", "Free poker night at the brewery.", "Free", IPB)
 add("Encore Mondays", "THEME_NIGHT", "Anthem Orlando", ANTHEM_ADDR, ["Mon"], "8 PM", "Drag king showcase.", None, ANTHEM)
@@ -112,6 +124,6 @@ today = datetime.date.today().isoformat()
 out = [o for o in out if o.get("date", "9999") >= today]
 ids = [o["id"] for o in out]
 assert len(ids) == len(set(ids)), "duplicate ids"
-doc = {"_comment": f"Bar nights in and around downtown Orlando, FL (about 2 miles out, plus Baldwin Park) compiled {today} from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.", "barNights": out}
+doc = {"_comment": f"Bar nights in and around downtown Orlando, FL (about 2 miles out, plus Baldwin Park, Winter Park and the Edgewater Dr corridor) compiled {today} from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.", "barNights": out}
 json.dump(doc, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
 print(len(out), "listings")

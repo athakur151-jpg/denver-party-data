@@ -9,5 +9,5 @@ Refreshed weekly. Schedules change, so confirm with the venue before going.
 
 ## Orlando Party App
 
-- `orlando/bar_nights.json`: the same kind of listings for downtown Orlando, FL and about 2 miles around it (Thornton Park, Lake Eola Heights, Parramore, Mills 50, Ivanhoe Village, Milk District, Hourglass, College Park, Audubon Park), plus Baldwin Park. The Orlando Party App downloads this file on open.
+- `orlando/bar_nights.json`: the same kind of listings for downtown Orlando, FL and about 2 miles around it (Thornton Park, Lake Eola Heights, Parramore, Mills 50, Ivanhoe Village, Milk District, Hourglass, College Park, Audubon Park), plus Baldwin Park, the City of Winter Park and the Edgewater Drive corridor. The Orlando Party App downloads this file on open.
 - `orlando/generator/gen_orlando.py`: produces it (`python3 orlando/generator/gen_orlando.py orlando/bar_nights.json`).

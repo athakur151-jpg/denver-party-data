@@ -1,5 +1,5 @@
 {
- "_comment": "Bar nights in and around downtown Orlando, FL (about 2 miles out, plus Baldwin Park) compiled 2026-12-19 from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
+ "_comment": "Bar nights in and around downtown Orlando, FL (about 2 miles out, plus Baldwin Park, Winter Park and the Edgewater Dr corridor) compiled 2026-12-22 from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
  "barNights": [
   {
    "id": "trivia-the-hideaway-epic-trivia-mon",
@@ -95,6 +95,38 @@
    "verified": true,
    "days": [
     "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-porch-winter-park-tasty-trivia-tue",
+   "title": "Tasty Trivia",
+   "category": "TRIVIA",
+   "venue": "The Porch Winter Park",
+   "address": "643 N Orange Ave",
+   "city": "Winter Park",
+   "startTime": null,
+   "description": "Weekly team trivia. Start time not published.",
+   "price": "Free",
+   "url": "https://ma.to/venue/porchwinterpark",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-fiddler-s-green-irish-pub-trivia-nation-trivia-wed",
+   "title": "Trivia Nation Trivia",
+   "category": "TRIVIA",
+   "venue": "Fiddler's Green Irish Pub",
+   "address": "544 W Fairbanks Ave",
+   "city": "Winter Park",
+   "startTime": null,
+   "description": "Weekly pub trivia. Start time not published; one guide lists it on Thursdays, so call 407-645-2050 to confirm.",
+   "price": "Free",
+   "url": "https://www.orlandodatenightguide.com/places-to-play-bar-trivia-in-orlando-11999/",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
    ]
   },
   {
@@ -220,6 +252,22 @@
    ]
   },
   {
+   "id": "karaoke-aloma-bowl-karaoke-fri",
+   "title": "Karaoke",
+   "category": "KARAOKE",
+   "venue": "Aloma Bowl",
+   "address": "2101 Aloma Ave",
+   "city": "Winter Park",
+   "startTime": null,
+   "description": "Friday karaoke at the bowling alley bar. Start time not published.",
+   "price": "Free",
+   "url": "https://www.atly.com/united-states/florida/winter-park/best-bar-fun-activities",
+   "verified": true,
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
    "id": "karaoke-will-s-pub-dykeoke-dyke-nite-orlando-2026-12-28",
    "title": "Dykeoke - Dyke Nite Orlando",
    "category": "KARAOKE",
@@ -250,46 +298,55 @@
    ]
   },
   {
-   "id": "live-music-will-s-pub-ukulaliens-holiday-uke-jam-2026-12-20",
-   "title": "Ukulaliens Holiday Uke Jam",
+   "id": "live-music-stardust-video-and-coffee-stardust-open-mic-tue",
+   "title": "Stardust Open Mic",
    "category": "LIVE_MUSIC",
-   "venue": "Will's Pub",
-   "address": "1042 N Mills Ave",
-   "city": "Orlando",
-   "startTime": "14:00",
-   "description": "Holiday ukulele jam.",
-   "price": null,
-   "url": "https://app.discotech.me/orlando/wills-pub",
-   "verified": true,
-   "date": "2026-12-20"
-  },
-  {
-   "id": "live-music-will-s-pub-rory-dklimb-unwanted-superheroes-the-4js-2026-12-20",
-   "title": "Rory, DKLIMB, Unwanted Superheroes, The 4Js",
-   "category": "LIVE_MUSIC",
-   "venue": "Will's Pub",
-   "address": "1042 N Mills Ave",
+   "venue": "Stardust Video and Coffee",
+   "address": "1842 Winter Park Rd",
    "city": "Orlando",
    "startTime": "19:00",
-   "description": "Local bands.",
-   "price": null,
-   "url": "https://app.discotech.me/orlando/wills-pub",
+   "description": "Monthly open mic on the 2nd Tuesday, 7-10 PM.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
    "verified": true,
-   "date": "2026-12-20"
+   "weeksOfMonth": [
+    2
+   ],
+   "days": [
+    "TUESDAY"
+   ]
   },
   {
-   "id": "live-music-will-s-pub-the-exploding-plastic-bartenderz-2026-12-21",
-   "title": "The Exploding Plastic Bartenderz",
+   "id": "live-music-austin-s-coffee-austin-s-open-mic-tue",
+   "title": "Austin's Open Mic",
    "category": "LIVE_MUSIC",
-   "venue": "Will's Pub",
-   "address": "1042 N Mills Ave",
-   "city": "Orlando",
-   "startTime": "20:00",
-   "description": "Velvet Underground & Nico tribute.",
-   "price": null,
-   "url": "https://app.discotech.me/orlando/wills-pub",
+   "venue": "Austin's Coffee",
+   "address": "2240 W Fairbanks Ave",
+   "city": "Winter Park",
+   "startTime": "19:30",
+   "description": "Long-running open mic, 7:30 PM to midnight.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
    "verified": true,
-   "date": "2026-12-21"
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "live-music-fiddler-s-green-irish-pub-open-mic-with-harley-thu",
+   "title": "Open Mic with Harley",
+   "category": "LIVE_MUSIC",
+   "venue": "Fiddler's Green Irish Pub",
+   "address": "544 W Fairbanks Ave",
+   "city": "Winter Park",
+   "startTime": "20:00",
+   "description": "Sign-up 7:30 PM, music 8 PM to midnight.",
+   "price": "Free",
+   "url": "https://sites.google.com/site/susiecoolsongs/open-mic-directory-central-florida",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
   },
   {
    "id": "live-music-will-s-pub-katana-long-for-rest-torn-from-silence-more-2026-12-22",
@@ -360,6 +417,22 @@
    "url": "https://app.discotech.me/orlando/wills-pub",
    "verified": true,
    "date": "2026-12-27"
+  },
+  {
+   "id": "theme-night-the-porch-winter-park-music-bingo-wed",
+   "title": "Music Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "The Porch Winter Park",
+   "address": "643 N Orange Ave",
+   "city": "Winter Park",
+   "startTime": null,
+   "description": "Weekly music bingo. Start time not published.",
+   "price": "Free",
+   "url": "https://ma.to/venue/porchwinterpark",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
   },
   {
    "id": "theme-night-chronic-guru-lounge-dirty-bingo-mon",
@@ -696,48 +769,6 @@
    "days": [
     "SUNDAY"
    ]
-  },
-  {
-   "id": "theme-night-the-office-orlando-bar-orlando-santacon-2026-2026-12-19",
-   "title": "Orlando SantaCon 2026",
-   "category": "THEME_NIGHT",
-   "venue": "The Office Orlando Bar",
-   "address": "17 S Orange Ave",
-   "city": "Orlando",
-   "startTime": "16:00",
-   "description": "Santa-suited downtown bar crawl starting at The Office.",
-   "price": "Free",
-   "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-   "verified": true,
-   "date": "2026-12-19"
-  },
-  {
-   "id": "theme-night-southern-nights-orlando-legends-of-drag-christmas-edition-2026-12-20",
-   "title": "Legends of Drag: Christmas Edition",
-   "category": "THEME_NIGHT",
-   "venue": "Southern Nights Orlando",
-   "address": "375 S Bumby Ave",
-   "city": "Orlando",
-   "startTime": "14:00",
-   "description": "Holiday drag show.",
-   "price": null,
-   "url": "https://www.orlandoweekly.com/arts/things-to-do/orlando-holiday-events-guide-2026/",
-   "verified": true,
-   "date": "2026-12-20"
-  },
-  {
-   "id": "theme-night-anthem-orlando-dragged-from-the-grave-haunted-holidays-drag-showcase-2026-12-21",
-   "title": "Dragged From The Grave: Haunted Holidays Drag Showcase",
-   "category": "THEME_NIGHT",
-   "venue": "Anthem Orlando",
-   "address": "100 N Orange Ave",
-   "city": "Orlando",
-   "startTime": "20:00",
-   "description": "Holiday drag showcase.",
-   "price": null,
-   "url": "https://gathryapp.com/orlando/anthem-orlando/26-04-07/spotlight-tuesday",
-   "verified": true,
-   "date": "2026-12-21"
   },
   {
    "id": "theme-night-anthem-orlando-blackout-nye-2026-12-31",
