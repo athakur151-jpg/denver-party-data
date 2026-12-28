@@ -1,54 +1,6 @@
 {
- "_comment": "Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-21, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
+ "_comment": "Bar nights in the City and County of Denver compiled 2026-12-08, refreshed 2026-12-28, from published listings (url field = source). Schedules change; re-check periodically. days: MONDAY..SUNDAY, or date (YYYY-MM-DD) for one-off special nights.",
  "barNights": [
-  {
-   "id": "trivia-anthony-s-pizza-pasta-thursday",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "Anthony's Pizza & Pasta",
-   "address": "700 Colorado Blvd C",
-   "city": "Denver",
-   "startTime": "19:00",
-   "description": "Weekly pub quiz, teams welcome.",
-   "price": "Free",
-   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
-   "verified": true,
-   "days": [
-    "THURSDAY"
-   ]
-  },
-  {
-   "id": "trivia-atomic-cowboy-south-broadway-monday",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "Atomic Cowboy – South Broadway",
-   "address": "141 S Broadway",
-   "city": "Denver",
-   "startTime": "19:30",
-   "description": "Weekly pub quiz, teams welcome.",
-   "price": "Free",
-   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
-   "verified": true,
-   "days": [
-    "MONDAY"
-   ]
-  },
-  {
-   "id": "trivia-full-frame-beer-monday",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "Full Frame Beer",
-   "address": "1139 20th St",
-   "city": "Denver",
-   "startTime": "19:00",
-   "description": "Weekly pub quiz, teams welcome.",
-   "price": "Free",
-   "url": "https://denvertrivia.zone/host/geeks-who-drink/",
-   "verified": true,
-   "days": [
-    "MONDAY"
-   ]
-  },
   {
    "id": "trivia-the-irish-rover-wednesday",
    "title": "Geeks Who Drink Trivia",
@@ -453,7 +405,7 @@
    "title": "Drag Bingo on the Patio",
    "category": "THEME_NIGHT",
    "venue": "Champagne Tiger",
-   "address": null,
+   "address": "601 E Colfax Ave",
    "city": "Denver",
    "startTime": "19:00",
    "description": "Drag bingo; cancelled if it rains.",
@@ -469,7 +421,7 @@
    "title": "18+ Tracks Thursdays",
    "category": "THEME_NIGHT",
    "venue": "Tracks",
-   "address": null,
+   "address": "3500 Walnut St",
    "city": "Denver",
    "startTime": "21:00",
    "description": "Weekly 18+ dance night.",
@@ -554,8 +506,8 @@
    "address": "2901 Larimer St",
    "city": "Denver",
    "startTime": "21:00",
-   "description": "NYE party until last call.",
-   "price": "From $75",
+   "description": "Neon Disco NYE party until last call. Presale and first two ticket tiers are sold out.",
+   "price": "$123",
    "url": "https://www.eventbrite.com/e/2004328491473/",
    "verified": true,
    "date": "2026-12-31"
@@ -1002,20 +954,6 @@
    ]
   },
   {
-   "id": "theme-night-ophelia-s-electric-soapbox-do8",
-   "title": "Club Slayyy: Hyperpop Night",
-   "category": "THEME_NIGHT",
-   "venue": "Ophelia's Electric Soapbox",
-   "address": null,
-   "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
-   "price": null,
-   "url": "https://do303.com/",
-   "verified": true,
-   "date": "2026-12-26"
-  },
-  {
    "id": "theme-night-bluebird-theater-do9",
    "title": "Golden Era Rave: NYE Ball Drop (2010s EDM)",
    "category": "THEME_NIGHT",
@@ -1034,11 +972,11 @@
    "title": "Carousel: Enter 2027 Through A Weird Door",
    "category": "THEME_NIGHT",
    "venue": "Meow Wolf Convergence Station",
-   "address": null,
+   "address": "1338 1st St",
    "city": "Denver",
    "startTime": "20:00",
-   "description": "New Year's Eve party.",
-   "price": null,
+   "description": "New Year's Eve party. Doors 8 PM, 21+.",
+   "price": "$71.75",
    "url": "https://do303.com/",
    "verified": true,
    "date": "2026-12-31"
@@ -1215,6 +1153,7 @@
    "price": "Free",
    "url": "https://trivianearme.net/denver",
    "verified": true,
+   "startsOn": "2027-01-13",
    "days": [
     "WEDNESDAY"
    ]
@@ -1237,7 +1176,7 @@
   },
   {
    "id": "trivia-black-shirt-brewing-co-tnm7",
-   "title": "Trivia Night",
+   "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Black Shirt Brewing Co",
    "address": "3719 Walnut St",
@@ -1284,24 +1223,8 @@
    ]
   },
   {
-   "id": "trivia-brewdog-denver-tnm10",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "BrewDog Denver",
-   "address": "3950 Wynkoop St",
-   "city": "Denver",
-   "startTime": "19:00",
-   "description": "Weekly bar trivia.",
-   "price": "Free",
-   "url": "https://trivianearme.net/denver",
-   "verified": true,
-   "days": [
-    "TUESDAY"
-   ]
-  },
-  {
-   "id": "trivia-briar-common-brewery-eatery-tnm11",
-   "title": "Not Rocket Science Trivia Trivia",
+   "id": "trivia-briar-common-brewery-eatery-tnm10",
+   "title": "Not Rocket Science Trivia",
    "category": "TRIVIA",
    "venue": "Briar Common Brewery + Eatery",
    "address": "2298 Clay St",
@@ -1316,7 +1239,7 @@
    ]
   },
   {
-   "id": "trivia-brooklyn-s-finest-pizza-tnm12",
+   "id": "trivia-brooklyn-s-finest-pizza-tnm11",
    "title": "Trivia Dan Trivia",
    "category": "TRIVIA",
    "venue": "Brooklyn's Finest Pizza",
@@ -1332,7 +1255,7 @@
    ]
   },
   {
-   "id": "trivia-bruz-off-fax-tnm13",
+   "id": "trivia-bruz-off-fax-tnm12",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Bruz Off Fax",
@@ -1348,7 +1271,7 @@
    ]
   },
   {
-   "id": "trivia-burndown-tnm14",
+   "id": "trivia-burndown-tnm13",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "BurnDown",
@@ -1364,7 +1287,7 @@
    ]
   },
   {
-   "id": "trivia-cerebral-brewing-congress-park-tnm15",
+   "id": "trivia-cerebral-brewing-congress-park-tnm14",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Cerebral Brewing - Congress Park",
@@ -1380,7 +1303,7 @@
    ]
   },
   {
-   "id": "trivia-cerebral-brewing-west-highland-tnm16",
+   "id": "trivia-cerebral-brewing-west-highland-tnm15",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Cerebral Brewing - West Highland",
@@ -1396,7 +1319,7 @@
    ]
   },
   {
-   "id": "trivia-cerveceria-colorado-tnm17",
+   "id": "trivia-cerveceria-colorado-tnm16",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Cerveceria Colorado",
@@ -1412,7 +1335,7 @@
    ]
   },
   {
-   "id": "trivia-cherry-cricket-downtown-tnm18",
+   "id": "trivia-cherry-cricket-downtown-tnm17",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Cherry Cricket - Downtown",
@@ -1428,7 +1351,7 @@
    ]
   },
   {
-   "id": "trivia-colorado-sake-co-tnm19",
+   "id": "trivia-colorado-sake-co-tnm18",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Colorado Sake Co.",
@@ -1444,7 +1367,7 @@
    ]
   },
   {
-   "id": "trivia-comrade-brewing-company-tnm20",
+   "id": "trivia-comrade-brewing-company-tnm19",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Comrade Brewing Company",
@@ -1460,7 +1383,7 @@
    ]
   },
   {
-   "id": "trivia-copper-kettle-brewing-company-tnm21",
+   "id": "trivia-copper-kettle-brewing-company-tnm20",
    "title": "Pub Trivia USA Trivia",
    "category": "TRIVIA",
    "venue": "Copper Kettle Brewing Company",
@@ -1476,7 +1399,7 @@
    ]
   },
   {
-   "id": "trivia-danico-brewing-company-tnm22",
+   "id": "trivia-danico-brewing-company-tnm21",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Danico Brewing Company",
@@ -1492,7 +1415,7 @@
    ]
   },
   {
-   "id": "trivia-dave-buster-s-denver-tnm23",
+   "id": "trivia-dave-buster-s-denver-tnm22",
    "title": "Pub Trivia USA Trivia",
    "category": "TRIVIA",
    "venue": "Dave & Buster's Denver",
@@ -1508,7 +1431,7 @@
    ]
   },
   {
-   "id": "trivia-denver-beer-co-lowry-tnm24",
+   "id": "trivia-denver-beer-co-lowry-tnm23",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Denver Beer Co. – Lowry",
@@ -1524,7 +1447,7 @@
    ]
   },
   {
-   "id": "trivia-denver-milk-market-tnm25",
+   "id": "trivia-denver-milk-market-tnm24",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Denver Milk Market",
@@ -1540,7 +1463,7 @@
    ]
   },
   {
-   "id": "trivia-embassy-tavern-tnm26",
+   "id": "trivia-embassy-tavern-tnm25",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Embassy Tavern",
@@ -1556,8 +1479,8 @@
    ]
   },
   {
-   "id": "trivia-federal-bar-and-grill-tnm27",
-   "title": "JAMMIN' Trivia Trivia",
+   "id": "trivia-federal-bar-and-grill-tnm26",
+   "title": "JAMMIN' Trivia",
    "category": "TRIVIA",
    "venue": "Federal Bar and Grill",
    "address": "2544 Federal Blvd",
@@ -1573,7 +1496,7 @@
    ]
   },
   {
-   "id": "trivia-fiction-beer-company-tnm28",
+   "id": "trivia-fiction-beer-company-tnm27",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Fiction Beer Company",
@@ -1589,7 +1512,7 @@
    ]
   },
   {
-   "id": "trivia-goldspot-brewing-company-tnm29",
+   "id": "trivia-goldspot-brewing-company-tnm28",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Goldspot Brewing Company",
@@ -1605,7 +1528,7 @@
    ]
   },
   {
-   "id": "trivia-green-valley-ranch-beer-garden-tnm30",
+   "id": "trivia-green-valley-ranch-beer-garden-tnm29",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Green Valley Ranch Beer Garden",
@@ -1621,7 +1544,7 @@
    ]
   },
   {
-   "id": "trivia-greg-s-kitchen-taphouse-tnm31",
+   "id": "trivia-greg-s-kitchen-taphouse-tnm30",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Greg's Kitchen & Taphouse",
@@ -1637,7 +1560,7 @@
    ]
   },
   {
-   "id": "trivia-hazel-art-bar-tnm32",
+   "id": "trivia-hazel-art-bar-tnm31",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Hazel Art Bar",
@@ -1653,7 +1576,7 @@
    ]
   },
   {
-   "id": "trivia-hello-darling-commons-park-tnm33",
+   "id": "trivia-hello-darling-commons-park-tnm32",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Hello Darling (Commons Park)",
@@ -1670,7 +1593,7 @@
    ]
   },
   {
-   "id": "trivia-herb-s-hideout-tnm34",
+   "id": "trivia-herb-s-hideout-tnm33",
    "title": "Trivia Dan Trivia",
    "category": "TRIVIA",
    "venue": "Herb's Hideout",
@@ -1686,23 +1609,23 @@
    ]
   },
   {
-   "id": "trivia-historians-ale-house-tnm35",
-   "title": "Geeks Who Drink Trivia",
+   "id": "trivia-historians-ale-house-tnm34",
+   "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Historians Ale House",
    "address": "24 Broadway #102",
    "city": "Denver",
-   "startTime": "20:00",
+   "startTime": "19:00",
    "description": "Weekly bar trivia.",
    "price": "Free",
    "url": "https://trivianearme.net/denver",
    "verified": true,
    "days": [
-    "MONDAY"
+    "TUESDAY"
    ]
   },
   {
-   "id": "trivia-improper-city-tnm36",
+   "id": "trivia-improper-city-tnm35",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Improper City",
@@ -1718,7 +1641,7 @@
    ]
   },
   {
-   "id": "trivia-inga-s-alpine-tavern-tnm37",
+   "id": "trivia-inga-s-alpine-tavern-tnm36",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "Inga's Alpine Tavern",
@@ -1734,7 +1657,7 @@
    ]
   },
   {
-   "id": "trivia-junction-food-drink-tnm38",
+   "id": "trivia-junction-food-drink-tnm37",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Junction Food & Drink",
@@ -1750,8 +1673,8 @@
    ]
   },
   {
-   "id": "trivia-kentucky-inn-tnm39",
-   "title": "Team Trivia Trivia",
+   "id": "trivia-kentucky-inn-tnm38",
+   "title": "Team Trivia",
    "category": "TRIVIA",
    "venue": "Kentucky Inn",
    "address": "890 S Pearl St",
@@ -1766,8 +1689,8 @@
    ]
   },
   {
-   "id": "trivia-little-machine-beer-tnm40",
-   "title": "Team Trivia Trivia",
+   "id": "trivia-little-machine-beer-tnm39",
+   "title": "Team Trivia",
    "category": "TRIVIA",
    "venue": "Little Machine Beer",
    "address": "2924 W 20th Ave",
@@ -1782,7 +1705,7 @@
    ]
   },
   {
-   "id": "trivia-lowry-beer-garden-tnm41",
+   "id": "trivia-lowry-beer-garden-tnm40",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Lowry Beer Garden",
@@ -1798,7 +1721,7 @@
    ]
   },
   {
-   "id": "trivia-lucky-strike-denver-tnm42",
+   "id": "trivia-lucky-strike-denver-tnm41",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Lucky Strike Denver",
@@ -1814,23 +1737,7 @@
    ]
   },
   {
-   "id": "trivia-mcdevitt-taco-supply-tnm43",
-   "title": "Geeks Who Drink Trivia",
-   "category": "TRIVIA",
-   "venue": "McDevitt Taco Supply",
-   "address": "3560 Brighton Blvd",
-   "city": "Denver",
-   "startTime": "19:00",
-   "description": "Weekly bar trivia.",
-   "price": "Free",
-   "url": "https://trivianearme.net/denver",
-   "verified": true,
-   "days": [
-    "THURSDAY"
-   ]
-  },
-  {
-   "id": "trivia-novel-strand-brewing-company-tnm44",
+   "id": "trivia-novel-strand-brewing-company-tnm42",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Novel Strand Brewing Company",
@@ -1846,7 +1753,7 @@
    ]
   },
   {
-   "id": "trivia-odell-brewing-five-points-tnm45",
+   "id": "trivia-odell-brewing-five-points-tnm43",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Odell Brewing Five Points",
@@ -1862,7 +1769,7 @@
    ]
   },
   {
-   "id": "trivia-odell-brewing-sloan-s-lake-tnm46",
+   "id": "trivia-odell-brewing-sloan-s-lake-tnm44",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Odell Brewing Sloan's Lake",
@@ -1878,7 +1785,7 @@
    ]
   },
   {
-   "id": "trivia-origins-sports-bar-grill-tnm47",
+   "id": "trivia-origins-sports-bar-grill-tnm45",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Origins Sports Bar & Grill",
@@ -1894,7 +1801,7 @@
    ]
   },
   {
-   "id": "trivia-our-mutual-friend-brewing-tnm48",
+   "id": "trivia-our-mutual-friend-brewing-tnm46",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Our Mutual Friend Brewing",
@@ -1910,7 +1817,7 @@
    ]
   },
   {
-   "id": "trivia-out-of-the-barrel-taproom-tnm49",
+   "id": "trivia-out-of-the-barrel-taproom-tnm47",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Out of the Barrel Taproom",
@@ -1926,8 +1833,8 @@
    ]
   },
   {
-   "id": "trivia-painted-rino-kitchen-bar-tnm50",
-   "title": "Not Rocket Science Trivia Trivia",
+   "id": "trivia-painted-rino-kitchen-bar-tnm48",
+   "title": "Not Rocket Science Trivia",
    "category": "TRIVIA",
    "venue": "Painted RiNo Kitchen + Bar",
    "address": "3601 Brighton Blvd",
@@ -1942,7 +1849,7 @@
    ]
   },
   {
-   "id": "trivia-pete-s-pub-tnm51",
+   "id": "trivia-pete-s-pub-tnm49",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Pete's Pub",
@@ -1958,7 +1865,7 @@
    ]
   },
   {
-   "id": "trivia-pints-pub-tnm52",
+   "id": "trivia-pints-pub-tnm50",
    "title": "Trivia Dan Trivia",
    "category": "TRIVIA",
    "venue": "Pints Pub",
@@ -1974,8 +1881,8 @@
    ]
   },
   {
-   "id": "trivia-platt-park-brewing-co-tnm53",
-   "title": "Team Trivia Trivia",
+   "id": "trivia-platt-park-brewing-co-tnm51",
+   "title": "Team Trivia",
    "category": "TRIVIA",
    "venue": "Platt Park Brewing Co.",
    "address": "1875 S Pearl St",
@@ -1990,7 +1897,7 @@
    ]
   },
   {
-   "id": "trivia-prost-brewing-company-tnm54",
+   "id": "trivia-prost-brewing-company-tnm52",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Prost Brewing Company",
@@ -2006,7 +1913,7 @@
    ]
   },
   {
-   "id": "trivia-pub-on-penn-tnm55",
+   "id": "trivia-pub-on-penn-tnm53",
    "title": "Hopped Up Trivia CO Trivia",
    "category": "TRIVIA",
    "venue": "Pub on Penn",
@@ -2022,7 +1929,7 @@
    ]
   },
   {
-   "id": "trivia-punch-bowl-social-tnm56",
+   "id": "trivia-punch-bowl-social-tnm54",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Punch Bowl Social",
@@ -2038,8 +1945,8 @@
    ]
   },
   {
-   "id": "trivia-recess-beer-garden-tnm57",
-   "title": "Trivia Night",
+   "id": "trivia-recess-beer-garden-tnm55",
+   "title": "Shut Up and Drink Trivia",
    "category": "TRIVIA",
    "venue": "Recess Beer Garden",
    "address": "2715 17th St #103",
@@ -2054,7 +1961,7 @@
    ]
   },
   {
-   "id": "trivia-reivers-bar-grill-tnm58",
+   "id": "trivia-reivers-bar-grill-tnm56",
    "title": "Challenge Entertainment Trivia",
    "category": "TRIVIA",
    "venue": "Reivers Bar & Grill",
@@ -2070,7 +1977,7 @@
    ]
   },
   {
-   "id": "trivia-renegade-brewing-tnm59",
+   "id": "trivia-renegade-brewing-tnm57",
    "title": "Denver Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "Renegade Brewing",
@@ -2086,7 +1993,7 @@
    ]
   },
   {
-   "id": "trivia-rino-beer-garden-tnm60",
+   "id": "trivia-rino-beer-garden-tnm58",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "RiNo Beer Garden",
@@ -2102,7 +2009,7 @@
    ]
   },
   {
-   "id": "trivia-river-north-brewery-rino-taproom-tnm61",
+   "id": "trivia-river-north-brewery-rino-taproom-tnm59",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "River North Brewery - RiNo Taproom",
@@ -2118,8 +2025,8 @@
    ]
   },
   {
-   "id": "trivia-sobo-151-bar-grill-tnm62",
-   "title": "Team Trivia Trivia",
+   "id": "trivia-sobo-151-bar-grill-tnm60",
+   "title": "Team Trivia",
    "category": "TRIVIA",
    "venue": "Sobo 151 Bar & Grill",
    "address": "151 S Broadway",
@@ -2134,7 +2041,7 @@
    ]
   },
   {
-   "id": "trivia-spangalang-brewery-tnm63",
+   "id": "trivia-spangalang-brewery-tnm61",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Spangalang Brewery",
@@ -2150,7 +2057,7 @@
    ]
   },
   {
-   "id": "trivia-spanky-s-roadhouse-tnm64",
+   "id": "trivia-spanky-s-roadhouse-tnm62",
    "title": "Challenge Entertainment Trivia",
    "category": "TRIVIA",
    "venue": "Spanky's Roadhouse",
@@ -2166,8 +2073,8 @@
    ]
   },
   {
-   "id": "trivia-station-26-brewing-co-tnm65",
-   "title": "Trivia Night",
+   "id": "trivia-station-26-brewing-co-tnm63",
+   "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Station 26 Brewing Co.",
    "address": "7045 E 38th Ave",
@@ -2182,7 +2089,7 @@
    ]
   },
   {
-   "id": "trivia-stem-ciders-rino-tnm66",
+   "id": "trivia-stem-ciders-rino-tnm64",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Stem Ciders RiNo",
@@ -2198,7 +2105,7 @@
    ]
   },
   {
-   "id": "trivia-stoney-s-bar-and-grill-tnm67",
+   "id": "trivia-stoney-s-bar-and-grill-tnm65",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Stoney's Bar and Grill",
@@ -2214,7 +2121,7 @@
    ]
   },
   {
-   "id": "trivia-stoney-s-sloans-lake-tnm68",
+   "id": "trivia-stoney-s-sloans-lake-tnm66",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Stoney's Sloans Lake",
@@ -2230,7 +2137,7 @@
    ]
   },
   {
-   "id": "trivia-stoney-s-uptown-joint-tnm69",
+   "id": "trivia-stoney-s-uptown-joint-tnm67",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "Stoney's Uptown Joint",
@@ -2246,7 +2153,7 @@
    ]
   },
   {
-   "id": "trivia-table-public-house-tnm70",
+   "id": "trivia-table-public-house-tnm68",
    "title": "Hopped Up Trivia CO Trivia",
    "category": "TRIVIA",
    "venue": "Table Public House",
@@ -2262,7 +2169,7 @@
    ]
   },
   {
-   "id": "trivia-the-99ers-sports-bar-tnm71",
+   "id": "trivia-the-99ers-sports-bar-tnm69",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "The 99ers Sports Bar",
@@ -2278,8 +2185,8 @@
    ]
   },
   {
-   "id": "trivia-the-british-bulldog-tnm72",
-   "title": "Colorado Trivia League Trivia",
+   "id": "trivia-the-british-bulldog-tnm70",
+   "title": "Shut Up and Drink Trivia",
    "category": "TRIVIA",
    "venue": "The British Bulldog",
    "address": "3560 Chestnut Pl",
@@ -2294,7 +2201,7 @@
    ]
   },
   {
-   "id": "trivia-the-horseshoe-lounge-tnm73",
+   "id": "trivia-the-horseshoe-lounge-tnm71",
    "title": "Colorado Trivia League Trivia",
    "category": "TRIVIA",
    "venue": "The Horseshoe Lounge",
@@ -2310,7 +2217,7 @@
    ]
   },
   {
-   "id": "trivia-the-monkey-barrel-tnm74",
+   "id": "trivia-the-monkey-barrel-tnm72",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "The Monkey Barrel",
@@ -2326,7 +2233,7 @@
    ]
   },
   {
-   "id": "trivia-the-pearl-tnm75",
+   "id": "trivia-the-pearl-tnm73",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "The Pearl",
@@ -2342,7 +2249,7 @@
    ]
   },
   {
-   "id": "trivia-the-radiator-tnm76",
+   "id": "trivia-the-radiator-tnm74",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "The Radiator",
@@ -2358,7 +2265,7 @@
    ]
   },
   {
-   "id": "trivia-three-dogs-tavern-tnm77",
+   "id": "trivia-three-dogs-tavern-tnm75",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Three Dogs Tavern",
@@ -2374,7 +2281,7 @@
    ]
   },
   {
-   "id": "trivia-trashhawk-tavern-tnm78",
+   "id": "trivia-trashhawk-tavern-tnm76",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "TrashHawk Tavern",
@@ -2390,7 +2297,7 @@
    ]
   },
   {
-   "id": "trivia-waldsch-nke-ciders-coffee-tnm79",
+   "id": "trivia-waldsch-nke-ciders-coffee-tnm77",
    "title": "This is a Clue Trivia",
    "category": "TRIVIA",
    "venue": "Waldschänke Ciders & Coffee",
@@ -2406,7 +2313,7 @@
    ]
   },
   {
-   "id": "trivia-wild-corgi-pub-tnm80",
+   "id": "trivia-wild-corgi-pub-tnm78",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Wild Corgi Pub",
@@ -2422,8 +2329,8 @@
    ]
   },
   {
-   "id": "trivia-will-call-tnm81",
-   "title": "Trivia Night",
+   "id": "trivia-will-call-tnm79",
+   "title": "Shut Up and Drink Trivia",
    "category": "TRIVIA",
    "venue": "Will Call",
    "address": "3043 Brighton Blvd",
@@ -2438,8 +2345,8 @@
    ]
   },
   {
-   "id": "trivia-wyman-s-tnm82",
-   "title": "Not Rocket Science Trivia Trivia",
+   "id": "trivia-wyman-s-tnm80",
+   "title": "Not Rocket Science Trivia",
    "category": "TRIVIA",
    "venue": "Wyman's",
    "address": "2033 E 13th Ave",
@@ -2454,7 +2361,7 @@
    ]
   },
   {
-   "id": "trivia-yacht-club-tnm83",
+   "id": "trivia-yacht-club-tnm81",
    "title": "Trivia Night",
    "category": "TRIVIA",
    "venue": "Yacht Club",
@@ -2470,11 +2377,293 @@
    ]
   },
   {
-   "id": "trivia-zuni-street-brewing-company-tnm84",
+   "id": "trivia-zuni-street-brewing-company-tnm82",
    "title": "Geeks Who Drink Trivia",
    "category": "TRIVIA",
    "venue": "Zuni Street Brewing Company",
    "address": "2355 W 29th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-5-on-lawrence-tnm83",
+   "title": "Shut Up and Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "5 on Lawrence",
+   "address": "2020 Lawrence St A",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-adventure-time-bar-tnm84",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Adventure Time Bar",
+   "address": "101 Broadway #9",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Bar trivia on the 1st Wednesday of the month.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "weeksOfMonth": [
+    1
+   ],
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-anthony-s-pizza-pasta-tnm85",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Anthony's Pizza & Pasta",
+   "address": "700 Colorado Blvd B",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-atomic-cowboy-s-broadway-tnm86",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Atomic Cowboy (S Broadway)",
+   "address": "141 S Broadway",
+   "city": "Denver",
+   "startTime": "19:30",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-bao-tennyson-tnm87",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Bao Tennyson",
+   "address": "3973 Tennyson St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-bear-creek-distillery-tnm88",
+   "title": "Brain Reaction Trivia",
+   "category": "TRIVIA",
+   "venue": "Bear Creek Distillery",
+   "address": "1879 S Acoma St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Bar trivia on the 3rd Friday of the month.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "weeksOfMonth": [
+    3
+   ],
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "trivia-campus-lounge-tnm89",
+   "title": "Shut Up and Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Campus Lounge",
+   "address": "701 S University Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-chain-reaction-brewing-company-tnm90",
+   "title": "Brain Reaction Trivia",
+   "category": "TRIVIA",
+   "venue": "Chain Reaction Brewing Company",
+   "address": "902 S Lipan St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-denver-beer-co-south-downing-tnm91",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Denver Beer Co. South Downing",
+   "address": "2425 S Downing St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Bar trivia on the 2nd and 4th Tuesday of the month.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "weeksOfMonth": [
+    2,
+    4
+   ],
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-flora-tnm92",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Flora",
+   "address": "380 W 12th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "trivia-full-frame-beer-coffee-tnm93",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Full Frame Beer & Coffee",
+   "address": "1139 20th St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-illegal-pete-s-northside-tnm94",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Illegal Pete's Northside",
+   "address": "1851 W 38th Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-rooftop-social-tnm95",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Rooftop Social",
+   "address": "3560 Brighton Blvd",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "trivia-salita-tnm96",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Salita",
+   "address": "701 N Grant St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-schoolyard-beer-garden-tnm97",
+   "title": "Geeks Who Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Schoolyard Beer Garden",
+   "address": "1115 Acoma St Suite 116",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "trivia-the-hound-pub-tnm98",
+   "title": "Shut Up and Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "The Hound Pub",
+   "address": "3575 S Yosemite St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly bar trivia.",
+   "price": "Free",
+   "url": "https://trivianearme.net/denver",
+   "verified": true,
+   "days": [
+    "MONDAY"
+   ]
+  },
+  {
+   "id": "trivia-vibe-social-club-tnm99",
+   "title": "Shut Up and Drink Trivia",
+   "category": "TRIVIA",
+   "venue": "Vibe Social Club",
+   "address": "900 W 1st Ave Suite 130",
    "city": "Denver",
    "startTime": "19:00",
    "description": "Weekly bar trivia.",
@@ -3430,6 +3619,44 @@
    ]
   },
   {
+   "id": "live-music-youth-on-record-mus54",
+   "title": "Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "Youth on Record",
+   "address": "1301 W 10th Ave",
+   "city": "Denver",
+   "startTime": "17:00",
+   "description": "Open mic, 5 to 8 PM, all ages. 1st Friday of the month. Free; pre-registration needed to perform.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    1
+   ],
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "live-music-the-phoenix-champa-street-gym-mus55",
+   "title": "Phoenix Sober Open Mic",
+   "category": "LIVE_MUSIC",
+   "venue": "The Phoenix (Champa Street Gym)",
+   "address": "2233 Champa St",
+   "city": "Denver",
+   "startTime": "18:30",
+   "description": "Sober open mic, 6:30 to 8:30 PM. 2nd Saturday of the month. Free.",
+   "price": null,
+   "url": "https://foxlessons.com/jams/denver/",
+   "verified": true,
+   "weeksOfMonth": [
+    2
+   ],
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
    "id": "theme-night-charlie-s-denver-undie",
    "title": "Undie Mondays",
    "category": "THEME_NIGHT",
@@ -3496,8 +3723,8 @@
    "venue": "Larimer Lounge",
    "address": null,
    "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
+   "startTime": "21:00",
+   "description": "Buy tickets through the listing.",
    "price": null,
    "url": "https://do303.com/events/2027/1/1/open-house-feat-housewife-w-james-grebb-outlier-tickets",
    "verified": true,
@@ -3510,8 +3737,8 @@
    "venue": "The Church Nightclub",
    "address": null,
    "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
+   "startTime": "22:00",
+   "description": "Buy tickets through the listing.",
    "price": null,
    "url": "https://do303.com/events/2027/1/2/decadence-recovery-party-peekaboo-tickets",
    "verified": true,
@@ -3524,8 +3751,8 @@
    "venue": "Ophelia's Electric Soapbox",
    "address": null,
    "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
+   "startTime": "21:00",
+   "description": "Buy tickets through the listing.",
    "price": null,
    "url": "https://do303.com/events/2027/1/15/the-taylor-party-taylor-swift-night-tickets",
    "verified": true,
@@ -3538,8 +3765,8 @@
    "venue": "Ophelia's Electric Soapbox",
    "address": null,
    "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
+   "startTime": "20:00",
+   "description": "Buy tickets through the listing.",
    "price": null,
    "url": "https://do303.com/events/2027/1/16/ten-years-gone-a-led-zeppelin-tribute-tickets",
    "verified": true,
@@ -3553,7 +3780,7 @@
    "address": "1027 N Broadway",
    "city": "Denver",
    "startTime": "18:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. The Red Ball. 21+. Prices include fees where listed.",
    "price": "From $12.51",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3567,8 +3794,22 @@
    "address": "1330 27th St",
    "city": "Denver",
    "startTime": "18:00",
-   "description": "New Year's Eve party. Early seating 6 PM, late seating 9 PM. Prices include fees where listed.",
-   "price": "$85 to $342",
+   "description": "New Year's Eve party. Early seating 6 PM, late seating 9 PM. Early bar seats are sold out. 21+. Prices include fees where listed.",
+   "price": "$120 to $342",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-decadence-colorado-convention-center-nye-decadence-colorado-convention-center",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Decadence Colorado (Convention Center)",
+   "address": "700 14th St",
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "New Year's Eve party. Large electronic music festival, Dec 30 and 31. 18+. Prices include fees where listed.",
+   "price": "From $235.17",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3581,7 +3822,7 @@
    "address": "1201 Broadway",
    "city": "Denver",
    "startTime": "19:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. Martini and sparkling party, 7 PM to midnight. 21+. Prices include fees where listed.",
    "price": "$12.51",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3596,7 +3837,35 @@
    "city": "Denver",
    "startTime": "19:00",
    "description": "New Year's Eve party. Masquerade party. Prices include fees where listed.",
-   "price": "$76.54",
+   "price": "From $87.21",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-the-clocktower-cabaret-nye-the-clocktower-cabaret",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "The Clocktower Cabaret",
+   "address": "1601 Arapahoe St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "New Year's Eve party. Burlesque show at 7 PM; the 10 PM show is sold out. 21+. Prices include fees where listed.",
+   "price": "$145",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-skihouse-countdown-crawl-check-in-nye-skihouse-countdown-crawl-check-in",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Skihouse (Countdown Crawl check-in)",
+   "address": "2719 Larimer St",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "New Year's Eve party. Bar crawl with check-in 7 to 10 PM. 21+. Prices include fees where listed.",
+   "price": "$39.11 to $97.73",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3609,8 +3878,8 @@
    "address": "2015 Market St",
    "city": "Denver",
    "startTime": "20:00",
-   "description": "New Year's Eve party. Includes five drink tickets. Prices include fees where listed.",
-   "price": "$85.39",
+   "description": "New Year's Eve party. Top price includes five drink tickets. 21+. Prices include fees where listed.",
+   "price": "$32.64 to $85.39",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3623,7 +3892,7 @@
    "address": "1701 Wynkoop St",
    "city": "Denver",
    "startTime": "20:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. Masquerade with unlimited cocktails. Prices include fees where listed.",
    "price": "$244",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3637,8 +3906,8 @@
    "address": "3200 Tejon St",
    "city": "Denver",
    "startTime": "20:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
-   "price": "$71.21",
+   "description": "New Year's Eve party. Optional drink package $71.21. Prices include fees where listed.",
+   "price": "Free entry",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3651,8 +3920,120 @@
    "address": "3201 Walnut St",
    "city": "Denver",
    "startTime": "20:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
-   "price": "$55.20",
+   "description": "New Year's Eve party. Black light party. Prices include fees where listed.",
+   "price": "$39.19",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-novel-rino-nye-novel-rino",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "NOVEL RiNo",
+   "address": "1350 40th St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. Black tie party. 21+. Prices include fees where listed.",
+   "price": "$71.21",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-the-ritz-carlton-white-rose-gala-nye-the-ritz-carlton-white-rose-gala",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "The Ritz-Carlton (White Rose Gala)",
+   "address": "1881 Curtis St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. Gatsby-style gala. 21+. Prices include fees where listed.",
+   "price": "From $130",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-the-brown-palace-nye-the-brown-palace",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "The Brown Palace",
+   "address": "321 17th St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. Through the Decades party. 21+. Prices include fees where listed.",
+   "price": "$113",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-sheraton-denver-downtown-nye-sheraton-denver-downtown",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Sheraton Denver Downtown",
+   "address": "1550 Court Pl",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. Cocktail party, advance tickets only. 21+. Prices include fees where listed.",
+   "price": "$167.37",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-the-jacquard-nye-the-jacquard",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "The Jacquard",
+   "address": "222 Milwaukee St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. Black tie champagne gala, doors 7:30 PM. 21+. Prices include fees where listed.",
+   "price": "$353.98",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-ophelia-s-electric-soapbox-nye-ophelia-s-electric-soapbox",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": "1215 20th St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. Bearracuda NYE, doors 8 PM. 21+. Prices include fees where listed.",
+   "price": "$35.10",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-tracks-nye-tracks",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Tracks",
+   "address": "3500 Walnut St",
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "New Year's Eve party. DJ Nick Stracener, Roxxxy Andrews and a midnight cash balloon drop. 18+. Prices include fees where listed.",
+   "price": "From $25",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-federal-theatre-nye-federal-theatre",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Federal Theatre",
+   "address": "3830 N Federal Blvd",
+   "city": "Denver",
+   "startTime": "20:30",
+   "description": "New Year's Eve party. Sapphic Soiree. $65 on the day. 21+. Prices include fees where listed.",
+   "price": "$55.82",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3665,22 +4046,36 @@
    "address": "3200 N Pecos St",
    "city": "Denver",
    "startTime": "20:30",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. 21+. Prices include fees where listed.",
    "price": "$135.23",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
   },
   {
-   "id": "theme-night-novel-rino-nye-novel-rino",
+   "id": "theme-night-halcyon-nye-halcyon",
    "title": "New Year's Eve Party",
    "category": "THEME_NIGHT",
-   "venue": "NOVEL RiNo",
-   "address": "1350 40th St",
+   "venue": "Halcyon",
+   "address": "245 Columbine St",
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
-   "price": "From $55.20",
+   "description": "New Year's Eve party. Midnight Fever party. 21+. Prices include fees where listed.",
+   "price": "From $175",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-union-station-great-hall-nye-union-station-great-hall",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "Union Station Great Hall",
+   "address": "1701 Wynkoop St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "New Year's Eve party. Midnight in the Great Hall. All ages. Prices include fees where listed.",
+   "price": "Free with RSVP",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3693,7 +4088,7 @@
    "address": "65 Broadway",
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. Midnight Rodeo. 21+. Prices include fees where listed.",
    "price": "$33.27",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3707,7 +4102,7 @@
    "address": "437 W Colfax Ave",
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. DJ Eclipse. Prices include fees where listed.",
    "price": "$28.52",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3728,43 +4123,29 @@
    "date": "2026-12-31"
   },
   {
-   "id": "theme-night-ophelia-s-electric-soapbox-nye-ophelia-s-electric-soapbox",
-   "title": "New Year's Eve Party",
-   "category": "THEME_NIGHT",
-   "venue": "Ophelia's Electric Soapbox",
-   "address": "1215 20th St",
-   "city": "Denver",
-   "startTime": "20:00",
-   "description": "New Year's Eve party. Doors 8 PM. Prices include fees where listed.",
-   "price": "$35.10",
-   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
-   "verified": true,
-   "date": "2026-12-31"
-  },
-  {
-   "id": "theme-night-tracks-nye-tracks",
-   "title": "New Year's Eve Party",
-   "category": "THEME_NIGHT",
-   "venue": "Tracks",
-   "address": null,
-   "city": "Denver",
-   "startTime": "20:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
-   "price": "From $15",
-   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
-   "verified": true,
-   "date": "2026-12-31"
-  },
-  {
    "id": "theme-night-club-vinyl-nye-club-vinyl",
    "title": "New Year's Eve Party",
    "category": "THEME_NIGHT",
    "venue": "Club Vinyl",
-   "address": null,
+   "address": "1082 Broadway",
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Time Machine and Tamasha Nights parties. Prices include fees where listed.",
-   "price": "From $24.95",
+   "description": "New Year's Eve party. Time Machine: 80s, 90s and 2000s. 21+. Prices include fees where listed.",
+   "price": "$24.95",
+   "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
+   "verified": true,
+   "date": "2026-12-31"
+  },
+  {
+   "id": "theme-night-the-church-nightclub-desi-glam-nye-the-church-nightclub-desi-glam",
+   "title": "New Year's Eve Party",
+   "category": "THEME_NIGHT",
+   "venue": "The Church Nightclub (Desi Glam)",
+   "address": "1160 Lincoln St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "New Year's Eve party. Desi Glam NYE. 21+. Prices include fees where listed.",
+   "price": "From $39.17",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3777,8 +4158,8 @@
    "address": null,
    "city": "Denver",
    "startTime": "21:30",
-   "description": "New Year's Eve party. Doors 9:30 PM, show 10 PM. Prices include fees where listed.",
-   "price": "From $28",
+   "description": "New Year's Eve party. Gimme Gimme Disco. Doors 9:30 PM, show 10 PM. 18+. Prices include fees where listed.",
+   "price": "$41.75",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3788,11 +4169,11 @@
    "title": "New Year's Eve Party",
    "category": "THEME_NIGHT",
    "venue": "The Church Nightclub",
-   "address": null,
+   "address": "1160 Lincoln St",
    "city": "Denver",
    "startTime": "22:00",
-   "description": "New Year's Eve party. Doors 10 PM. Prices include fees where listed.",
-   "price": "$34.95",
+   "description": "New Year's Eve party. Eli & Fur. Doors 10 PM. 21+. Prices include fees where listed.",
+   "price": "$39.95",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3805,7 +4186,7 @@
    "address": null,
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. Emo Nite. 21+. Prices include fees where listed.",
    "price": "From $35",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3819,7 +4200,7 @@
    "address": null,
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. Blucifer's Rodeo. 18+. Prices include fees where listed.",
    "price": "$27.25",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3833,7 +4214,7 @@
    "address": null,
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
+   "description": "New Year's Eve party. Salsa and bachata party. Prices include fees where listed.",
    "price": "$33.85 to $39.19",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
@@ -3847,8 +4228,8 @@
    "address": null,
    "city": "Denver",
    "startTime": "21:00",
-   "description": "New Year's Eve party. Prices include fees where listed.",
-   "price": "From $22.22",
+   "description": "New Year's Eve party. Gettoblaster b2b J.Phlip. 21+. Prices include fees where listed.",
+   "price": "From $28.55",
    "url": "https://newyearspartydenver.com/denver-new-years-eve-parties-2026/",
    "verified": true,
    "date": "2026-12-31"
@@ -3922,7 +4303,7 @@
    "title": "Tracks Saturdays",
    "category": "THEME_NIGHT",
    "venue": "Tracks",
-   "address": null,
+   "address": "3500 Walnut St",
    "city": "Denver",
    "startTime": "21:00",
    "description": "Weekly Saturday dance night.",
@@ -3948,62 +4329,6 @@
    "days": [
     "SUNDAY"
    ]
-  },
-  {
-   "id": "theme-night-hamburger-mary-s-denver-s1221-big-drag-energy",
-   "title": "Big Drag Energy",
-   "category": "THEME_NIGHT",
-   "venue": "Hamburger Mary's Denver",
-   "address": "1336 E 17th Ave",
-   "city": "Denver",
-   "startTime": "19:00",
-   "description": "Drag show.",
-   "price": null,
-   "url": "https://outxout.com/event/big-drag-energy-denver-20261226",
-   "verified": true,
-   "date": "2026-12-26"
-  },
-  {
-   "id": "theme-night-charlie-s-denver-s1221-alternative-line-dance",
-   "title": "Alternative Line Dance",
-   "category": "THEME_NIGHT",
-   "venue": "Charlie's Denver",
-   "address": "900 E Colfax Ave",
-   "city": "Denver",
-   "startTime": "14:00",
-   "description": "Line dancing to non-country music.",
-   "price": null,
-   "url": "https://outxout.com/event/alternative-line-dance-denver-20261226",
-   "verified": true,
-   "date": "2026-12-26"
-  },
-  {
-   "id": "theme-night-x-bar-s1221-cellblock-m",
-   "title": "Cellblock M",
-   "category": "THEME_NIGHT",
-   "venue": "X BAR",
-   "address": "629 E Colfax Ave",
-   "city": "Denver",
-   "startTime": "22:30",
-   "description": "Late-night theme party.",
-   "price": null,
-   "url": "https://outxout.com/event/cellblock-m-denver-20261226",
-   "verified": true,
-   "date": "2026-12-26"
-  },
-  {
-   "id": "theme-night-denver-milk-market-s1221-drag-queen-bingo-brunch",
-   "title": "Drag Queen Bingo Brunch",
-   "category": "THEME_NIGHT",
-   "venue": "Denver Milk Market",
-   "address": "1800 Wazee St Suite 100",
-   "city": "Denver",
-   "startTime": "11:00",
-   "description": "Drag queen hosted bingo brunch.",
-   "price": "No cover",
-   "url": "https://dairyblock.com/events/drag-queen-bingo-brunch-3/2026-12-27/",
-   "verified": true,
-   "date": "2026-12-27"
   },
   {
    "id": "theme-night-the-passport-check-in-s1221-denver-new-year-s-eve-bar-crawl",
@@ -4054,8 +4379,8 @@
    "venue": "Ophelia's Electric Soapbox",
    "address": null,
    "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
+   "startTime": "20:00",
+   "description": "Buy tickets through the listing.",
    "price": null,
    "url": "https://do303.com/events/2027/1/19/come-back-to-earth-mac-miller-live-band-tribute-tickets",
    "verified": true,
@@ -4068,12 +4393,381 @@
    "venue": "Ophelia's Electric Soapbox",
    "address": null,
    "city": "Denver",
-   "startTime": null,
-   "description": "Start time not published; check the venue.",
+   "startTime": "18:30",
+   "description": "Buy tickets through the listing.",
    "price": null,
    "url": "https://do303.com/events/2027/1/23/90s-rock-tribute-night-grunge-lite-w-sonic-highways-and-jagged-tickets",
    "verified": true,
    "date": "2027-01-23"
+  },
+  {
+   "id": "karaoke-the-fainting-goat-pub-fgoat-kar",
+   "title": "Karaoke Night",
+   "category": "KARAOKE",
+   "venue": "The Fainting Goat Pub",
+   "address": "846 Broadway",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Karaoke with Elation Entertainment, 9 PM to 1 AM. Confirmed on the bar's own events page.",
+   "price": null,
+   "url": "https://thefaintinggoatdenver.com/denver-the-fainting-goat-events",
+   "verified": true,
+   "days": [
+    "FRIDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-irish-rover-w1228-irish-rover-dance-party",
+   "title": "Irish Rover Dance Party",
+   "category": "THEME_NIGHT",
+   "venue": "The Irish Rover",
+   "address": "54 S Broadway",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Weekend dance party, 9 PM to close. Confirmed on the bar's own events page.",
+   "price": null,
+   "url": "https://www.theirishroverpub.com/upcoming-events",
+   "verified": true,
+   "days": [
+    "FRIDAY",
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-irish-rover-w1228-split-the-g-night",
+   "title": "Split The G Night",
+   "category": "THEME_NIGHT",
+   "venue": "The Irish Rover",
+   "address": "54 S Broadway",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Weekly Split The G night, 3 PM to close.",
+   "price": null,
+   "url": "https://www.theirishroverpub.com/upcoming-events",
+   "verified": true,
+   "days": [
+    "THURSDAY"
+   ]
+  },
+  {
+   "id": "theme-night-the-irish-rover-w1228-taco-tuesday",
+   "title": "Taco Tuesday",
+   "category": "THEME_NIGHT",
+   "venue": "The Irish Rover",
+   "address": "54 S Broadway",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Taco specials, 3 to 10 PM.",
+   "price": null,
+   "url": "https://www.theirishroverpub.com/upcoming-events",
+   "verified": true,
+   "days": [
+    "TUESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-hamburger-mary-s-denver-w1228-drag-brunch",
+   "title": "Drag Brunch",
+   "category": "THEME_NIGHT",
+   "venue": "Hamburger Mary's Denver",
+   "address": "1336 E 17th Ave",
+   "city": "Denver",
+   "startTime": "10:30",
+   "description": "Drag brunch with shows at 10:30 AM and 1 PM. 21+. Reservations at milehighmarys.com.",
+   "price": null,
+   "url": "https://outxout.com/event/drag-brunch-denver-20270102",
+   "verified": true,
+   "days": [
+    "SATURDAY",
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-champagne-tiger-w1228-sunday-drag-brunch",
+   "title": "Sunday Drag Brunch",
+   "category": "THEME_NIGHT",
+   "venue": "Champagne Tiger",
+   "address": "601 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "10:30",
+   "description": "Drag brunch with shows at 10:30 AM, 12:45 PM and 3 PM.",
+   "price": "$15 show fee",
+   "url": "https://outxout.com/event/champ-sunda-8031c3b6",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-denver-milk-market-w1228-drag-queen-bingo-brunch",
+   "title": "Drag Queen Bingo Brunch",
+   "category": "THEME_NIGHT",
+   "venue": "Denver Milk Market",
+   "address": "1800 Wazee St Suite 100",
+   "city": "Denver",
+   "startTime": "11:00",
+   "description": "Drag queen hosted bingo brunch, 11 AM to 1 PM. No reservations needed.",
+   "price": null,
+   "url": "https://outxout.com/event/denve-dragq-0a1053e2",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-charlie-s-denver-w1228-alternative-line-dance",
+   "title": "Alternative Line Dance",
+   "category": "THEME_NIGHT",
+   "venue": "Charlie's Denver",
+   "address": "900 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "14:00",
+   "description": "Line dancing to non-country music, 2 to 5 PM.",
+   "price": null,
+   "url": "https://outxout.com/event/alternative-line-dance-denver-20270102",
+   "verified": true,
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-x-bar-w1228-b-o-g-o-bingo",
+   "title": "B.O.G.O. Bingo",
+   "category": "THEME_NIGHT",
+   "venue": "X BAR",
+   "address": "629 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Drag-hosted bingo, 4 to 7 PM on the 1st, 3rd and 5th Saturdays. 21+.",
+   "price": "Free",
+   "url": "https://outxout.com/event/b-o-g-o--bingo-denver-20270102",
+   "verified": true,
+   "weeksOfMonth": [
+    1,
+    3,
+    5
+   ],
+   "days": [
+    "SATURDAY"
+   ]
+  },
+  {
+   "id": "theme-night-buddies-denver-w1228-buddies-beer-bust",
+   "title": "Buddies Beer Bust",
+   "category": "THEME_NIGHT",
+   "venue": "Buddies Denver",
+   "address": "504 E Colfax Ave",
+   "city": "Denver",
+   "startTime": "15:00",
+   "description": "Weekly Sunday beer bust, 3 to 7 PM.",
+   "price": "$15 per cup",
+   "url": "https://outxout.com/event/buddies-beer-bust-denver-20270103",
+   "verified": true,
+   "days": [
+    "SUNDAY"
+   ]
+  },
+  {
+   "id": "theme-night-denver-eagle-w1228-strip-poker-with-j-w",
+   "title": "Strip Poker with J.W.",
+   "category": "THEME_NIGHT",
+   "venue": "Denver Eagle",
+   "address": "5110 W Colfax Ave",
+   "city": "Denver",
+   "startTime": "19:00",
+   "description": "Weekly poker night at the gay bar, 7 to 9 PM.",
+   "price": null,
+   "url": "https://outxout.com/event/strip-poker-with-j-w-denver-20261230",
+   "verified": true,
+   "days": [
+    "WEDNESDAY"
+   ]
+  },
+  {
+   "id": "theme-night-tracks-s1228-first-friday-lesbian-night",
+   "title": "First Friday: Lesbian Night",
+   "category": "THEME_NIGHT",
+   "venue": "Tracks",
+   "address": "3500 Walnut St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Monthly dance night with DJs, 9 PM to 2 AM. 21+.",
+   "price": "No cover 9 to 10 PM, then $10",
+   "url": "https://tracksdenver.com/event/first-friday-january/",
+   "verified": true,
+   "date": "2027-01-01"
+  },
+  {
+   "id": "theme-night-tracks-s1228-saturday-jamz-80s-90s-pop2k-party",
+   "title": "Saturday Jamz: 80s, 90s & Pop2K Party",
+   "category": "THEME_NIGHT",
+   "venue": "Tracks",
+   "address": "3500 Walnut St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Throwback dance party with karaoke in the Neon Grotto. 21+.",
+   "price": null,
+   "url": "https://tracksdenver.com/event/saturday-jamz-ft-djt/",
+   "verified": true,
+   "date": "2027-01-02"
+  },
+  {
+   "id": "theme-night-tracks-s1228-ballroom-vogue-night",
+   "title": "Ballroom & Vogue Night",
+   "category": "THEME_NIGHT",
+   "venue": "Tracks",
+   "address": "3500 Walnut St",
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "Ballroom and vogue night with a main room DJ and karaoke. 18+.",
+   "price": "21+ free; 18 to 20 from $5",
+   "url": "https://tracksdenver.com/event/18-turn-it-up-thurzdaze-open-to-all/",
+   "verified": true,
+   "date": "2027-01-28"
+  },
+  {
+   "id": "theme-night-mcgregor-square-s1228-stock-show-parade-after-party",
+   "title": "Stock Show Parade After Party",
+   "category": "THEME_NIGHT",
+   "venue": "McGregor Square",
+   "address": null,
+   "city": "Denver",
+   "startTime": "12:00",
+   "description": "Line dancing lesson 1:30 to 2 PM, music, s'mores and drink specials, noon to 4 PM.",
+   "price": null,
+   "url": "https://venunite.com/events/stock-show-parade-after-party-at-mcgregor-square",
+   "verified": true,
+   "date": "2027-01-07"
+  },
+  {
+   "id": "theme-night-pony-up-s1228-new-year-new-buzz-dry-january-bar-crawl",
+   "title": "New Year, New Buzz: Dry January Bar Crawl",
+   "category": "THEME_NIGHT",
+   "venue": "Pony Up",
+   "address": "1808 Blake St",
+   "city": "Denver",
+   "startTime": "16:00",
+   "description": "Alcohol-free bar crawl, 4 to 10 PM. Organizer has not confirmed the check-in location yet. 21+.",
+   "price": "Free to $15",
+   "url": "https://allevents.in/denver/new-year-new-buzz-denver-dry-january-bar-crawl/80001907512318",
+   "verified": true,
+   "date": "2027-01-16"
+  },
+  {
+   "id": "theme-night-cervantes-masterpiece-ballroom-s1228-2000-s-rave",
+   "title": "2000's Rave",
+   "category": "THEME_NIGHT",
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "address": null,
+   "city": "Denver",
+   "startTime": "21:00",
+   "description": "2000s dance party. 16+.",
+   "price": null,
+   "url": "https://lodo.com/events/864358",
+   "verified": true,
+   "date": "2027-01-08"
+  },
+  {
+   "id": "theme-night-marquis-theater-s1228-broadway-rave",
+   "title": "Broadway Rave",
+   "category": "THEME_NIGHT",
+   "venue": "Marquis Theater",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Show tunes dance party. Doors 8 PM, show 8:30 PM. 18+.",
+   "price": null,
+   "url": "https://lodo.com/events/3613820",
+   "verified": true,
+   "date": "2027-01-09"
+  },
+  {
+   "id": "theme-night-summit-s1228-club-90s-presents-glee-night",
+   "title": "Club 90s Presents Glee Night",
+   "category": "THEME_NIGHT",
+   "venue": "Summit",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Glee-themed dance party. 18+.",
+   "price": null,
+   "url": "https://lodo.com/events/3613826",
+   "verified": true,
+   "date": "2027-01-09"
+  },
+  {
+   "id": "theme-night-ophelia-s-electric-soapbox-s1228-love-in-the-club-2000-s-hip-hop-r-b-party",
+   "title": "Love in the Club: 2000's Hip Hop & R&B Party",
+   "category": "THEME_NIGHT",
+   "venue": "Ophelia's Electric Soapbox",
+   "address": "1215 20th St",
+   "city": "Denver",
+   "startTime": "22:00",
+   "description": "2000s hip hop and R&B dance party. 21+.",
+   "price": null,
+   "url": "https://lodo.com/events/3859721",
+   "verified": true,
+   "date": "2027-01-22"
+  },
+  {
+   "id": "live-music-cervantes-masterpiece-ballroom-s1228-easy-jim-grateful-dead-breadbox-jerry-garcia-band-tributes",
+   "title": "Easy Jim (Grateful Dead) & Breadbox (Jerry Garcia Band) Tributes",
+   "category": "LIVE_MUSIC",
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Tribute night.",
+   "price": null,
+   "url": "https://lodo.com/events/1828117",
+   "verified": true,
+   "date": "2027-01-09"
+  },
+  {
+   "id": "live-music-cervantes-masterpiece-ballroom-s1228-other-brothers-allman-brothers-tribute",
+   "title": "Other Brothers: Allman Brothers Tribute",
+   "category": "LIVE_MUSIC",
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Tribute night with Taylor Scott Band.",
+   "price": null,
+   "url": "https://lodo.com/events/2508153",
+   "verified": true,
+   "date": "2027-01-15"
+  },
+  {
+   "id": "live-music-cervantes-masterpiece-ballroom-s1228-rage-against-the-machine-radiohead-tributes",
+   "title": "Rage Against The Machine & Radiohead Tributes",
+   "category": "LIVE_MUSIC",
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "address": null,
+   "city": "Denver",
+   "startTime": "20:00",
+   "description": "Rally 'Round The Family and Amnesiacs, with a Black Sabbath tribute opening.",
+   "price": null,
+   "url": "https://lodo.com/events/2722522",
+   "verified": true,
+   "date": "2027-01-23"
+  },
+  {
+   "id": "theme-night-cervantes-masterpiece-ballroom-lindy",
+   "title": "Swing Nights Lindy Jam",
+   "category": "THEME_NIGHT",
+   "venue": "Cervantes' Masterpiece Ballroom",
+   "address": null,
+   "city": "Denver",
+   "startTime": "18:00",
+   "description": "Tuesday swing dance night. Dates listed through January 26.",
+   "price": null,
+   "url": "https://lodo.com/events/2294599",
+   "verified": true,
+   "startsOn": "2026-12-29",
+   "endsOn": "2027-01-26",
+   "days": [
+    "TUESDAY"
+   ]
   }
  ]
 }

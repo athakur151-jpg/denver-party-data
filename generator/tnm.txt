@@ -5,10 +5,9 @@ Barfly|Mon|7:00 PM|Geeks Who Drink|4255 W Colfax Ave Suite A
 Bedlam|Tue|7:00 PM|This is a Clue|1516 Wazee St #A
 Bierstadt Lagerhaus|Wed|7:00 PM||2875 Blake St
 Billy's Inn|Mon|7:00 PM||4403 Lowell Blvd
-Black Shirt Brewing Co|Thu|6:30 PM||3719 Walnut St
+Black Shirt Brewing Co|Thu|6:30 PM|Geeks Who Drink|3719 Walnut St
 Black Sky Brewery|Tue|7:30 PM|Colorado Trivia League|490 Santa Fe Dr
 Blackbird Public House|Mon|8:00 PM|Hopped Up Trivia CO|305 S Downing St
-BrewDog Denver|Tue|7:00 PM|Geeks Who Drink|3950 Wynkoop St
 Briar Common Brewery + Eatery|Tue|7:00 PM|Not Rocket Science Trivia|2298 Clay St
 Brooklyn's Finest Pizza|Mon|6:30 PM|Trivia Dan|176 S Broadway
 Bruz Off Fax|Wed|7:00 PM||1495 York St #101
@@ -33,7 +32,7 @@ Greg's Kitchen & Taphouse|Tue|7:30 PM|Geeks Who Drink|4433 W 29th Ave #102
 Hazel Art Bar|Tue|7:00 PM||1581 S Pearl St
 Hello Darling (Commons Park)|Mon,Wed|7:00 PM|Geeks Who Drink|1610 Little Raven St #110
 Herb's Hideout|Tue|6:30 PM|Trivia Dan|2057 Larimer St
-Historians Ale House|Mon|8:00 PM|Geeks Who Drink|24 Broadway #102
+Historians Ale House|Tue|7:00 PM||24 Broadway #102
 Improper City|Mon|7:00 PM||3201 Walnut St #107
 Inga's Alpine Tavern|Wed|7:00 PM|This is a Clue|5151 Leetsdale Dr
 Junction Food & Drink|Tue|6:00 PM|Geeks Who Drink|2000 S Colorado Blvd Building IV
@@ -41,7 +40,6 @@ Kentucky Inn|Wed|7:00 PM|Team Trivia|890 S Pearl St
 Little Machine Beer|Thu|7:00 PM|Team Trivia|2924 W 20th Ave
 Lowry Beer Garden|Tue|7:00 PM|Geeks Who Drink|7577 E Academy Blvd
 Lucky Strike Denver|Wed|7:00 PM||500 16th St Mall #340
-McDevitt Taco Supply|Thu|7:00 PM|Geeks Who Drink|3560 Brighton Blvd
 Novel Strand Brewing Company|Wed|7:00 PM|Denver Trivia League|305 W 1st Ave
 Odell Brewing Five Points|Tue|7:00 PM||2945 Larimer St
 Odell Brewing Sloan's Lake|Wed|7:00 PM|Denver Trivia League|1625 Perry St
@@ -55,7 +53,7 @@ Platt Park Brewing Co.|Tue|7:00 PM|Team Trivia|1875 S Pearl St
 Prost Brewing Company|Thu|7:00 PM|Geeks Who Drink|2540 19th St
 Pub on Penn|Thu|8:00 PM|Hopped Up Trivia CO|1278 Pennsylvania St
 Punch Bowl Social|Sun|5:00 PM|Denver Trivia League|65 Broadway
-Recess Beer Garden|Tue|7:00 PM||2715 17th St #103
+Recess Beer Garden|Tue|7:00 PM|Shut Up and Drink|2715 17th St #103
 Reivers Bar & Grill|Tue|7:30 PM|Challenge Entertainment|1085 S Gaylord St
 Renegade Brewing|Wed|7:00 PM|Denver Trivia League|925 W 9th Ave
 RiNo Beer Garden|Tue|7:00 PM||3800 Walnut St
@@ -63,14 +61,14 @@ River North Brewery - RiNo Taproom|Thu|6:30 PM|This is a Clue|3400 Blake St
 Sobo 151 Bar & Grill|Tue|8:00 PM|Team Trivia|151 S Broadway
 Spangalang Brewery|Thu|7:00 PM|Geeks Who Drink|2736 Welton St #102
 Spanky's Roadhouse|Wed|7:00 PM|Challenge Entertainment|1800 E Evans Ave
-Station 26 Brewing Co.|Wed|7:00 PM||7045 E 38th Ave
+Station 26 Brewing Co.|Wed|7:00 PM|Geeks Who Drink|7045 E 38th Ave
 Stem Ciders RiNo|Wed|7:30 PM|Geeks Who Drink|3040 Blake St #101
 Stoney's Bar and Grill|Wed|7:00 PM||1111 Lincoln St
 Stoney's Sloans Lake|Thu|7:00 PM||1565 N Raleigh St
 Stoney's Uptown Joint|Wed|7:00 PM|This is a Clue|1035 E 17th Ave
 Table Public House|Thu|7:00 PM|Hopped Up Trivia CO|2190 S Platte River Dr
 The 99ers Sports Bar|Tue|6:30 PM||909 E Colfax Ave
-The British Bulldog|Thu|7:00 PM|Colorado Trivia League|3560 Chestnut Pl
+The British Bulldog|Thu|7:00 PM|Shut Up and Drink|3560 Chestnut Pl
 The Horseshoe Lounge|Tue|7:00 PM|Colorado Trivia League|414 E 20th Ave
 The Monkey Barrel|Tue|6:40 PM||4401 Tejon St
 The Pearl|Tue|7:00 PM||2195 California St
@@ -79,7 +77,24 @@ Three Dogs Tavern|Wed|8:00 PM||3390 W 32nd Ave
 TrashHawk Tavern|Wed|7:00 PM||1539 S Broadway
 Waldschänke Ciders & Coffee|Thu|6:30 PM|This is a Clue|4100 Jason St
 Wild Corgi Pub|Tue|7:30 PM|Geeks Who Drink|1223 E 13th Ave
-Will Call|Wed|7:00 PM||3043 Brighton Blvd
+Will Call|Wed|7:00 PM|Shut Up and Drink|3043 Brighton Blvd
 Wyman's|Wed|7:00 PM|Not Rocket Science Trivia|2033 E 13th Ave
 Yacht Club|Mon|8:00 PM||3701 N Williams St
 Zuni Street Brewing Company|Tue|7:00 PM|Geeks Who Drink|2355 W 29th Ave
+5 on Lawrence|Wed|7:00 PM|Shut Up and Drink|2020 Lawrence St A
+Adventure Time Bar|Wed|7:00 PM|Geeks Who Drink|101 Broadway #9|1
+Anthony's Pizza & Pasta|Thu|7:00 PM|Geeks Who Drink|700 Colorado Blvd B
+Atomic Cowboy (S Broadway)|Mon|7:30 PM|Geeks Who Drink|141 S Broadway
+Bao Tennyson|Mon|7:00 PM|Geeks Who Drink|3973 Tennyson St
+Bear Creek Distillery|Fri|7:00 PM|Brain Reaction Trivia|1879 S Acoma St|3
+Campus Lounge|Wed|7:00 PM|Shut Up and Drink|701 S University Blvd
+Chain Reaction Brewing Company|Tue|7:00 PM|Brain Reaction Trivia|902 S Lipan St
+Denver Beer Co. South Downing|Tue|6:30 PM|Geeks Who Drink|2425 S Downing St|2,4
+Flora|Tue|7:00 PM|Geeks Who Drink|380 W 12th Ave
+Full Frame Beer & Coffee|Mon|7:00 PM|Geeks Who Drink|1139 20th St
+Illegal Pete's Northside|Wed|7:00 PM|Geeks Who Drink|1851 W 38th Ave
+Rooftop Social|Wed|7:00 PM|Geeks Who Drink|3560 Brighton Blvd
+Salita|Mon|6:00 PM|Geeks Who Drink|701 N Grant St
+Schoolyard Beer Garden|Thu|7:00 PM|Geeks Who Drink|1115 Acoma St Suite 116
+The Hound Pub|Mon|7:00 PM|Shut Up and Drink|3575 S Yosemite St
+Vibe Social Club|Tue|7:00 PM|Shut Up and Drink|900 W 1st Ave Suite 130

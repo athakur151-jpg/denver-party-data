@@ -52,3 +52,5 @@ Swallow Hill Music|Jazz Jam|Sun|2 PM|71 E Yale Ave|Jazz jam. 2nd Sunday of the m
 Swallow Hill Music|Old-Time Jam|Sun|1 PM|71 E Yale Ave|Old-time jam. 3rd Sunday of the month.|https://foxlessons.com/jams/denver/|3
 Swallow Hill Music|Bluegrass Jam|Sun|2 PM|71 E Yale Ave|Bluegrass jam. 4th Sunday of the month.|https://foxlessons.com/jams/denver/|4
 Merritt Wellness|Second Sundays Songwriters' Round|Sun|6 PM|2246 Irving St|Songwriters' round, 2nd Sunday of the month. Ticketed.|https://foxlessons.com/jams/denver/|2
+Youth on Record|Open Mic|Fri|5 PM|1301 W 10th Ave|Open mic, 5 to 8 PM, all ages. 1st Friday of the month. Free; pre-registration needed to perform.|https://foxlessons.com/jams/denver/|1
+The Phoenix (Champa Street Gym)|Phoenix Sober Open Mic|Sat|6:30 PM|2233 Champa St|Sober open mic, 6:30 to 8:30 PM. 2nd Saturday of the month. Free.|https://foxlessons.com/jams/denver/|2
